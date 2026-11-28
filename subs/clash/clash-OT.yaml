@@ -13,35 +13,39 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: ❓ | @WhiteDNS | OT361|1.4MB/s|DNSOK|GPT⁺
-  password: ''
-  port: 38182
-  server: 69.55.49.177
+- down: ''
+  fingerprint: ''
+  name: ❓ | @WhiteDNS | OT372|3.3MB/s|DNSOK|GPT⁺-NL
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+  password: HowdyHysteria2023w0W
+  port: 8443
+  server: 51.15.19.206
   skip-cert-verify: true
-  type: socks5
-  username: ''
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT362|628KB/s|DNSOK|GPT⁺
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  server: 161.97.160.224
-  tls: true
+  sni: vkvd127.mycdn.me
+  type: hysteria2
+  up: ''
+- encryption: none
+  name: ❓ | @WhiteDNS | OT373|1.7MB/s|DNSOK|GPT⁺
+  network: ws
+  port: 80
+  server: 57.129.41.216
   type: vless
   udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  uuid: 18535741-e8b3-4b43-9348-785b55936751
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /vless/
   xudp: true
-  servername: passport.yandex.ru
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT361|1.4MB/s|DNSOK|GPT⁺
-  - ❓ | @WhiteDNS | OT362|628KB/s|DNSOK|GPT⁺
+  - ❓ | @WhiteDNS | OT372|3.3MB/s|DNSOK|GPT⁺-NL
+  - ❓ | @WhiteDNS | OT373|1.7MB/s|DNSOK|GPT⁺
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

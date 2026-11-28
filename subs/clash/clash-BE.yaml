@@ -13,7 +13,22 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇧🇪 | @WhiteDNS | BE3|19.2MB/s|DNSOK|GPT⁺-BE
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇧🇪 | @WhiteDNS | BE5|17.1MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 443
+  server: render.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2e868d5b-511c-4405-afa6-125b3e69b5fb
+  xhttp-opts:
+    mode: stream-one
+    path: /
+  xudp: true
+  servername: germ2-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+- name: 🇧🇪 | @WhiteDNS | BE6|16.6MB/s|DNSOK|GPT⁺-BE
   password: ''
   port: 443
   server: 146.70.123.98
@@ -25,7 +40,8 @@ proxy-groups:
 - name: BE-Auto
   type: url-test
   proxies:
-  - 🇧🇪 | @WhiteDNS | BE3|19.2MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE5|17.1MB/s|DNSOK|GPT⁺-DE
+  - 🇧🇪 | @WhiteDNS | BE6|16.6MB/s|DNSOK|GPT⁺-BE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
