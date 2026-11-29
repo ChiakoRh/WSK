@@ -15,7 +15,7 @@ dns:
 proxies:
 - down: ''
   fingerprint: ''
-  name: 🇺🇸 | @WhiteDNS | US330|4.5MB/s|DNSOK|GPT⁺-US
+  name: 🇺🇸 | @WhiteDNS | US437|4.4MB/s|DNSOK|GPT⁺-US
   obfs: ''
   obfs-password: ''
   password: 4afd4e1b1b0edd429b10d800a1cf64a7
@@ -25,29 +25,101 @@ proxies:
   sni: hysteria2.local
   type: hysteria2
   up: ''
+- cipher: aes-256-gcm
+  name: 🇺🇸 | @WhiteDNS | US438|4.4MB/s|DNSOK|GPT⁺-US
+  password: itzvpn@321
+  port: 8388
+  server: 135.148.42.13
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇺🇸 | @WhiteDNS | US331|4.0MB/s|DNSOK|GPT⁺-US
+  name: 🇺🇸 | @WhiteDNS | US439|4.1MB/s|DNSOK|GPT⁺-US
   password: DZRy4Q3QH0jUGfKFl2jDCZ
   port: 28960
   server: 138.197.89.234
   type: ss
   udp: true
-- encryption: none
-  name: 🇺🇸 | @WhiteDNS | US332|3.6MB/s|DNSOK|GPT⁺-US
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  encryption: mlkem768x25519plus.native.0rtt.7d_hUKV43gN9qM8azoI7N50xyIvRS3G4eWsSeG2sqWQ
+  flow: xtls-rprx-vision
+  name: 🇺🇸 | @WhiteDNS | US440|3.2MB/s|DNSOK|GPT⁺-US
   network: ws
-  port: 30016
-  server: 69.48.201.136
+  port: 443
+  server: perplexity.ai
+  tls: true
   type: vless
   udp: true
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
+  uuid: f547582e-87cd-4a50-8f1b-26ef54c50616
   ws-opts:
     headers:
-      Host: zoom.us
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/55.0.2883.87 Safari/537.36
-    path: /usserver
+      Host: b.tmesubgift.cyou
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.63 Safari/537.36
+    path: /t.me-SubGift
   xudp: true
-- name: 🇺🇸 | @WhiteDNS | US333|2.7MB/s|DNSOK|GPT⁺-US
+  servername: b.tmesubgift.cyou
+- cipher: aes-256-gcm
+  name: 🇺🇸 | @WhiteDNS | US441|3.0MB/s|DNSOK|GPT⁺-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.51.18
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸 | @WhiteDNS | US442|2.7MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 2053
+  server: 104.18.28.234
+  tls: true
+  type: vless
+  udp: true
+  uuid: c7653db5-1fa9-9a64-331a-d80c00000050
+  ws-opts:
+    headers:
+      Host: turbo-smart-628.pokfjfjfdjj.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /
+  xudp: true
+  servername: turbo-smart-628.pokfjfjfdjj.workers.dev
+- client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.N0wnhNW4TQvKRIEM-KCo10h3KKwT6AZ6nQdgq_fkDz0
+  flow: xtls-rprx-vision
+  name: 🇺🇸 | @WhiteDNS | US443|2.7MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 443
+  server: subgift3.gcorecdn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fda5ee91-5596-4f3b-b1ad-1e8d671f4a5f
+  ws-opts:
+    headers:
+      Host: subgift3.gcorecdn.com
+      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/46.0.2490.71 Safari/537.36
+    path: /t.me-SubGift
+  xudp: true
+  servername: subgift3.gcorecdn.com
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸 | @WhiteDNS | US444|2.7MB/s|DNSOK|GPT⁺-US
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q
+    short-id: 53050dd29221b30f
+  server: 66.94.113.190
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31ce0fbd-130b-4188-82ac-5db19bc9debd
+  xudp: true
+  servername: www.tesla.com
+- name: 🇺🇸 | @WhiteDNS | US445|2.7MB/s|DNSOK|GPT⁺-US
   network: ws
   port: 30016
   server: 69.48.201.136
@@ -57,27 +129,12 @@ proxies:
   ws-opts:
     headers:
       Host: zoom.us
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.117 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/50.0.2661.102 Safari/537.36
     path: /usserver
   xudp: true
   servername: zoom.us
-- name: 🇺🇸 | @WhiteDNS | US334|2.6MB/s|DNSOK|GPT⁺-US
-  password: ''
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸 | @WhiteDNS | US335|2.4MB/s|DNSOK|GPT⁺-US
-  password: None
-  port: 38182
-  server: 69.55.49.177
-  skip-cert-verify: true
-  type: socks5
-  username: ''
-- name: 🇺🇸 | @WhiteDNS | US336|2.4MB/s|DNSOK|GPT⁺-US
+- name: 🇺🇸 | @WhiteDNS | US446|2.7MB/s|DNSOK|GPT⁺-US
   network: ws
   port: 30016
   server: uspanel.unixzone.us
@@ -88,11 +145,75 @@ proxies:
     headers:
       Host: uspanel.unixzone.us
       User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/54.0.2840.71 Safari/537.36
+        Gecko) Chrome/41.0.2272.101 Safari/537.36
     path: /usserver
   xudp: true
-  servername: uspanel.unixzone.us
-- name: 🇺🇸 | @WhiteDNS | US337|2.2MB/s|DNSOK|GPT⁺-US
+- name: 🇺🇸 | @WhiteDNS | US447|2.6MB/s|DNSOK|GPT⁺-US
+  password: ''
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- client-fingerprint: chrome
+  name: 🇺🇸 | @WhiteDNS | US448|2.6MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 443
+  server: a2c.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+  ws-opts:
+    headers:
+      Host: flow-turbo-727.deloy10120.workers.dev
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /
+  xudp: true
+  servername: flow-turbo-727.deloy10120.workers.dev
+- name: 🇺🇸 | @WhiteDNS | US449|2.6MB/s|DNSOK|GPT⁺-US
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: chrome
+  name: 🇺🇸 | @WhiteDNS | US450|2.6MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 2053
+  server: 104.18.28.234
+  tls: true
+  type: vless
+  udp: true
+  uuid: c7653db5-1fa9-9a64-331a-d80c00000050
+  ws-opts:
+    headers:
+      Host: turbo-smart-628.pokfjfjfdjj.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.101 Safari/537.36
+    path: /
+  xudp: true
+  servername: turbo-smart-628.pokfjfjfdjj.workers.dev
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 | @WhiteDNS | US451|2.6MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 39495
+  server: 129.146.77.248
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  ws-opts:
+    headers: {}
+    path: /cctv13.m3u8
+  xudp: true
+- name: 🇺🇸 | @WhiteDNS | US452|2.6MB/s|DNSOK|GPT⁺-US
   network: ws
   port: 30016
   server: 69.48.201.136
@@ -102,14 +223,130 @@ proxies:
   ws-opts:
     headers:
       Host: uspanel.unixzone.us
-      User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
     path: /usserver
   xudp: true
   servername: uspanel.unixzone.us
 - client-fingerprint: chrome
+  name: 🇺🇸 | @WhiteDNS | US453|2.6MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 443
+  server: a2c.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+  ws-opts:
+    headers:
+      Host: flow-turbo-727.deloy10120.workers.dev
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
+        (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /sync
+  xudp: true
+  servername: flow-turbo-727.deloy10120.workers.dev
+- client-fingerprint: firefox
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇺🇸 | @WhiteDNS | US338|1.7MB/s|DNSOK|GPT⁺-US
+  name: 🇺🇸 | @WhiteDNS | US454|2.6MB/s|DNSOK|GPT⁺-US
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: 02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q
+    short-id: 53050dd29221b30f
+  server: 66.94.113.190
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31ce0fbd-130b-4188-82ac-5db19bc9debd
+  xudp: true
+  servername: www.tesla.com
+- cipher: aes-256-gcm
+  name: 🇺🇸 | @WhiteDNS | US455|2.5MB/s|DNSOK|GPT⁺-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.151.160.9
+  type: ss
+  udp: true
+- name: 🇺🇸 | @WhiteDNS | US456|2.5MB/s|DNSOK|GPT⁺-US
+  password: ''
+  port: 38182
+  server: 69.55.49.177
+  skip-cert-verify: true
+  type: socks5
+  username: ''
+- cipher: aes-256-gcm
+  name: 🇺🇸 | @WhiteDNS | US457|2.5MB/s|DNSOK|GPT⁺-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.151.163.18
+  type: ss
+  udp: true
+- name: 🇺🇸 | @WhiteDNS | US458|2.5MB/s|DNSOK|GPT⁺-US
+  password: ''
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸 | @WhiteDNS | US459|2.5MB/s|DNSOK|GPT⁺-US
+  password: ''
+  port: 443
+  server: 149.88.21.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸 | @WhiteDNS | US460|2.5MB/s|DNSOK|GPT⁺-US
+  network: raw
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 15.204.97.197
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  xudp: true
+  servername: fuck.rkn
+- cipher: aes-256-gcm
+  name: 🇺🇸 | @WhiteDNS | US461|2.4MB/s|DNSOK|GPT⁺-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.151.160.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸 | @WhiteDNS | US462|2.4MB/s|DNSOK|GPT⁺-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.215.132.9
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸 | @WhiteDNS | US463|2.2MB/s|DNSOK|GPT⁺-US
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  server: 18.144.176.31
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+  xudp: true
+  servername: www.amd.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸 | @WhiteDNS | US464|2.2MB/s|DNSOK|GPT⁺-US
   network: tcp
   port: 443
   reality-opts:
@@ -122,23 +359,9 @@ proxies:
   uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
   xudp: true
   servername: www.cloudflare.com
-- name: 🇺🇸 | @WhiteDNS | US339|1.7MB/s|DNSOK|GPT⁺-US
-  network: ws
-  port: 30016
-  server: uspanel.unixzone.us
-  type: vless
-  udp: true
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-  ws-opts:
-    headers:
-      Host: uspanel.unixzone.us
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /usserver
-  xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 | @WhiteDNS | US340|1.7MB/s|DNSOK|GPT⁺-US
+  name: 🇺🇸 | @WhiteDNS | US465|1.9MB/s|DNSOK|GPT⁺-US
   network: ws
   port: 39495
   server: 129.146.77.248
@@ -153,7 +376,14 @@ proxies:
     path: /cctv13.m3u8
   xudp: true
   servername: 129.146.77.248
-- name: 🇺🇸 | @WhiteDNS | US341|1.7MB/s|DNSOK|GPT⁺-US
+- cipher: aes-256-gcm
+  name: 🇺🇸 | @WhiteDNS | US466|1.8MB/s|DNSOK|GPT⁺-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.230.230.18
+  type: ss
+  udp: true
+- name: 🇺🇸 | @WhiteDNS | US467|1.7MB/s|DNSOK|GPT⁺-US
   password: ''
   port: 443
   server: 149.34.248.65
@@ -161,18 +391,78 @@ proxies:
   tls: true
   type: http
   username: ''
+- encryption: none
+  name: 🇺🇸 | @WhiteDNS | US468|1.7MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 30016
+  server: 69.48.201.136
+  type: vless
+  udp: true
+  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
+  ws-opts:
+    headers:
+      Host: zoom.us
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1606 Build/MMB29M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+    path: /usserver
+  xudp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸 | @WhiteDNS | US342|1.3MB/s|DNSOK|GPT⁺-US
+  name: 🇺🇸 | @WhiteDNS | US469|1.7MB/s|DNSOK|GPT⁺-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 95.215.201.18
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸 | @WhiteDNS | US470|1.6MB/s|DNSOK|GPT⁺-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+  udp: true
+- name: 🇺🇸 | @WhiteDNS | US471|1.6MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 30016
+  server: uspanel.unixzone.us
+  type: vless
+  udp: true
+  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
+  ws-opts:
+    headers:
+      Host: uspanel.unixzone.us
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /usserver
+  xudp: true
+  servername: uspanel.unixzone.us
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇺🇸 | @WhiteDNS | US343|1.3MB/s|DNSOK|GPT⁺-US
+  name: 🇺🇸 | @WhiteDNS | US472|1.2MB/s|DNSOK|GPT⁺-US
   network: tcp#💡94@oneclickvpnkeysvless://352ff568-f971-4613-bf48-92997a5d44ed@23.95.222.127:8443?encryption=none
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 15.204.97.197
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  xudp: true
+  servername: fuck.rkn
+- name: 🇺🇸 | @WhiteDNS | US473|1.2MB/s|DNSOK|GPT⁺-US
+  password: None
+  port: 38182
+  server: 69.55.49.177
+  skip-cert-verify: true
+  type: socks5
+  username: ''
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸 | @WhiteDNS | US474|1.1MB/s|DNSOK|GPT⁺-US
+  network: tcp
   port: 23576
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
@@ -188,20 +478,44 @@ proxy-groups:
 - name: US-Auto
   type: url-test
   proxies:
-  - 🇺🇸 | @WhiteDNS | US330|4.5MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US331|4.0MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US332|3.6MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US333|2.7MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US334|2.6MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US335|2.4MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US336|2.4MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US337|2.2MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US338|1.7MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US339|1.7MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US340|1.7MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US341|1.7MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US342|1.3MB/s|DNSOK|GPT⁺-US
-  - 🇺🇸 | @WhiteDNS | US343|1.3MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US437|4.4MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US438|4.4MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US439|4.1MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US440|3.2MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US441|3.0MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US442|2.7MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US443|2.7MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US444|2.7MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US445|2.7MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US446|2.7MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US447|2.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US448|2.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US449|2.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US450|2.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US451|2.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US452|2.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US453|2.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US454|2.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US455|2.5MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US456|2.5MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US457|2.5MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US458|2.5MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US459|2.5MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US460|2.5MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US461|2.4MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US462|2.4MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US463|2.2MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US464|2.2MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US465|1.9MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US466|1.8MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US467|1.7MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US468|1.7MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US469|1.7MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US470|1.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US471|1.6MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US472|1.2MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US473|1.2MB/s|DNSOK|GPT⁺-US
+  - 🇺🇸 | @WhiteDNS | US474|1.1MB/s|DNSOK|GPT⁺-US
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

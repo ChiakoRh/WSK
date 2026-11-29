@@ -1,5 +1,12 @@
 proxies:
-- name: 🇬🇧 | @WhiteDNS | GB49|20.2MB/s|DNSOK|GPT⁺-GB
+- cipher: aes-256-gcm
+  name: 🇬🇧 | @WhiteDNS | GB71|21.9MB/s|DNSOK|GPT⁺-GB
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+  udp: true
+- name: 🇬🇧 | @WhiteDNS | GB72|21.4MB/s|DNSOK|GPT⁺-GB
   password: ''
   port: 443
   server: 212.102.63.31
@@ -7,17 +14,19 @@ proxies:
   tls: true
   type: http
   username: ''
-- cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB50|6.7MB/s|DNSOK|GPT⁺-GB
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.202.215
-  type: ss
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇬🇧 | @WhiteDNS | GB73|3.8MB/s|DNSOK|GPT⁺-GB
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
+    short-id: ''
+  server: 82.202.183.11
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB51|5.8MB/s|DNSOK|GPT⁺-GB
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-  udp: true
+  uuid: 59c583be-e58b-4ca7-8fd3-23312c3ddf21
+  xudp: true
+  servername: smart-api02.burevestnik.io
