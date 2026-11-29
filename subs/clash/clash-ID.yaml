@@ -13,18 +13,47 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇮🇩 | @WhiteDNS | ID16|1.0MB/s|DNSOK|GPT⁺-ID
-  password: ''
-  port: 8080
-  server: 103.149.239.42
-  skip-cert-verify: true
-  type: http
-  username: ''
+- client-fingerprint: chrome
+  name: 🇮🇩 | @WhiteDNS | ID16|1.7MB/s|DNSOK|GPT⁺-ID
+  network: ws
+  port: 443
+  server: 110.232.84.214
+  tls: true
+  type: vless
+  udp: true
+  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
+  ws-opts:
+    headers:
+      Host: id1vpn.jagoanip.my.id
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.110 Safari/537.36
+    path: /vless
+  xudp: true
+  servername: id1vpn.jagoanip.my.id
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇮🇩 | @WhiteDNS | ID17|1.7MB/s|DNSOK|GPT⁺-ID
+  network: ws
+  port: 443
+  server: id1vpn.jagoanip.my.id
+  tls: true
+  type: vless
+  udp: true
+  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
+  ws-opts:
+    headers:
+      Host: id1vpn.jagoanip.my.id
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /vless
+  xudp: true
+  servername: id1vpn.jagoanip.my.id
 proxy-groups:
 - name: ID-Auto
   type: url-test
   proxies:
-  - 🇮🇩 | @WhiteDNS | ID16|1.0MB/s|DNSOK|GPT⁺-ID
+  - 🇮🇩 | @WhiteDNS | ID16|1.7MB/s|DNSOK|GPT⁺-ID
+  - 🇮🇩 | @WhiteDNS | ID17|1.7MB/s|DNSOK|GPT⁺-ID
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

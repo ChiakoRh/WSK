@@ -13,44 +13,94 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - fast.com
+    path:
+    - /
+  name: 🇬🇧 | @WhiteDNS | GB51|26.6MB/s|DNSOK|GPT⁺-DE
+  network: http
+  port: 443
+  server: 64.226.66.122
+  type: vless
+  udp: true
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
+  xudp: true
 - cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB71|21.9MB/s|DNSOK|GPT⁺-GB
+  name: 🇬🇧 | @WhiteDNS | GB52|21.2MB/s|DNSOK|GPT⁺-GB
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.201.129
+  type: ss
+  udp: true
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - store.steampowered.com
+    path:
+    - /
+  name: 🇬🇧 | @WhiteDNS | GB53|8.3MB/s|DNSOK|GPT⁺-DE
+  network: http
+  port: 443
+  server: 159.89.8.38
+  type: vless
+  udp: true
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
+  xudp: true
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - fast.com
+    path:
+    - /
+  name: 🇬🇧 | @WhiteDNS | GB54|8.1MB/s|DNSOK|GPT⁺-DE
+  network: http
+  port: 443
+  server: 161.35.74.112
+  type: vless
+  udp: true
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇬🇧 | @WhiteDNS | GB55|5.2MB/s|DNSOK|GPT⁺-GB
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.202.215
   type: ss
   udp: true
-- name: 🇬🇧 | @WhiteDNS | GB72|21.4MB/s|DNSOK|GPT⁺-GB
-  password: ''
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   encryption: none
-  flow: xtls-rprx-vision
-  name: 🇬🇧 | @WhiteDNS | GB73|3.8MB/s|DNSOK|GPT⁺-GB
-  network: raw
+  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+  name: 🇬🇧 | @WhiteDNS | GB56|3.5MB/s|DNSOK|GPT⁺-GB
+  network: ws
   port: 443
-  reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-    short-id: ''
-  server: 82.202.183.11
+  server: ipfast.kingmna.com
   tls: true
   type: vless
   udp: true
-  uuid: 59c583be-e58b-4ca7-8fd3-23312c3ddf21
+  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
+  ws-opts:
+    headers:
+      Host: ukoijji.global.ssl.fastly.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.181 Safari/537.36
+    path: /
   xudp: true
-  servername: smart-api02.burevestnik.io
+  servername: cdn.akamai.steamstatic.com
 proxy-groups:
 - name: GB-Auto
   type: url-test
   proxies:
-  - 🇬🇧 | @WhiteDNS | GB71|21.9MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB72|21.4MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB73|3.8MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB51|26.6MB/s|DNSOK|GPT⁺-DE
+  - 🇬🇧 | @WhiteDNS | GB52|21.2MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB53|8.3MB/s|DNSOK|GPT⁺-DE
+  - 🇬🇧 | @WhiteDNS | GB54|8.1MB/s|DNSOK|GPT⁺-DE
+  - 🇬🇧 | @WhiteDNS | GB55|5.2MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB56|3.5MB/s|DNSOK|GPT⁺-GB
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -13,30 +13,29 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇦🇺 | @WhiteDNS | AU8|1.3MB/s|DNSOK|GPT⁺-AU
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇲🇩 | @WhiteDNS | MD2|4.2MB/s|DNSOK|GPT⁺-MD
   network: ws
-  port: 8443
-  server: 46.250.246.11
-  tls: true
-  type: vless
+  password: 963A4918-A630-29DA-A873-093CDF8AD784
+  port: 443
+  server: dry-snowflake-b29f.vpnetwork3567.workers.dev
+  skip-cert-verify: false
+  sni: dry-snowflake-b29f.vpnetwork3567.workers.dev
+  type: trojan
   udp: true
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
   ws-opts:
     headers:
-      Host: 46-250-246-11.sslip.io
       User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.71 Safari/537.36
-    path: /vpn-live
-  xudp: true
-  servername: 46-250-246-11.sslip.io
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /
 proxy-groups:
-- name: AU-Auto
+- name: MD-Auto
   type: url-test
   proxies:
-  - 🇦🇺 | @WhiteDNS | AU8|1.3MB/s|DNSOK|GPT⁺-AU
+  - 🇲🇩 | @WhiteDNS | MD2|4.2MB/s|DNSOK|GPT⁺-MD
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,AU-Auto
+- MATCH,MD-Auto
