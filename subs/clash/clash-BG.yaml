@@ -1,0 +1,56 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- client-fingerprint: firefox
+  name: 🇧🇬 | @WhiteDNS | BG16|3.5MB/s|DNSOK|GPT⁺-BG
+  network: tcp
+  port: 8565
+  reality-opts:
+    public-key: zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0
+    short-id: 82721ffd
+  server: 213.183.45.22
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  xudp: true
+  servername: www.mozilla.org
+- client-fingerprint: chrome
+  name: 🇧🇬 | @WhiteDNS | BG17|1.2MB/s|DNSOK|GPT⁺-BG
+  network: ws
+  port: 8465
+  server: 213.183.53.49
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/68.0.3440.1805 Safari/537.36 MVisionPlayer/1.0.0.0
+    path: /ws
+  xudp: true
+  servername: packs.plumstatic.com
+proxy-groups:
+- name: BG-Auto
+  type: url-test
+  proxies:
+  - 🇧🇬 | @WhiteDNS | BG16|3.5MB/s|DNSOK|GPT⁺-BG
+  - 🇧🇬 | @WhiteDNS | BG17|1.2MB/s|DNSOK|GPT⁺-BG
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,BG-Auto
