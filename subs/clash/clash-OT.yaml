@@ -12,40 +12,11 @@ dns:
   nameserver:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
-proxies:
-- down: ''
-  fingerprint: ''
-  name: ❓ | @WhiteDNS | OT372|3.3MB/s|DNSOK|GPT⁺-NL
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-  password: HowdyHysteria2023w0W
-  port: 8443
-  server: 51.15.19.206
-  skip-cert-verify: true
-  sni: vkvd127.mycdn.me
-  type: hysteria2
-  up: ''
-- encryption: none
-  name: ❓ | @WhiteDNS | OT373|1.7MB/s|DNSOK|GPT⁺
-  network: ws
-  port: 80
-  server: 57.129.41.216
-  type: vless
-  udp: true
-  uuid: 18535741-e8b3-4b43-9348-785b55936751
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /vless/
-  xudp: true
+proxies: []
 proxy-groups:
 - name: OT-Auto
   type: url-test
-  proxies:
-  - ❓ | @WhiteDNS | OT372|3.3MB/s|DNSOK|GPT⁺-NL
-  - ❓ | @WhiteDNS | OT373|1.7MB/s|DNSOK|GPT⁺
+  proxies: []
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

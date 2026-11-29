@@ -3,7 +3,7 @@ proxies:
   - http/1.1
   client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI33|5.7MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI31|3.1MB/s|DNSOK|GPT⁺-FI
   network: ws
   port: 993
   server: ifi1.modemjibi.com
@@ -14,8 +14,8 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/40.0.2214.115 Safari/537.36
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com.
@@ -25,8 +25,8 @@ proxies:
   client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇫🇮 | @WhiteDNS | FI34|1.7MB/s|DNSOK|GPT⁺-FI
-  network: tcp
+  name: 🇫🇮 | @WhiteDNS | FI32|829KB/s|DNSOK|GPT⁺-FI
+  network: raw
   port: 443
   server: mail1.besttotaldns.com
   tls: true
@@ -36,17 +36,20 @@ proxies:
   xudp: true
   servername: mail1.besttotaldns.com
 - alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇮 | @WhiteDNS | FI35|1.0MB/s|DNSOK|GPT⁺-FI
-  network: tcp
-  port: 443
-  server: 65.109.171.194
-  tls: true
-  type: vless
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers: {}
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI33|691KB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 52080
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
+  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
   xudp: true
-  servername: mail1.besttotaldns.com
