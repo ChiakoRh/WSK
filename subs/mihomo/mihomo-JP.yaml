@@ -3,7 +3,7 @@ proxies:
   - h3
   down: ''
   fingerprint: ''
-  name: 🇯🇵 | @WhiteDNS | JP136|2.7MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP338|2.3MB/s|DNSOK|GPT⁺-JP
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -13,29 +13,67 @@ proxies:
   sni: bing.com
   type: hysteria2
   up: ''
+- country: 🇺🇸US
+  name: 🇯🇵 | @WhiteDNS | JP339|1.9MB/s|DNSOK|GPT⁺-JP
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+  network: tcp
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇯🇵 | @WhiteDNS | JP340|1.7MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  xudp: true
+  servername: www.microsoft.com
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP137|2.1MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP341|1.7MB/s|DNSOK|GPT⁺-JP
   password: '123456'
-  port: 6666
-  server: 8.216.7.10
+  port: 5555
+  server: 8.216.19.169
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇯🇵 | @WhiteDNS | JP342|1.6MB/s|DNSOK|GPT⁺-JP
+  password: Bwlqh7GcFB
+  port: 53758
+  server: jpa.123069.xyz
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP138|2.0MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP343|1.6MB/s|DNSOK|GPT⁺-JP
   password: '123456'
   port: 5555
-  server: 8.209.221.90
+  server: 47.91.29.60
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP139|1.9MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP344|1.6MB/s|DNSOK|GPT⁺-JP
   password: '123456'
   port: 5555
-  server: 8.209.245.25
+  server: 8.216.9.42
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇯🇵 | @WhiteDNS | JP345|1.4MB/s|DNSOK|GPT⁺-JP
+  password: Bwlqh7GcFB
+  port: 53758
+  server: 168.138.205.100
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 🇯🇵 | @WhiteDNS | JP140|1.9MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP346|1.0MB/s|DNSOK|GPT⁺-JP
   network: tcp
   password: F3NzMNuYnG7akU2mSlBY
   port: 8443
@@ -44,10 +82,11 @@ proxies:
   sni: www.microsoft.com
   type: trojan
   udp: true
-- client-fingerprint: firefox
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP141|1.8MB/s|DNSOK|GPT⁺-JP
-  network: tcp
+  name: 🇯🇵 | @WhiteDNS | JP347|986KB/s|DNSOK|GPT⁺-JP
+  network: raw
   port: 443
   reality-opts:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
@@ -57,165 +96,15 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  xudp: true
   servername: www.microsoft.com
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP142|1.7MB/s|DNSOK|GPT⁺-JP
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers: {}
-    path: /cctv13.m3u8
-  xudp: true
-  servername: jp01.a0a.xyz
-- cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP143|1.7MB/s|DNSOK|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.216.10.204
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP144|1.7MB/s|DNSOK|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP145|1.7MB/s|DNSOK|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.216.0.168
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP146|1.6MB/s|DNSOK|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.209.199.75
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP147|1.5MB/s|DNSOK|GPT⁺-JP
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: None
-    path: /cctv13.m3u8
-  xudp: true
-- cipher: aes-128-gcm
-  name: 🇯🇵 | @WhiteDNS | JP148|1.3MB/s|DNSOK|GPT⁺-JP
-  password: Bwlqh7GcFB
-  port: 53758
-  server: 168.138.205.100
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇯🇵 | @WhiteDNS | JP149|1.3MB/s|DNSOK|GPT⁺-JP
-  password: Bwlqh7GcFB
-  port: 53758
-  server: jpa.123069.xyz
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 🇯🇵 | @WhiteDNS | JP150|1.0MB/s|DNSOK|GPT⁺-JP
-  network: tcp
+- country: 🇯🇵JP
+  name: 🇯🇵 | @WhiteDNS | JP348|982KB/s|DNSOK|GPT⁺-JP
   password: F3NzMNuYnG7akU2mSlBY
   port: 8443
   server: 193.123.160.109
   skip-cert-verify: true
-  sni: 193.123.160.109
+  sni: www.microsoft.com
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP151|1.0MB/s|DNSOK|GPT⁺-JP
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: none
-    path: /cctv13.m3u8
-  xudp: true
-  servername: none
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP152|985KB/s|DNSOK|GPT⁺-JP
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  xudp: true
-  servername: www.microsoft.com
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP153|884KB/s|DNSOK|GPT⁺-JP
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: DLYP4CSy4Ey15aYSzcYdwfW4XIuiw3_DuKunNLEDgS4
-    short-id: ''
-  server: 43.130.234.128
-  tls: true
-  type: vless
-  udp: true
-  uuid: a2d4ddd8-4d3f-49f5-b78b-bdb3eebab9a6
-  xudp: true
-  servername: www.microsoft.com
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP154|850KB/s|DNSOK|GPT⁺-JP
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: DLYP4CSy4Ey15aYSzcYdwfW4XIuiw3_DuKunNLEDgS4
-    short-id: ''
-  server: 43.130.234.128
-  tls: true
-  type: vless
-  udp: true
-  uuid: a2d4ddd8-4d3f-49f5-b78b-bdb3eebab9a6
-  xudp: true
-  servername: www.microsoft.com
-- down: ''
-  fingerprint: ''
-  name: 🇯🇵 | @WhiteDNS | JP155|561KB/s|DNSOK|GPT⁺-JP
-  obfs: ''
-  obfs-password: ''
-  password: Yuike2026cat
-  port: 8443
-  server: 43.130.234.128
-  skip-cert-verify: false
-  sni: 43-130-234-128.sslip.io
-  type: hysteria2
-  up: ''

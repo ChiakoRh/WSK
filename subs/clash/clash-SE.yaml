@@ -1,0 +1,65 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4
+  flow: xtls-rprx-vision
+  name: 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE
+  network: ws
+  port: 443
+  server: subgift2.gcorecdn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 110d9853-0dea-46ba-b907-f9c243279d17
+  ws-opts:
+    headers:
+      Host: subgift2.gcorecdn.com
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /t.me-SubGift
+  xudp: true
+  servername: subgift2.gcorecdn.com
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  encryption: mlkem768x25519plus.native.0rtt.9DC0QHo-e1PHM3Gnurp1lAjJs3J01OwjAm3vsu_xySc
+  flow: xtls-rprx-vision
+  name: 🇸🇪 | @WhiteDNS | SE19|524KB/s|DNSOK|GPT⁺-SE
+  network: ws
+  port: 443
+  server: perplexity.ai
+  tls: true
+  type: vless
+  udp: true
+  uuid: fba03168-5ee6-4880-99ac-18af4d139717
+  ws-opts:
+    headers:
+      Host: d.tmesubgift.cyou
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1606 Build/MMB29M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+    path: /t.me-SubGift
+  xudp: true
+  servername: d.tmesubgift.cyou
+proxy-groups:
+- name: SE-Auto
+  type: url-test
+  proxies:
+  - 🇸🇪 | @WhiteDNS | SE18|5.1MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE19|524KB/s|DNSOK|GPT⁺-SE
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,SE-Auto

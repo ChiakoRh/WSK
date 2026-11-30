@@ -1,0 +1,56 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 | @WhiteDNS | RU33|3.7MB/s|DNSOK|GPT⁺-PL
+  network: tcp
+  port: 31443
+  reality-opts:
+    public-key: -uB8zIro9WM-NPpiSlOLWHouzZVXibfmT-MxwkacoQ0
+    short-id: a67894cec8a930c4
+  server: 79.137.174.29
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c02759-fa39-461e-a107-8c2703ea0d59
+  xudp: true
+  servername: aneta.kosmolet.xyz
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇷🇺 | @WhiteDNS | RU34|3.0MB/s|DNSOK|GPT⁺-PL
+  network: tcp
+  port: 31443
+  reality-opts:
+    public-key: -uB8zIro9WM-NPpiSlOLWHouzZVXibfmT-MxwkacoQ0
+    short-id: a67894cec8a930c4
+  server: chika.kosmolet.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58c02759-fa39-461e-a107-8c2703ea0d59
+  xudp: true
+  servername: aneta.kosmolet.xyz
+proxy-groups:
+- name: RU-Auto
+  type: url-test
+  proxies:
+  - 🇷🇺 | @WhiteDNS | RU33|3.7MB/s|DNSOK|GPT⁺-PL
+  - 🇷🇺 | @WhiteDNS | RU34|3.0MB/s|DNSOK|GPT⁺-PL
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,RU-Auto

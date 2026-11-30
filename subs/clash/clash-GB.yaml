@@ -20,10 +20,40 @@ proxies:
       - fast.com
     path:
     - /
-  name: 🇬🇧 | @WhiteDNS | GB61|26.7MB/s|DNSOK|GPT⁺-DE
+  name: 🇬🇧 | @WhiteDNS | GB95|36.5MB/s|DNSOK|GPT⁺-DE
   network: http
   port: 443
-  server: 164.90.190.237
+  server: 64.226.66.122
+  type: vless
+  udp: true
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇬🇧 | @WhiteDNS | GB96|22.1MB/s|DNSOK|GPT⁺-GB
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+  udp: true
+- name: 🇬🇧 | @WhiteDNS | GB97|21.2MB/s|DNSOK|GPT⁺-GB
+  password: ''
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - fast.com
+    path:
+    - /
+  name: 🇬🇧 | @WhiteDNS | GB98|21.2MB/s|DNSOK|GPT⁺-GB
+  network: http
+  port: 443
+  server: 64.227.35.235
   type: vless
   udp: true
   uuid: 40992c2a-513e-4837-9594-23411fd42afd
@@ -32,26 +62,19 @@ proxies:
   http-opts:
     headers:
       Host:
-      - fast.com
+      - store.steampowered.com
     path:
     - /
-  name: 🇬🇧 | @WhiteDNS | GB62|23.7MB/s|DNSOK|GPT⁺-GB
+  name: 🇬🇧 | @WhiteDNS | GB99|20.3MB/s|DNSOK|GPT⁺-DE
   network: http
   port: 443
-  server: 64.227.35.235
+  server: 159.89.8.38
   type: vless
   udp: true
   uuid: 40992c2a-513e-4837-9594-23411fd42afd
   xudp: true
-- cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB63|21.3MB/s|DNSOK|GPT⁺-GB
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-  udp: true
 - encryption: none
-  name: 🇬🇧 | @WhiteDNS | GB64|20.2MB/s|DNSOK|GPT⁺-GB
+  name: 🇬🇧 | @WhiteDNS | GB100|15.5MB/s|DNSOK|GPT⁺-GB
   network: tcp
   port: 4443
   server: 57.129.131.200
@@ -66,25 +89,10 @@ proxies:
       - fast.com
     path:
     - /
-  name: 🇬🇧 | @WhiteDNS | GB65|8.1MB/s|DNSOK|GPT⁺-DE
+  name: 🇬🇧 | @WhiteDNS | GB101|7.9MB/s|DNSOK|GPT⁺-DE
   network: http
   port: 443
-  server: 161.35.74.112
-  type: vless
-  udp: true
-  uuid: 40992c2a-513e-4837-9594-23411fd42afd
-  xudp: true
-- encryption: none
-  http-opts:
-    headers:
-      Host:
-      - store.steampowered.com
-    path:
-    - /
-  name: 🇬🇧 | @WhiteDNS | GB66|7.9MB/s|DNSOK|GPT⁺-DE
-  network: http
-  port: 443
-  server: 159.89.8.38
+  server: 164.90.190.237
   type: vless
   udp: true
   uuid: 40992c2a-513e-4837-9594-23411fd42afd
@@ -96,42 +104,26 @@ proxies:
       - fast.com
     path:
     - /
-  name: 🇬🇧 | @WhiteDNS | GB67|7.1MB/s|DNSOK|GPT⁺-DE
+  name: 🇬🇧 | @WhiteDNS | GB102|7.9MB/s|DNSOK|GPT⁺-DE
   network: http
   port: 443
-  server: 64.226.66.122
+  server: 161.35.74.112
   type: vless
   udp: true
   uuid: 40992c2a-513e-4837-9594-23411fd42afd
   xudp: true
-- name: 🇬🇧 | @WhiteDNS | GB68|6.6MB/s|DNSOK|GPT⁺-GB
-  password: ''
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB69|6.4MB/s|DNSOK|GPT⁺-GB
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.202.215
-  type: ss
-  udp: true
 proxy-groups:
 - name: GB-Auto
   type: url-test
   proxies:
-  - 🇬🇧 | @WhiteDNS | GB61|26.7MB/s|DNSOK|GPT⁺-DE
-  - 🇬🇧 | @WhiteDNS | GB62|23.7MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB63|21.3MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB64|20.2MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB65|8.1MB/s|DNSOK|GPT⁺-DE
-  - 🇬🇧 | @WhiteDNS | GB66|7.9MB/s|DNSOK|GPT⁺-DE
-  - 🇬🇧 | @WhiteDNS | GB67|7.1MB/s|DNSOK|GPT⁺-DE
-  - 🇬🇧 | @WhiteDNS | GB68|6.6MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB69|6.4MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB95|36.5MB/s|DNSOK|GPT⁺-DE
+  - 🇬🇧 | @WhiteDNS | GB96|22.1MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB97|21.2MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB98|21.2MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB99|20.3MB/s|DNSOK|GPT⁺-DE
+  - 🇬🇧 | @WhiteDNS | GB100|15.5MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB101|7.9MB/s|DNSOK|GPT⁺-DE
+  - 🇬🇧 | @WhiteDNS | GB102|7.9MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

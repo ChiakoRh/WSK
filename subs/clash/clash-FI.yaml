@@ -13,11 +13,26 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - play.google.com
+    path:
+    - /
+  name: 🇫🇮 | @WhiteDNS | FI51|19.3MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 443
+  server: 2.29.221.253
+  type: vless
+  udp: true
+  uuid: 51b1595c-a1d1-4b11-b2de-535a72e04b12
+  xudp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI42|16.4MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI52|16.7MB/s|DNSOK|GPT⁺-FI
   network: ws
   port: 993
   server: ifi1.modemjibi.com
@@ -29,20 +44,33 @@ proxies:
     headers:
       Host: ''
       User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/70.0.3538.102 Safari/537.36
+        Gecko) Chrome/47.0.2526.111 Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com
-- name: 🇫🇮 | @WhiteDNS | FI43|12.1MB/s|DNSOK|GPT⁺-FI
-  password: ''
-  port: 8443
-  server: 65.109.184.151
-  skip-cert-verify: true
-  type: http
-  username: ''
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI53|16.2MB/s|DNSOK|GPT⁺-FI
+  network: ws
+  port: 993
+  server: ifi1.modemjibi.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/41.0.2228.0 Safari/537.36
+    path: /
+  xudp: true
+  servername: ifi1.modemjibi.com.
 - client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI44|5.9MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
+  name: 🇫🇮 | @WhiteDNS | FI54|5.9MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
   network: ws
   port: 993
   server: ifi1.modemjibi.com
@@ -54,8 +82,8 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/50.0.2661.94 Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com
@@ -63,7 +91,7 @@ proxies:
   - http/1.1
   client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI45|5.0MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI55|5.6MB/s|DNSOK|GPT⁺-FI
   network: ws
   port: 993
   server: 89.167.2.185
@@ -74,40 +102,70 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/48.0.2564.109 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.87 Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com.
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI46|4.7MB/s|DNSOK|GPT⁺-FI
-  network: ws
-  port: 993
-  server: ifi1.modemjibi.com
-  tls: true
+- encryption: mlkem768x25519plus.native.0rtt.x8try52PFaTDSgZvj01fbRsH43gXD5Dx0S3yX1QkuB8
+  name: 🇫🇮 | @WhiteDNS | FI56|5.2MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 3036
+  server: 38.17.65.129
   type: vless
   udp: true
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.103 Safari/537.36
-    path: /
+  uuid: d1ec39e3-ad7b-4b65-9f65-813696f9a04e
   xudp: true
-  servername: ifi1.modemjibi.com.
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI57|2.3MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 2053
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers: {}
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI58|735KB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 52080
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  xudp: true
 proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI42|16.4MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI43|12.1MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI44|5.9MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
-  - 🇫🇮 | @WhiteDNS | FI45|5.0MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI46|4.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI51|19.3MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI52|16.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI53|16.2MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI54|5.9MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
+  - 🇫🇮 | @WhiteDNS | FI55|5.6MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI56|5.2MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI57|2.3MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI58|735KB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

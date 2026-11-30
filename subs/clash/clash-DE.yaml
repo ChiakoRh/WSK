@@ -14,30 +14,13 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇩🇪 | @WhiteDNS | DE177|34.8MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE334|34.8MB/s|DNSOK|GPT⁺-DE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 57.129.76.233
   type: ss
   udp: true
-- encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE178|34.5MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 25927
-  server: defuse-7.hamrahnode.ir
-  type: vless
-  udp: true
-  uuid: 60f69c27-39de-44ba-8df9-b0ffd66c8c61
-  xudp: true
-- name: 🇩🇪 | @WhiteDNS | DE179|33.9MB/s|DNSOK|GPT⁺-DE
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪 | @WhiteDNS | DE180|33.8MB/s|DNSOK|GPT⁺-DE
+- name: 🇩🇪 | @WhiteDNS | DE335|33.6MB/s|DNSOK|GPT⁺-DE
   password: ''
   port: 9002
   server: 158.173.154.1
@@ -45,21 +28,25 @@ proxies:
   tls: true
   type: http
   username: ''
-- alterId: '0'
-  cipher: auto
-  name: 🇩🇪 | @WhiteDNS | DE181|27.9MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 4443
-  server: 178.105.180.142
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-  xudp: true
+- name: 🇩🇪 | @WhiteDNS | DE336|31.9MB/s|DNSOK|GPT⁺-DE
+  password: ''
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪 | @WhiteDNS | DE337|31.4MB/s|DNSOK|GPT⁺-DE
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - client-fingerprint: chrome
   encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE182|27.5MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE338|28.2MB/s|DNSOK|GPT⁺-DE
   network: raw
   port: 16893
   reality-opts:
@@ -72,24 +59,174 @@ proxies:
   uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
   xudp: true
   servername: play.google.com
-- name: 🇩🇪 | @WhiteDNS | DE183|27.1MB/s|DNSOK|GPT⁺-DE
-  password: ''
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪 | @WhiteDNS | DE184|7.2MB/s|DNSOK|GPT⁺-DE
-  password: None
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE339|23.1MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 4443
+  server: 178.105.180.142
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪 | @WhiteDNS | DE340|22.0MB/s|DNSOK|GPT⁺-DE
+  network: ws
   port: 443
-  server: 149.36.50.1
+  server: cloudflare.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
+  ws-opts:
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/54.0.2840.99 Safari/537.36
+    path: /sync
+  xudp: true
+  servername: xtdp.akaram-5624-cba.workers.dev
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  fingerprint: 2f46da1aa616ddbabd59b4ddd2338505dd0c0ed52fbabac6fa3eedc14117a06b
+  name: 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 443
+  server: cgi.tenqivo.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2bd537e6-10eb-480d-88bc-4fccd4651b7f
+  xhttp-opts:
+    host: my-site-fwy8slni.gcorecdn.com
+    mode: auto
+  xudp: true
+  servername: gcore.com
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE342|20.7MB/s|DNSOK|GPT⁺-DE|(AzadNet.t.me)
+  network: ws
+  port: 443
+  server: tether.dev
+  sub_tag: (AzadNet.t.me)
+  tls: true
+  type: vless
+  udp: true
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
+  ws-opts:
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
+    path: /sync
+  xudp: true
+  servername: xtdp.akaram-5624-cba.workers.dev
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE343|18.8MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 443
+  server: 178.218.198.55
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c
+  xhttp-opts:
+    host: mama120.baklajann.ru
+    mode: auto
+    path: /
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 0
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-concurrency: '0'
+      max-connections: '4'
+  xudp: true
+  servername: mama120.baklajann.ru
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE344|12.0MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 7443
+  server: 185.79.139.163
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c
+  xhttp-opts:
+    host: mama120.baklajann.ru
+    mode: auto
+    path: /
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 0
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-concurrency: '0'
+      max-connections: '4'
+  xudp: true
+  servername: mama120.baklajann.ru
+- cipher: aes-256-gcm
+  name: 🇩🇪 | @WhiteDNS | DE345|7.5MB/s|DNSOK|GPT⁺-DE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.204.18
+  type: ss
+  udp: true
+- name: 🇩🇪 | @WhiteDNS | DE346|7.0MB/s|DNSOK|GPT⁺-DE
+  password: None
+  port: 9002
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   username: ''
 - client-fingerprint: chrome
-  name: 🇩🇪 | @WhiteDNS | DE185|6.6MB/s|DNSOK|GPT⁺-DE
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE347|6.9MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 993
+  server: hw7.jirjirakirani.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  ws-opts:
+    headers:
+      Host: hw7.jirjirakirani.com.
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.111 Safari/537.36 MVisionPlayer/1.0.0.0
+    path: /
+  xudp: true
+  servername: hw7.jirjirakirani.com.
+- client-fingerprint: chrome
+  name: 🇩🇪 | @WhiteDNS | DE348|6.9MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 443
+  server: 104.21.13.229
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
+  ws-opts:
+    headers:
+      Host: 789156.xyz
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
+        (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /
+  xudp: true
+  servername: 789156.xyz
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE349|6.9MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 16893
   reality-opts:
@@ -102,116 +239,99 @@ proxies:
   uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
   xudp: true
   servername: play.google.com
-- alpn:
-  - http/1.1
-  client-fingerprint: safari
-  encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE186|5.4MB/s|DNSOK|GPT⁺-DE
-  network: ws
-  port: 8443
-  server: 104.17.70.206
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  ws-opts:
-    headers:
-      Host: free.sahanwickramasinghe.com
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
-    path: /
-  xudp: true
-  servername: free.sahanwickramasinghe.com
-- encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE187|3.9MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 25927
-  server: defuse-6.hamrahnode.ir
-  type: vless
-  udp: true
-  uuid: 60f69c27-39de-44ba-8df9-b0ffd66c8c61
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇩🇪 | @WhiteDNS | DE188|3.6MB/s|DNSOK|GPT⁺-DE
+- client-fingerprint: chrome
+  name: 🇩🇪 | @WhiteDNS | DE350|4.6MB/s|DNSOK|GPT⁺-GB
   network: ws
   port: 443
-  server: bot-tun-skbmcy.samanidempire.org
+  server: 172.67.160.188
   tls: true
   type: vless
   udp: true
-  uuid: 06c879d1-5910-4324-b6a7-da40811bc463
+  uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
   ws-opts:
     headers:
-      Host: bot-tun-skbmcy.samanidempire.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/54.0.2840.71 Safari/537.36
-    path: /ee342ab7
+      Host: wandering-river-cd33.mramezanian1375.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
+    path: /87fab74555d6e093
   xudp: true
-  servername: bot-tun-skbmcy.samanidempire.org
-- client-fingerprint: chrome
-  name: 🇩🇪 | @WhiteDNS | DE189|2.4MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 1310
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-  server: p2real1.greewebservices.ir
+  servername: wandering-river-cd33.mramezanian1375.workers.dev
+- client-fingerprint: firefox
+  name: 🇩🇪 | @WhiteDNS | DE351|4.3MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 31020
+  server: 94.183.180.93
   tls: true
   type: vless
   udp: true
-  uuid: 975223b8-1480-4f43-b002-96a9e7c36685
+  uuid: 9b7f08de-f72c-46d1-a15c-f39fbfd12967
+  xhttp-opts:
+    host: a996.gofuc7f.ir
+    mode: auto
+    path: /o2/direct/
+    sc-max-each-post-bytes: 1000000
+    sc-min-posts-interval-ms: 30
+    x-padding-bytes: 50-250
   xudp: true
-  servername: play.googleapis.com
+  servername: a996.gofuc7f.ir
 - client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE190|1007KB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo
-    short-id: fac9ca37589c58de
-  server: p2tun1.greewebservices.ir
+  name: 🇩🇪 | @WhiteDNS | DE352|3.0MB/s|DNSOK|GPT⁺-GB
+  network: ws
+  port: 443
+  server: 104.21.14.228
   tls: true
   type: vless
   udp: true
-  uuid: 975223b8-1480-4f43-b002-96a9e7c36685
+  uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
+  ws-opts:
+    headers:
+      Host: wandering-river-cd33.mramezanian1375.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/61.0.3163.79 Safari/537.36
+    path: /87fab74555d6e093
   xudp: true
-  servername: www.aparat.com
+  servername: wandering-river-cd33.mramezanian1375.workers.dev
 - client-fingerprint: chrome
-  name: 🇩🇪 | @WhiteDNS | DE191|603KB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 3435
-  reality-opts:
-    public-key: MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o
-    short-id: e3085d4fc679ba12
-  server: areal2.greewebservices.ir
+  name: 🇩🇪 | @WhiteDNS | DE353|2.9MB/s|DNSOK|GPT⁺-GB
+  network: ws
+  port: 443
+  server: wandering-river-cd33.mramezanian1375.workers.dev
   tls: true
   type: vless
   udp: true
-  uuid: 975223b8-1480-4f43-b002-96a9e7c36685
+  uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like
+        Gecko) Chrome/26.0.1410.64 Safari/537.31
+    path: /87fab74555d6e093
   xudp: true
-  servername: play.googleapis.com
+  servername: wandering-river-cd33.mramezanian1375.workers.dev
 proxy-groups:
 - name: DE-Auto
   type: url-test
   proxies:
-  - 🇩🇪 | @WhiteDNS | DE177|34.8MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE178|34.5MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE179|33.9MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE180|33.8MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE181|27.9MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE182|27.5MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE183|27.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE184|7.2MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE185|6.6MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE186|5.4MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE187|3.9MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE188|3.6MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE189|2.4MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE190|1007KB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE191|603KB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE334|34.8MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE335|33.6MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE336|31.9MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE337|31.4MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE338|28.2MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE339|23.1MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE340|22.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE341|21.6MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE342|20.7MB/s|DNSOK|GPT⁺-DE|(AzadNet.t.me)
+  - 🇩🇪 | @WhiteDNS | DE343|18.8MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE344|12.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE345|7.5MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE346|7.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE347|6.9MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE348|6.9MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE349|6.9MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE350|4.6MB/s|DNSOK|GPT⁺-GB
+  - 🇩🇪 | @WhiteDNS | DE351|4.3MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE352|3.0MB/s|DNSOK|GPT⁺-GB
+  - 🇩🇪 | @WhiteDNS | DE353|2.9MB/s|DNSOK|GPT⁺-GB
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
