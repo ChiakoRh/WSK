@@ -13,27 +13,27 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇧🇷 | @WhiteDNS | BR12|1.1MB/s|DNSOK|GPT⁺-BR
+  name: 🇮🇷 | @WhiteDNS | IR2|6.0MB/s|DNSOK|GPT⁺-FI
   network: tcp
-  port: 64552
+  port: 8465
   reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  server: 172.233.27.145
+    public-key: ecn2juhJ87YF78cjPmghdeqBENioim4jiXgIEaCa4VE
+    short-id: b4ce2cc61c33ec16
+  server: 5.222.5.234
   tls: true
   type: vless
   udp: true
-  uuid: 504b7143-71e0-4cf0-909b-5ff271bd03d6
+  uuid: 06209a84-62d1-46a9-b042-0759bf147c68
   xudp: true
-  servername: www.cloudflare.com
+  servername: fi-edge.airlinesvpn.com
 proxy-groups:
-- name: BR-Auto
+- name: IR-Auto
   type: url-test
   proxies:
-  - 🇧🇷 | @WhiteDNS | BR12|1.1MB/s|DNSOK|GPT⁺-BR
+  - 🇮🇷 | @WhiteDNS | IR2|6.0MB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,BR-Auto
+- MATCH,IR-Auto
