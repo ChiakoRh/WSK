@@ -1,52 +1,18 @@
 proxies:
 - client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇬 | @WhiteDNS | SG84|2.4MB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG99|2.7MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 443
-  reality-opts:
-    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-    short-id: e1c483f9d4437d42
-  server: 47.84.226.221
+  server: free.server.darknetlk.com
   tls: true
   type: vless
   udp: true
-  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
   xudp: true
-  servername: www.samsung.com
-- name: 🇸🇬 | @WhiteDNS | SG85|2.1MB/s|DNSOK|GPT⁺-IN
-  network: ws
-  port: 14430
-  server: 13.140.56.100
-  type: vless
-  udp: true
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /vless
-  xudp: true
+  servername: free.server.darknetlk.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇸🇬 | @WhiteDNS | SG86|1.8MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  port: 10444
-  reality-opts:
-    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
-    short-id: 8debcf36f1cc69ff
-  server: 147.93.173.45
-  tls: true
-  type: vless
-  udp: true
-  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
-  xudp: true
-  servername: video.yandex.ru
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇬 | @WhiteDNS | SG87|1.6MB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG100|2.5MB/s|DNSOK|GPT⁺-SG
   network: raw
   port: 443
   reality-opts:
@@ -61,27 +27,40 @@ proxies:
   servername: www.samsung.com
 - alterId: '0'
   cipher: auto
-  name: 🇸🇬 | @WhiteDNS | SG88|1.4MB/s|DNSOK|GPT⁺-SG
-  network: ws
-  port: 54327
-  server: 8.222.172.146
+  name: 🇸🇬 | @WhiteDNS | SG101|2.4MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 443
+  server: nsg1.anyco.vip
   skip-cert-verify: false
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  ws-opts:
-    headers: {}
-    path: /pages
+  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1
   xudp: true
-- cipher: 2022-blake3-aes-256-gcm
-  name: 🇸🇬 | @WhiteDNS | SG89|1.3MB/s|DNSOK|GPT⁺-SG
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-  port: 14384
-  server: 129.150.59.74
+  servername: nsg1.anyco.vip
+- cipher: chacha20-ietf-poly1305
+  name: 🇸🇬 | @WhiteDNS | SG102|2.2MB/s|DNSOK|GPT⁺-SG
+  password: mXUlAb2kektPns0ThbCPmA
+  port: 1081
+  server: sg.sth-outline.giize.com
   type: ss
   udp: true
-- name: 🇸🇬 | @WhiteDNS | SG90|1.1MB/s|DNSOK|GPT⁺-IN
+- cipher: rc4-md5
+  name: 🇸🇬 | @WhiteDNS | SG103|2.2MB/s|DNSOK|GPT⁺-SG
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.236
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 | @WhiteDNS | SG104|2.0MB/s|DNSOK|GPT⁺-SG
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  type: ss
+  udp: true
+- encryption: none
+  name: 🇸🇬 | @WhiteDNS | SG105|1.9MB/s|DNSOK|GPT⁺-IN
   network: ws
   port: 14430
   server: 13.140.56.100
@@ -91,9 +70,82 @@ proxies:
   ws-opts:
     headers:
       Host: 13.140.56.100
-      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; de-de; SAMSUNG GT-I9195 Build/KOT49H)
-        AppleWebKit/537.36 (KHTML, like Gecko) Version/1.5 Chrome/28.0.1500.94 Mobile
-        Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/64.0.3282.186 Safari/537.36
     path: /vless
   xudp: true
-  servername: 13.140.56.100
+- cipher: chacha20-ietf-poly1305
+  name: 🇸🇬 | @WhiteDNS | SG106|1.8MB/s|DNSOK|GPT⁺-SG
+  password: vuguVfag2Zt5GjVeOGAp4A
+  port: 1081
+  server: sg.sth-outline.giize.com
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇬 | @WhiteDNS | SG107|1.7MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 10444
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  server: 147.93.173.45
+  tls: true
+  type: vless
+  udp: true
+  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
+  xudp: true
+  servername: video.yandex.ru
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇸🇬 | @WhiteDNS | SG108|1.4MB/s|DNSOK|GPT⁺-SG
+  network: ws
+  port: 54327
+  server: 8.222.172.146
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  ws-opts:
+    headers:
+      Host: 8.222.172.146
+    path: /pages
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇬 | @WhiteDNS | SG109|1.3MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  server: 47.84.226.221
+  tls: true
+  type: vless
+  udp: true
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  xudp: true
+  servername: www.samsung.com
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇸🇬 | @WhiteDNS | SG110|1.2MB/s|DNSOK|GPT⁺-SG
+  network: ws
+  port: 54327
+  server: 8.222.172.146
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  ws-opts:
+    headers:
+      Host: 8.222.172.146
+    path: /pages
+  xudp: true
+  servername: 8.222.172.146

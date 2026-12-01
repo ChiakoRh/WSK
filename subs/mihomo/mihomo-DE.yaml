@@ -1,5 +1,33 @@
 proxies:
-- name: 🇩🇪 | @WhiteDNS | DE157|27.6MB/s|DNSOK|GPT⁺-DE
+- name: 🇩🇪 | @WhiteDNS | DE315|33.9MB/s|DNSOK|GPT⁺-DE
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪 | @WhiteDNS | DE316|30.4MB/s|DNSOK|GPT⁺-DE
+  password: ''
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE317|27.4MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 4443
+  server: 178.105.180.142
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  xudp: true
+- name: 🇩🇪 | @WhiteDNS | DE318|24.4MB/s|DNSOK|GPT⁺-DE
   password: None
   port: 443
   server: 149.36.50.1
@@ -7,62 +35,287 @@ proxies:
   tls: true
   type: http
   username: ''
+- alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE319|23.1MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 2087
+  server: 185.148.104.216
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  ws-opts:
+    headers:
+      Host: vpn.parsvisit.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/56.0.2924.87 Safari/537.36
+    path: /
+  xudp: true
+  servername: vpn.parsvisit.org
+- name: 🇩🇪 | @WhiteDNS | DE320|22.6MB/s|DNSOK|GPT⁺-DE
+  password: ''
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- client-fingerprint: chrome
+  name: 🇩🇪 | @WhiteDNS | DE321|21.3MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 2087
+  server: 66.81.247.149
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  ws-opts:
+    headers:
+      Host: vpn.parsvisit.org
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1; HUAWEI CUN-L22 Build/HUAWEICUN-L22;
+        wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/62.0.3202.84
+        Mobile Safari/537.36
+    path: /
+  xudp: true
+  servername: vpn.parsvisit.org
+- encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE322|20.5MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 2053
+  server: ci.cloudof1.ir
+  type: vless
+  udp: true
+  uuid: 74fa9614-75e9-469c-9cce-337928c1404a
+  xudp: true
+- alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE323|18.8MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 2087
+  server: 104.24.92.11
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  ws-opts:
+    headers:
+      Host: vpn.parsvisit.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/68.0.3440.1805 Safari/537.36 MVisionPlayer/1.0.0.0
+    path: /
+  xudp: true
+  servername: vpn.parsvisit.org
+- alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE324|16.3MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 2087
+  server: 159.246.55.98
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  ws-opts:
+    headers:
+      Host: vpn.parsvisit.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /
+  xudp: true
+  servername: vpn.parsvisit.org
 - cipher: aes-256-gcm
-  name: 🇩🇪 | @WhiteDNS | DE158|26.6MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE325|7.6MB/s|DNSOK|GPT⁺-DE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
   type: ss
   udp: true
-- encryption: mlkem768x25519plus.native.0rtt.3Q1ZNHVMFKULrSkxiOyi8rtqOxFefJTYo0-d4KiRQHY
-  http-opts:
-    headers:
-      Host:
-      - dynu.com
-    path:
-    - /
-  name: 🇩🇪 | @WhiteDNS | DE159|25.9MB/s|DNSOK|GPT⁺-DE
-  network: http
-  port: 2092
-  server: 91.107.181.178
-  type: vless
-  udp: true
-  uuid: 3d0604d1-e9c6-4bf5-9fdf-58397dc264f0
-  xudp: true
-- client-fingerprint: chrome
+- alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
   encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE160|24.6MB/s|DNSOK|GPT⁺-DE
-  network: raw
-  port: 16893
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  server: 91.107.185.86
+  name: 🇩🇪 | @WhiteDNS | DE326|7.0MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 2087
+  server: vpn.parsvisit.org
   tls: true
   type: vless
   udp: true
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  ws-opts:
+    headers:
+      Host: vpn.parsvisit.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/58.0.3029.81 Safari/537.36
+    path: /
   xudp: true
-  servername: play.google.com
-- cipher: aes-256-gcm
-  name: 🇩🇪 | @WhiteDNS | DE161|22.6MB/s|DNSOK|GPT⁺-DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.129.76.233
+  servername: vpn.parsvisit.org
+- client-fingerprint: chrome
+  name: 🇩🇪 | @WhiteDNS | DE327|7.0MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 443
+  server: 216.24.57.15
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ee0d2aa-867e-a77e-9538-2edfc0b242aa
+  ws-opts:
+    headers:
+      Host: four04-rd37.onrender.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/68.0.3440.106 Safari/537.36
+    path: /ws/2ee0d2aa-867e-a77e-9538-2edfc0b242aafp=firefoxfp=chromefp=chrome
+  xudp: true
+  servername: four04-rd37.onrender.com
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE328|6.7MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 443
+  server: 178.218.198.55
+  tls: true
+  type: vless
+  udp: true
+  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
+  xhttp-opts:
+    host: mama120.baklajann.ru
+    mode: auto
+    path: /
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 0
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-concurrency: '0'
+      max-connections: '4'
+  xudp: true
+  servername: mama120.baklajann.ru
+- alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE329|6.5MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 2087
+  server: 147.185.161.52
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  ws-opts:
+    headers:
+      Host: vpn.parsvisit.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/56.0.2924.87 Safari/537.36
+    path: /
+  xudp: true
+  servername: vpn.parsvisit.org
+- alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE330|6.1MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 2087
+  server: 104.16.241.99
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  ws-opts:
+    headers:
+      Host: vpn.parsvisit.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/34.0.1847.131 Safari/537.36
+    path: /
+  xudp: true
+  servername: vpn.parsvisit.org
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE331|5.3MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 7443
+  server: 185.79.139.163
+  tls: true
+  type: vless
+  udp: true
+  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
+  xhttp-opts:
+    host: mama120.baklajann.ru
+    mode: auto
+    path: /
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 0
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-concurrency: '0'
+      max-connections: '4'
+  xudp: true
+  servername: mama120.baklajann.ru
+- alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE332|4.9MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 2087
+  server: 89.116.161.228
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  ws-opts:
+    headers:
+      Host: vpn.parsvisit.org
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /
+  xudp: true
+  servername: vpn.parsvisit.org
+- cipher: xchacha20-ietf-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE333|4.0MB/s|DNSOK|GPT⁺-DE
+  password: A1HOFF4+qLDckdnVKpNe6lmqQpy4LKqsGjGUcqhHpUI=
+  port: 8080
+  server: 185.27.45.79
   type: ss
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE162|7.2MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 16893
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  server: 91.107.185.86
-  tls: true
-  type: vless
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE334|787KB/s|DNSOK|GPT⁺-DE
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+  port: 32
+  server: 85.155.226.232
+  type: ss
   udp: true
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  xudp: true
-  servername: play.google.com
+- cipher: aes-256-gcm
+  name: 🇩🇪 | @WhiteDNS | DE335|565KB/s|DNSOK|GPT⁺-DE
+  password: itzvpn@321
+  port: 8388
+  server: 178.162.254.38
+  type: ss
+  udp: true

@@ -13,9 +13,48 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- alpn:
+  - h3
+  down: ''
+  fingerprint: ''
+  name: 🇯🇵 | @WhiteDNS | JP214|2.7MB/s|DNSOK|GPT⁺-JP
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵 | @WhiteDNS | JP138|2.4MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP215|2.4MB/s|DNSOK|GPT⁺-JP
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria2
+  up: ''
+  disable-sni: true
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵 | @WhiteDNS | JP216|2.4MB/s|DNSOK|GPT⁺-JP
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵 | @WhiteDNS | JP217|2.2MB/s|DNSOK|GPT⁺-JP
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -27,15 +66,22 @@ proxies:
   up: ''
   disable-sni: true
 - cipher: aes-256-gcm
-  country: 🇯🇵 JP
-  name: 🇯🇵 | @WhiteDNS | JP139|2.0MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP218|1.7MB/s|DNSOK|GPT⁺-JP
   password: '123456'
   port: 5555
-  server: 47.91.31.150
+  server: 8.209.199.75
   type: ss
-- client-fingerprint: firefox
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇯🇵 | @WhiteDNS | JP219|1.7MB/s|DNSOK|GPT⁺-JP
+  password: r711ALsXTIQgmPTvUCqVkw
+  port: 1081
+  server: jp.sth-outline.giize.com
+  type: ss
+  udp: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP140|1.8MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP220|1.6MB/s|DNSOK|GPT⁺-JP
   network: tcp
   port: 443
   reality-opts:
@@ -48,69 +94,23 @@ proxies:
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
   xudp: true
   servername: www.microsoft.com
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP141|1.8MB/s|DNSOK|GPT⁺-JP
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  xudp: true
-  servername: www.microsoft.com
-- cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP142|1.7MB/s|DNSOK|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.216.8.135
+- cipher: aes-128-gcm
+  name: 🇯🇵 | @WhiteDNS | JP221|1.6MB/s|DNSOK|GPT⁺-JP
+  password: Bwlqh7GcFB
+  port: 53758
+  server: 168.138.205.100
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇯🇵 | @WhiteDNS | JP143|1.7MB/s|DNSOK|GPT⁺-JP
-  password: d050aca3-9df2-4461-90ec-92373c1d7636
-  port: 44184
-  server: v2jp.k1.ssnss.live
-  skip-cert-verify: false
-  type: trojan
-  udp: true
-  network: tcp
-  sni: v2jp.k1.ssnss.live
-- country: 🇯🇵JP
-  name: 🇯🇵 | @WhiteDNS | JP144|1.7MB/s|DNSOK|GPT⁺-JP
-  password: d050aca3-9df2-4461-90ec-92373c1d7636
-  port: 44184
-  server: v2jp.k1.ssnss.live
-  skip-cert-verify: true
-  sni: v2jp.k1.ssnss.live
-  type: trojan
-  udp: true
-  network: tcp
-- client-fingerprint: chrome
-  name: 🇯🇵 | @WhiteDNS | JP145|1.6MB/s|DNSOK|GPT⁺-JP
-  network: tcp
-  password: +vuY9gGdZ/h7Yk4Q
-  port: 443
-  server: xinbulongdong.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
-  sni: xinbulongdong.com
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP146|1.6MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP222|1.5MB/s|DNSOK|GPT⁺-JP
   password: '123456'
   port: 5555
-  server: 8.211.128.146
+  server: 8.211.130.59
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP147|1.3MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP223|1.5MB/s|DNSOK|GPT⁺-JP
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -124,9 +124,32 @@ proxies:
     path: /vless
   xudp: true
   servername: 168.110.63.247
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇯🇵 | @WhiteDNS | JP224|1.3MB/s|DNSOK|GPT⁺-JP
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  xudp: true
+  servername: www.microsoft.com
+- cipher: chacha20-ietf-poly1305
+  name: 🇯🇵 | @WhiteDNS | JP225|1.2MB/s|DNSOK|GPT⁺-JP
+  password: JGDTowVz1zQjcA3II5u6mA
+  port: 1081
+  server: jp.sth-outline.giize.com
+  type: ss
+  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP148|1.0MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP226|1.1MB/s|DNSOK|GPT⁺-JP
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -136,40 +159,35 @@ proxies:
   udp: true
   uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
   ws-opts:
-    headers: {}
+    headers:
+      Host: 168.110.63.247
     path: /vless
   xudp: true
-- cipher: aes-128-gcm
-  name: 🇯🇵 | @WhiteDNS | JP149|854KB/s|DNSOK|GPT⁺-JP
-  password: Bwlqh7GcFB
-  port: 53758
-  server: 168.138.205.100
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇯🇵 | @WhiteDNS | JP150|648KB/s|DNSOK|GPT⁺-JP
-  password: Bwlqh7GcFB
-  port: 53758
-  server: jpa.123069.xyz
+- cipher: chacha20-ietf-poly1305
+  name: 🇯🇵 | @WhiteDNS | JP227|1.1MB/s|DNSOK|GPT⁺-JP
+  password: l687GgWVkR2hOKCmp799zA
+  port: 1081
+  server: jp.sth-outline.giize.com
   type: ss
   udp: true
 proxy-groups:
 - name: JP-Auto
   type: url-test
   proxies:
-  - 🇯🇵 | @WhiteDNS | JP138|2.4MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP139|2.0MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP140|1.8MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP141|1.8MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP142|1.7MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP143|1.7MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP144|1.7MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP145|1.6MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP146|1.6MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP147|1.3MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP148|1.0MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP149|854KB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP150|648KB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP214|2.7MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP215|2.4MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP216|2.4MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP217|2.2MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP218|1.7MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP219|1.7MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP220|1.6MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP221|1.6MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP222|1.5MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP223|1.5MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP224|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP225|1.2MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP226|1.1MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP227|1.1MB/s|DNSOK|GPT⁺-JP
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

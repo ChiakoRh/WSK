@@ -13,27 +13,20 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇮🇷 | @WhiteDNS | IR2|6.0MB/s|DNSOK|GPT⁺-FI
+- name: 🇻🇳 | @WhiteDNS | VN15|1.8MB/s|DNSOK|GPT⁺-VN
   network: tcp
-  port: 8465
-  reality-opts:
-    public-key: ecn2juhJ87YF78cjPmghdeqBENioim4jiXgIEaCa4VE
-    short-id: b4ce2cc61c33ec16
-  server: 5.222.5.234
-  tls: true
+  port: 2086
+  server: 150.95.109.109
   type: vless
   udp: true
-  uuid: 06209a84-62d1-46a9-b042-0759bf147c68
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
   xudp: true
-  servername: fi-edge.airlinesvpn.com
 proxy-groups:
-- name: IR-Auto
+- name: VN-Auto
   type: url-test
   proxies:
-  - 🇮🇷 | @WhiteDNS | IR2|6.0MB/s|DNSOK|GPT⁺-FI
+  - 🇻🇳 | @WhiteDNS | VN15|1.8MB/s|DNSOK|GPT⁺-VN
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,IR-Auto
+- MATCH,VN-Auto
