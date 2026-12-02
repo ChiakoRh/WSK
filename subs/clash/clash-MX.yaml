@@ -13,26 +13,27 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: firefox
-  name: 🇮🇹 | @WhiteDNS | IT94|3.5MB/s|DNSOK|GPT⁺-IT
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇲🇽 | @WhiteDNS | MX15|1.7MB/s|DNSOK|GPT⁺-MX
   network: tcp
-  port: 8553
+  port: 61263
   reality-opts:
-    public-key: puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI
-    short-id: 0c519095
-  server: 213.183.45.22
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  server: 40.233.14.223
   tls: true
   type: vless
   udp: true
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  uuid: 5445f463-c444-47f7-aeb6-9800b6f89715
   xudp: true
-  servername: www.samsung.com
+  servername: www.cloudflare.com
 proxy-groups:
-- name: IT-Auto
+- name: MX-Auto
   type: url-test
   proxies:
-  - 🇮🇹 | @WhiteDNS | IT94|3.5MB/s|DNSOK|GPT⁺-IT
+  - 🇲🇽 | @WhiteDNS | MX15|1.7MB/s|DNSOK|GPT⁺-MX
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,IT-Auto
+- MATCH,MX-Auto

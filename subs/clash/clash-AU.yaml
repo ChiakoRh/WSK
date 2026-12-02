@@ -13,32 +13,24 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alpn:
-  - ''
-  alterId: '0'
+- alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - tms.dingtalk.com
-    path:
-    - /
-  name: 🇮🇪 | @WhiteDNS | IE18|17.5MB/s|DNSOK|GPT⁺-IE
-  network: http
-  port: 59236
-  server: 54.229.151.97
+  name: 🇦🇺 | @WhiteDNS | AU8|1.1MB/s|DNSOK|GPT⁺-AU
+  network: tcp
+  port: 8080
+  server: 15.135.210.138
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: 2387bfbc-10a6-4bd7-dc55-7cba954ce6e8
+  uuid: 7afb37ac-f83f-40f6-bd78-b22ec23b1b88
   xudp: true
 proxy-groups:
-- name: IE-Auto
+- name: AU-Auto
   type: url-test
   proxies:
-  - 🇮🇪 | @WhiteDNS | IE18|17.5MB/s|DNSOK|GPT⁺-IE
+  - 🇦🇺 | @WhiteDNS | AU8|1.1MB/s|DNSOK|GPT⁺-AU
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,IE-Auto
+- MATCH,AU-Auto
