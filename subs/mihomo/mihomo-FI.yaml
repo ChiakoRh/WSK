@@ -1,39 +1,24 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI71|13.7MB/s|DNSOK|GPT⁺-FI
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI68|9.5MB/s|DNSOK|GPT⁺-FI
   network: tcp
-  port: 443
-  server: 89.167.80.209
+  port: 23545
+  reality-opts:
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+  server: 45.15.186.177
   tls: true
   type: vless
   udp: true
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
   xudp: true
-  servername: edge-test-01.arrowinout.com
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI72|5.8MB/s|DNSOK|GPT⁺-FI
-  network: ws
-  port: 993
-  server: ifi1.modemjibi.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/56.0.2924.87 Safari/537.36
-    path: /
-  xudp: true
-  servername: ifi1.modemjibi.com
+  servername: fi-1.udpstream.shop
 - alpn:
   - http/1.1
   client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI73|5.7MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI69|5.3MB/s|DNSOK|GPT⁺-FI
   network: ws
   port: 993
   server: 89.167.2.185
@@ -44,13 +29,13 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/42.0.2311.90 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com.
 - client-fingerprint: firefox
-  name: 🇫🇮 | @WhiteDNS | FI74|5.6MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI70|5.0MB/s|DNSOK|GPT⁺-FI
   network: ws
   port: 993
   server: 89.167.2.185
@@ -61,33 +46,14 @@ proxies:
   ws-opts:
     headers:
       Host: ifi1.modemjibi.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/55.0.2883.87 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇫🇮 | @WhiteDNS | FI75|5.3MB/s|DNSOK|GPT⁺-FI
-  network: ws
-  port: 993
-  server: ifi1.modemjibi.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  ws-opts:
-    headers:
-      Host: ifi1.modemjibi.com.
-      User-Agent: Mozilla/5.0 (Windows NT 6.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/49.0.2623.112 Safari/537.36
-    path: /
-  xudp: true
-  servername: ifi1.modemjibi.com.
 - client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI76|5.3MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
+  name: 🇫🇮 | @WhiteDNS | FI71|5.0MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
   network: ws
   port: 993
   server: ifi1.modemjibi.com
@@ -99,8 +65,45 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Redmi Note 4 Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/46.0.2490.71 Safari/537.36
+    path: /
+  xudp: true
+  servername: ifi1.modemjibi.com
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇫🇮 | @WhiteDNS | FI72|2.6MB/s|DNSOK|GPT⁺-FI
+  network: ws
+  port: 993
+  server: ifi1.modemjibi.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  ws-opts:
+    headers:
+      Host: ifi1.modemjibi.com.
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532G Build/MMB29T) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/63.0.3239.83 Mobile Safari/537.36
+    path: /
+  xudp: true
+  servername: ifi1.modemjibi.com.
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI73|1.3MB/s|DNSOK|GPT⁺-FI
+  network: ws
+  port: 993
+  server: ifi1.modemjibi.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com
@@ -109,16 +112,18 @@ proxies:
   alterId: '0'
   cipher: auto
   http-opts:
-    headers: {}
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI77|1.3MB/s|DNSOK|GPT⁺
+  name: 🇫🇮 | @WhiteDNS | FI74|687KB/s|DNSOK|GPT⁺-FI
   network: http
-  port: 52080
+  port: 2053
   server: 185.212.149.7
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
   xudp: true
