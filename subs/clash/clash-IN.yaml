@@ -13,36 +13,112 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇮🇳 | @WhiteDNS | IN26|3.3MB/s|DNSOK|GPT⁺-IN
-  password: 806a291d6fa98489025802ae1285df63811ed499011dcf35
-  plugin: v2ray-plugin
-  plugin-opts:
-    host: india.astroapps.io
-    mode: websocket
-    path: /d282ea66de9394f68a3e792e
-    tls: true
-  port: 443
-  server: india.astroapps.io
-  type: ss
-  udp: true
-- encryption: none
-  name: 🇮🇳 | @WhiteDNS | IN27|2.7MB/s|DNSOK|GPT⁺-IN
+- client-fingerprint: chrome
+  name: 🇮🇳 | @WhiteDNS | IN33|2.0MB/s|DNSOK|GPT⁺-IN
   network: ws
-  port: 14430
-  server: 13.140.56.100
+  port: 443
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  tls: true
   type: vless
   udp: true
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
   ws-opts:
     headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/31.0.1650.57 Safari/537.36
-    path: /vless
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
+    path: /0175469f14317d82
   xudp: true
-- encryption: none
-  name: 🇮🇳 | @WhiteDNS | IN28|1.3MB/s|DNSOK|GPT⁺-IN
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇮🇳 | @WhiteDNS | IN34|1.8MB/s|DNSOK|GPT⁺-IN
+  network: ws
+  port: 80
+  server: 152.67.8.205
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  ws-opts:
+    headers: {}
+    path: /
+  xudp: true
+  servername: 🇮🇳in-152.67.8.205-5695 | 3.252mb
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇮🇳 | @WhiteDNS | IN35|1.4MB/s|DNSOK|GPT⁺-IN
+  network: ws
+  port: 80
+  server: 152.67.8.205
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  ws-opts:
+    headers: {}
+    path: /
+  xudp: true
+  servername: 🇮🇳in-152.67.8.205-0128 | 0.582mb
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇮🇳 | @WhiteDNS | IN36|1.3MB/s|DNSOK|GPT⁺
+  network: ws
+  port: 80
+  server: 152.67.8.205
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  ws-opts:
+    headers: {}
+    path: /
+  xudp: true
+  servername: 🇮🇳IN-152.67.8.205-0278 | 0.164MB
+- alterId: 0
+  cipher: auto
+  name: 🇮🇳 | @WhiteDNS | IN37|1.1MB/s|DNSOK|GPT⁺
+  network: ws
+  port: 80
+  server: 152.67.8.205
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  ws-opts:
+    headers: {}
+    path: /
+  xudp: true
+  servername: in-152.67.8.205-0200
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇮🇳 | @WhiteDNS | IN38|892KB/s|DNSOK|GPT⁺-IN
+  network: ws
+  port: 80
+  server: 152.67.8.205
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  ws-opts:
+    headers: {}
+    path: /
+  xudp: true
+  servername: 🇮🇳in-152.67.8.205-0278 | 0.158mb
+- name: 🇮🇳 | @WhiteDNS | IN39|771KB/s|DNSOK|GPT⁺-IN
   network: ws
   port: 14430
   server: 13.140.56.100
@@ -52,8 +128,8 @@ proxies:
   ws-opts:
     headers:
       Host: 13.140.56.100
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/65.0.3325.181 Safari/537.36
     path: /vless
   xudp: true
   servername: 13.140.56.100
@@ -61,9 +137,13 @@ proxy-groups:
 - name: IN-Auto
   type: url-test
   proxies:
-  - 🇮🇳 | @WhiteDNS | IN26|3.3MB/s|DNSOK|GPT⁺-IN
-  - 🇮🇳 | @WhiteDNS | IN27|2.7MB/s|DNSOK|GPT⁺-IN
-  - 🇮🇳 | @WhiteDNS | IN28|1.3MB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN33|2.0MB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN34|1.8MB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN35|1.4MB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN36|1.3MB/s|DNSOK|GPT⁺
+  - 🇮🇳 | @WhiteDNS | IN37|1.1MB/s|DNSOK|GPT⁺
+  - 🇮🇳 | @WhiteDNS | IN38|892KB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN39|771KB/s|DNSOK|GPT⁺-IN
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

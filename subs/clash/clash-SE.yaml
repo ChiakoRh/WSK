@@ -13,43 +13,45 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4
-  flow: xtls-rprx-vision
-  name: 🇸🇪 | @WhiteDNS | SE31|7.0MB/s|DNSOK|GPT⁺-SE
-  network: ws
-  port: 443
-  server: subgift3.gcorecdn.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2f9402-2d4d-485f-872a-381a6ef28d57
-  ws-opts:
-    headers:
-      Host: subgift3.gcorecdn.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /t.me-SubGift
-  xudp: true
-  servername: subgift3.gcorecdn.com
 - alpn:
   - http/1.1
   client-fingerprint: unsafe
-  encryption: mlkem768x25519plus.native.0rtt.mk-Ghe5mEqyBu0IdBYJfAgVaiL3NiFY3B-WtmnLKjD4
+  encryption: mlkem768x25519plus.native.0rtt.1NcyCu6ue5CKimjX6AHfULKg5BOqMRfT6UoU0-kIXVU
   flow: xtls-rprx-vision
-  name: 🇸🇪 | @WhiteDNS | SE32|2.7MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE27|5.5MB/s|DNSOK|GPT⁺-SE
   network: ws
   port: 443
   server: perplexity.ai
   tls: true
   type: vless
   udp: true
-  uuid: 94e8156c-85bf-4957-8a9d-41e58c5e353d
+  uuid: 53898a0c-ccc7-493b-b2aa-bf5201047d6e
+  ws-opts:
+    headers:
+      Host: server39.subgift.ir
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/34.0.1847.131 Safari/537.36
+    path: /t.me-SubGift
+  xudp: true
+  servername: server39.subgift.ir
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  encryption: mlkem768x25519plus.native.0rtt.mk-Ghe5mEqyBu0IdBYJfAgVaiL3NiFY3B-WtmnLKjD4
+  name: 🇸🇪 | @WhiteDNS | SE28|5.0MB/s|DNSOK|GPT⁺-SE
+  network: ws
+  port: 443
+  server: perplexity.ai
+  tls: true
+  type: vless
+  udp: true
+  uuid: c0a76bfb-d1b4-41a5-84bc-36d608a80934
   ws-opts:
     headers:
       Host: now.subgift5net.cyou
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/65.0.3325.181 Safari/537.36
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi Note 5A Build/N2G47H; wv)
+        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile
+        Safari/537.36
     path: /t.me-SubGift
   xudp: true
   servername: now.subgift5net.cyou
@@ -57,8 +59,8 @@ proxy-groups:
 - name: SE-Auto
   type: url-test
   proxies:
-  - 🇸🇪 | @WhiteDNS | SE31|7.0MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE32|2.7MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE27|5.5MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE28|5.0MB/s|DNSOK|GPT⁺-SE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
