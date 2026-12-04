@@ -1,5 +1,5 @@
 proxies:
-- name: 🇬🇧 | @WhiteDNS | GB123|23.5MB/s|DNSOK|GPT⁺-GB
+- name: 🇬🇧 | @WhiteDNS | GB70|21.6MB/s|DNSOK|GPT⁺-GB
   network: tcp
   port: 4443
   server: 57.129.131.200
@@ -7,22 +7,7 @@ proxies:
   udp: true
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   xudp: true
-- cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB124|21.1MB/s|DNSOK|GPT⁺-GB
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-  udp: true
-- name: 🇬🇧 | @WhiteDNS | GB125|20.1MB/s|DNSOK|GPT⁺-GB
-  password: ''
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇬🇧 | @WhiteDNS | GB126|18.1MB/s|DNSOK|GPT⁺-GB
+- name: 🇬🇧 | @WhiteDNS | GB71|16.9MB/s|DNSOK|GPT⁺-GB
   network: tcp
   port: 4443
   server: 57.129.131.200
@@ -31,18 +16,72 @@ proxies:
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   xudp: true
   servername: 57.129.131.200
+- name: 🇬🇧 | @WhiteDNS | GB72|7.0MB/s|DNSOK|GPT⁺-GB
+  password: ''
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB127|4.7MB/s|DNSOK|GPT⁺-GB
+  name: 🇬🇧 | @WhiteDNS | GB73|5.8MB/s|DNSOK|GPT⁺-GB
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.202.215
   type: ss
   udp: true
-- name: 🇬🇧 | @WhiteDNS | GB128|2.5MB/s|DNSOK|GPT⁺-GB
-  password: ''
+- alterId: '0'
+  cipher: auto
+  name: 🇬🇧 | @WhiteDNS | GB74|2.4MB/s|DNSOK|GPT⁺-IT
+  network: tcp
+  port: 5389
+  server: dashboard.greenstore.top
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇬🇧 | @WhiteDNS | GB75|1.2MB/s|DNSOK|GPT⁺-GB
+  network: tcp
   port: 443
-  server: 37.120.233.50
-  skip-cert-verify: true
+  reality-opts:
+    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
+    short-id: ''
+  server: 82.202.177.182
   tls: true
-  type: http
-  username: ''
+  type: vless
+  udp: true
+  uuid: 330d23e4-cdc4-426d-be7a-1e7e307337ad
+  xudp: true
+  servername: smart-api02.burevestnik.io
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇬🇧 | @WhiteDNS | GB76|930KB/s|DNSOK|GPT⁺-GB
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
+    short-id: ''
+  server: 82.202.177.182
+  tls: true
+  type: vless
+  udp: true
+  uuid: 330d23e4-cdc4-426d-be7a-1e7e307337ad
+  xudp: true
+  servername: smart-api02.burevestnik.io
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 | @WhiteDNS | GB77|684KB/s|DNSOK|GPT⁺-IT
+  port: 5389
+  server: dashboard.greenstore.top
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+  network: tcp
