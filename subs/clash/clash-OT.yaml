@@ -12,47 +12,11 @@ dns:
   nameserver:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
-proxies:
-- name: ❓ | @WhiteDNS | OT303|1.9MB/s|DNSOK|GPT⁺-AE
-  network: ws
-  port: 22573
-  server: uae.unixzone.us
-  type: vless
-  udp: true
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /
-  xudp: true
-  servername: uae.unixzone.us
-- client-fingerprint: chrome
-  encryption: none
-  name: ❓ | @WhiteDNS | OT304|1.2MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
-  network: ws
-  port: 993
-  server: ifi1.modemjibi.com
-  sub_tag: (AzadNet.t.me)
-  tls: true
-  type: vless
-  udp: true
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.113 Safari/537.36
-    path: /
-  xudp: true
-  servername: ifi1.modemjibi.com
+proxies: []
 proxy-groups:
 - name: OT-Auto
   type: url-test
-  proxies:
-  - ❓ | @WhiteDNS | OT303|1.9MB/s|DNSOK|GPT⁺-AE
-  - ❓ | @WhiteDNS | OT304|1.2MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
+  proxies: []
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

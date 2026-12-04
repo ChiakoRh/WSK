@@ -13,7 +13,23 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇮🇳 | @WhiteDNS | IN48|2.8MB/s|DNSOK|GPT⁺-IN
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇮🇳 | @WhiteDNS | IN28|3.2MB/s|DNSOK|GPT⁺-IN
+  network: xhttp
+  port: 2096
+  server: 195.137.226.66
+  tls: true
+  type: vless
+  udp: true
+  uuid: 921d5710-6cb0-4873-9b1c-73741837f56e
+  xhttp-opts:
+    mode: auto
+    path: /
+    x-padding-bytes: 100-1000
+  xudp: true
+  servername: tsoa11mj-rkldpzn-peusjq.maniyadg7shard.ir
+- name: 🇮🇳 | @WhiteDNS | IN29|649KB/s|DNSOK|GPT⁺-IN
   network: ws
   port: 14430
   server: 13.140.56.100
@@ -23,53 +39,16 @@ proxies:
   ws-opts:
     headers:
       Host: 13.140.56.100
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/55.0.2883.87 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
     path: /vless
   xudp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇮🇳 | @WhiteDNS | IN49|2.8MB/s|DNSOK|GPT⁺
-  network: ws
-  port: 80
-  server: 152.67.8.205
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  ws-opts:
-    headers: {}
-    path: /
-  xudp: true
-  servername: 🇮🇳in-152.67.8.205-0242 | 3.61mb
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇮🇳 | @WhiteDNS | IN50|1.1MB/s|DNSOK|GPT⁺-IN
-  network: ws
-  port: 80
-  server: 152.67.8.205
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  ws-opts:
-    headers: {}
-    path: /
-  xudp: true
-  servername: in-152.67.8.205-0184
 proxy-groups:
 - name: IN-Auto
   type: url-test
   proxies:
-  - 🇮🇳 | @WhiteDNS | IN48|2.8MB/s|DNSOK|GPT⁺-IN
-  - 🇮🇳 | @WhiteDNS | IN49|2.8MB/s|DNSOK|GPT⁺
-  - 🇮🇳 | @WhiteDNS | IN50|1.1MB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN28|3.2MB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN29|649KB/s|DNSOK|GPT⁺-IN
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

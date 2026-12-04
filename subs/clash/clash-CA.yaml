@@ -14,36 +14,17 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA34|4.2MB/s|DNSOK|GPT⁺-CA
+  name: 🇨🇦 | @WhiteDNS | CA33|3.4MB/s|DNSOK|GPT⁺-CA
   password: itzvpn@321
   port: 8388
   server: 192.99.151.230
   type: ss
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇨🇦 | @WhiteDNS | CA35|4.2MB/s|DNSOK|GPT⁺-CA
-  network: ws
-  port: 443
-  server: wallweb-46a4.acq.lat
-  tls: true
-  type: vless
-  udp: true
-  uuid: 46a4e674-653f-42eb-b405-9f6b08d4ff72
-  ws-opts:
-    headers:
-      Host: wallweb-46a4.acq.lat
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.117 Safari/537.36
-    path: /vless
-  xudp: true
-  servername: wallweb-46a4.acq.lat
 proxy-groups:
 - name: CA-Auto
   type: url-test
   proxies:
-  - 🇨🇦 | @WhiteDNS | CA34|4.2MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA35|4.2MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA33|3.4MB/s|DNSOK|GPT⁺-CA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
