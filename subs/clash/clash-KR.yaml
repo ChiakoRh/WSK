@@ -15,9 +15,9 @@ dns:
 proxies:
 - alpn:
   - ''
-  alterId: 0
+  alterId: '0'
   cipher: auto
-  name: 🇰🇷 | @WhiteDNS | KR35|1.9MB/s|DNSOK|GPT⁺-KR
+  name: 🇰🇷 | @WhiteDNS | KR45|2.0MB/s|DNSOK|GPT⁺-KR
   network: tcp
   port: 800
   server: 129.154.61.196
@@ -27,35 +27,54 @@ proxies:
   udp: true
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇷 | @WhiteDNS | KR46|1.8MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bc0ZhIFfkvpz2jkVTSTHQCdmsYEmoqQLF946zUXhvhQ
+    short-id: a83e9c41
+  server: hp.cpminig.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  xudp: true
+  servername: www.korea.ac.kr
 - cipher: aes-256-cfb
-  name: 🇰🇷 | @WhiteDNS | KR36|1.7MB/s|DNSOK|GPT⁺-KR
+  name: 🇰🇷 | @WhiteDNS | KR47|1.8MB/s|DNSOK|GPT⁺-KR
+  password: 1234!@#$
+  port: 1774
+  server: 49.254.204.133
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇷 | @WhiteDNS | KR48|1.8MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: gtHq_wT8No9qHZ71iFys1XRAe8naXMlV30tPXNrR8E4
+    short-id: 8fac5179bc
+  server: chongshifei.cpminig.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  xudp: true
+  servername: www.samsung.com
+- cipher: aes-256-cfb
+  name: 🇰🇷 | @WhiteDNS | KR49|1.7MB/s|DNSOK|GPT⁺-KR
   password: 1234!@#$
   port: 1774
   server: 49.254.204.134
   type: ss
   udp: true
-- alpn:
-  - ''
-  alterId: '0'
+- alterId: 0
   cipher: auto
-  http-opts:
-    headers: {}
-    path:
-    - /
-  name: 🇰🇷 | @WhiteDNS | KR37|1.4MB/s|DNSOK|GPT⁺-KR
-  network: http
-  port: 80
-  server: 217.142.138.61
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇰🇷 | @WhiteDNS | KR38|883KB/s|DNSOK|GPT⁺-KR
-  network: none
+  name: 🇰🇷 | @WhiteDNS | KR50|1.5MB/s|DNSOK|GPT⁺-KR
+  network: raw
   port: 443
   server: 140.238.2.250
   skip-cert-verify: false
@@ -66,29 +85,43 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇰🇷 | @WhiteDNS | KR39|565KB/s|DNSOK|GPT⁺
-  network: ws
-  port: 80
-  server: 132.145.80.230
+  name: 🇰🇷 | @WhiteDNS | KR51|1.4MB/s|DNSOK|GPT⁺-KR
+  network: raw
+  port: 800
+  server: 129.154.61.196
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
+- encryption: none
+  name: 🇰🇷 | @WhiteDNS | KR52|1.2MB/s|DNSOK|GPT⁺-KR
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  type: vless
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     headers:
-      Host: 'null'
-    path: /cctv13.m3u8
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /
   xudp: true
 proxy-groups:
 - name: KR-Auto
   type: url-test
   proxies:
-  - 🇰🇷 | @WhiteDNS | KR35|1.9MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR36|1.7MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR37|1.4MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR38|883KB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR39|565KB/s|DNSOK|GPT⁺
+  - 🇰🇷 | @WhiteDNS | KR45|2.0MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR46|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR47|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR48|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR49|1.7MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR50|1.5MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR51|1.4MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR52|1.2MB/s|DNSOK|GPT⁺-KR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

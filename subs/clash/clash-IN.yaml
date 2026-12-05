@@ -15,21 +15,23 @@ dns:
 proxies:
 - client-fingerprint: chrome
   encryption: none
-  name: 🇮🇳 | @WhiteDNS | IN28|3.2MB/s|DNSOK|GPT⁺-IN
-  network: xhttp
-  port: 2096
-  server: 195.137.226.66
+  name: 🇮🇳 | @WhiteDNS | IN32|3.3MB/s|DNSOK|GPT⁺-IN
+  network: ws
+  port: 443
+  server: cdn2.plumstatic.com
   tls: true
   type: vless
   udp: true
-  uuid: 921d5710-6cb0-4873-9b1c-73741837f56e
-  xhttp-opts:
-    mode: auto
-    path: /
-    x-padding-bytes: 100-1000
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532G Build/MMB29T) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/63.0.3239.83 Mobile Safari/537.36
+    path: /ws
   xudp: true
-  servername: tsoa11mj-rkldpzn-peusjq.maniyadg7shard.ir
-- name: 🇮🇳 | @WhiteDNS | IN29|649KB/s|DNSOK|GPT⁺-IN
+  servername: cdn2.plumstatic.com
+- name: 🇮🇳 | @WhiteDNS | IN33|2.6MB/s|DNSOK|GPT⁺-IN
   network: ws
   port: 14430
   server: 13.140.56.100
@@ -39,16 +41,17 @@ proxies:
   ws-opts:
     headers:
       Host: 13.140.56.100
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/37.0.2062.120 Safari/537.36
     path: /vless
   xudp: true
+  servername: 13.140.56.100
 proxy-groups:
 - name: IN-Auto
   type: url-test
   proxies:
-  - 🇮🇳 | @WhiteDNS | IN28|3.2MB/s|DNSOK|GPT⁺-IN
-  - 🇮🇳 | @WhiteDNS | IN29|649KB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN32|3.3MB/s|DNSOK|GPT⁺-IN
+  - 🇮🇳 | @WhiteDNS | IN33|2.6MB/s|DNSOK|GPT⁺-IN
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

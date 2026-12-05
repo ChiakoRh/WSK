@@ -1,9 +1,25 @@
 proxies:
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI49|7.7MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 23545
+  reality-opts:
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+  server: 45.15.186.177
+  tls: true
+  type: vless
+  udp: true
+  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
+  xudp: true
+  servername: fi-1.udpstream.shop
 - alpn:
   - http/1.1
   client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI32|3.2MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI50|5.3MB/s|DNSOK|GPT⁺-FI
   network: ws
   port: 993
   server: 89.167.2.185
@@ -14,13 +30,33 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1.1; CPH1723 Build/N6F26Q) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com.
-- client-fingerprint: firefox
-  name: 🇫🇮 | @WhiteDNS | FI33|3.1MB/s|DNSOK|GPT⁺-FI
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇫🇮 | @WhiteDNS | FI51|5.1MB/s|DNSOK|GPT⁺-FI
+  network: ws
+  port: 993
+  server: ifi1.modemjibi.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/55.0.2883.87 Safari/537.36
+    path: /
+  xudp: true
+  servername: ifi1.modemjibi.com
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI52|4.8MB/s|DNSOK|GPT⁺-FI
   network: ws
   port: 993
   server: 89.167.2.185
@@ -32,29 +68,29 @@ proxies:
     headers:
       Host: ifi1.modemjibi.com
       User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/31.0.1650.57 Safari/537.36
+        Gecko) Chrome/47.0.2526.111 Safari/537.36
     path: /
   xudp: true
   servername: ifi1.modemjibi.com
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇫🇮 | @WhiteDNS | FI34|1.8MB/s|DNSOK|GPT⁺-FI
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI53|4.7MB/s|DNSOK|GPT⁺-FI|(AzadNet.t.me)
   network: ws
   port: 993
   server: ifi1.modemjibi.com
+  sub_tag: (AzadNet.t.me)
   tls: true
   type: vless
   udp: true
   uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
   ws-opts:
     headers:
-      Host: ifi1.modemjibi.com.
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+      Host: ''
+      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/44.0.2403.157 Safari/537.36
     path: /
   xudp: true
-  servername: ifi1.modemjibi.com.
+  servername: ifi1.modemjibi.com
 - alpn:
   - ''
   alterId: '0'
@@ -65,7 +101,7 @@ proxies:
       - down-cdn.dingtalk.com
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI35|638KB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI54|877KB/s|DNSOK|GPT⁺-FI
   network: http
   port: 2053
   server: 185.212.149.7
