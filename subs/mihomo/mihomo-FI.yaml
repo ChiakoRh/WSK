@@ -1,35 +1,68 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇮 | @WhiteDNS | FI36|7.1MB/s|DNSOK|GPT⁺-FI
-  password: nxa9yo5b7epaz9ct
-  port: 19373
-  server: 65.109.213.127
-  type: ss
-  udp: true
 - alpn:
-  - http/1.1
-  client-fingerprint: chrome
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - www.tno.nl
+    path:
+    - /
+  name: 🇫🇮 | @WhiteDNS | FI53|19.2MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 8880
+  server: free3.familysharing.ir
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: daac0f43-53d2-e217-033e-3c31ac69a99c
+  xudp: true
+- client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI37|6.1MB/s|DNSOK|GPT⁺-FI
-  network: ws
-  port: 993
-  server: ifi1.modemjibi.com
+  name: 🇫🇮 | @WhiteDNS | FI54|4.0MB/s|DNSOK|GPT⁺-FI
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: 94-YJZetAQK8NJC3YuOe_N4j-oAN4x4hTlC-el9Rul4
+    short-id: e7cbaea7
+  server: xup.vezzeee.com
   tls: true
   type: vless
   udp: true
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  ws-opts:
-    headers:
-      Host: ifi1.modemjibi.com.
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
+  uuid: 75028b94-1503-47ba-abf0-ecbeaf3db28b
+  xhttp-opts:
+    download-settings:
+      path: /7106091e69dc
+      port: 443
+      reality-opts:
+        public-key: 94-YJZetAQK8NJC3YuOe_N4j-oAN4x4hTlC-el9Rul4
+        short-id: e7cbaea7
+      reuse-settings:
+        c-max-reuse-times: '0'
+        h-keep-alive-period: 20
+        h-max-request-times: 600-900
+        h-max-reusable-secs: 1800-3000
+        max-concurrency: '0'
+        max-connections: '2'
+      server: xdl.vezzeee.com
+      tls: true
+    mode: stream-up
+    path: /7106091e69dc
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 20
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-concurrency: '0'
+      max-connections: '2'
   xudp: true
-  servername: ifi1.modemjibi.com.
+  servername: www.nvidia.com
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇫🇮 | @WhiteDNS | FI38|4.3MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI55|3.5MB/s|DNSOK|GPT⁺-FI
   network: tcp
   port: 23545
   reality-opts:
@@ -42,3 +75,23 @@ proxies:
   uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
   xudp: true
   servername: fi-1.udpstream.shop
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI56|611KB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 52080
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  xudp: true
