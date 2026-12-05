@@ -13,27 +13,26 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇹🇭 | @WhiteDNS | TH19|1.4MB/s|DNSOK|GPT⁺-TH
+- client-fingerprint: firefox
+  name: 🇪🇸 | @WhiteDNS | ES25|819KB/s|DNSOK|GPT⁺-ES
   network: tcp
-  port: 443
+  port: 20026
   reality-opts:
-    public-key: fFjDCruwsdPzvg-7qfLm2YXTyRBHxjKnQPi5cpfBlUA
-    short-id: 14751e1cad2250e9
-  server: chongshifei.cpminig.com
+    public-key: EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8
+    short-id: ''
+  server: 94.183.195.212
   tls: true
   type: vless
   udp: true
-  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  uuid: 1c5bd7a5-319e-47fa-9454-e60e6acb8f39
   xudp: true
-  servername: www.kasikornbank.com
+  servername: eu124.cdn77.icu
 proxy-groups:
-- name: TH-Auto
+- name: ES-Auto
   type: url-test
   proxies:
-  - 🇹🇭 | @WhiteDNS | TH19|1.4MB/s|DNSOK|GPT⁺-TH
+  - 🇪🇸 | @WhiteDNS | ES25|819KB/s|DNSOK|GPT⁺-ES
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,TH-Auto
+- MATCH,ES-Auto

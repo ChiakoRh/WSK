@@ -13,18 +13,42 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇦🇹 | @WhiteDNS | AT5|1.7MB/s|DNSOK|GPT⁺-AT
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
-  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇦🇹 | @WhiteDNS | AT5|3.7MB/s|DNSOK|GPT⁺-AT
+  network: raw
+  port: 31010
+  reality-opts:
+    public-key: KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E
+    short-id: 2fb1f0c5f355bb10
+  server: 13.143.137.15
+  tls: true
+  type: vless
   udp: true
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  xudp: true
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇦🇹 | @WhiteDNS | AT6|2.8MB/s|DNSOK|GPT⁺-AT
+  network: tcp
+  port: 31010
+  reality-opts:
+    public-key: KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E
+    short-id: 2fb1f0c5f355bb10
+  server: 13.143.137.15
+  tls: true
+  type: vless
+  udp: true
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  xudp: true
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
 proxy-groups:
 - name: AT-Auto
   type: url-test
   proxies:
-  - 🇦🇹 | @WhiteDNS | AT5|1.7MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT5|3.7MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT6|2.8MB/s|DNSOK|GPT⁺-AT
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
