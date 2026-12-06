@@ -13,26 +13,25 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: ❓ | @WhiteDNS | OT308|1.0MB/s|DNSOK|GPT⁺-DE
+- name: ❓ | @WhiteDNS | OT325|3.1MB/s|DNSOK|GPT⁺-SG
   network: ws
   port: 80
-  server: gery.dimoby.ir
+  server: 188.114.99.137
   type: vless
   udp: true
-  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
   ws-opts:
     headers:
-      Host: gery.dimoby.ir
-      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/69.0.3497.100 Safari/537.36
-    path: /WEbSOCKLET
+      Host: sg2.encryzon.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/70.0.3538.110 Safari/537.36
+    path: /
   xudp: true
-  servername: gery.dimoby.ir
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT308|1.0MB/s|DNSOK|GPT⁺-DE
+  - ❓ | @WhiteDNS | OT325|3.1MB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

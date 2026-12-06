@@ -14,46 +14,30 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇫🇮 | @WhiteDNS | FI40|7.5MB/s|DNSOK|GPT⁺-FI
-  network: xhttp
-  port: 443
-  server: pics.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  xhttp-opts:
-    host: pics.plumstatic.com
-    mode: auto
-    path: /xh
-  xudp: true
-  servername: pics.plumstatic.com
-- alpn:
   - ''
   alterId: '0'
   cipher: auto
   http-opts:
-    headers: {}
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI41|1.6MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI35|1.3MB/s|DNSOK|GPT⁺-FI
   network: http
-  port: 52080
+  port: 2053
   server: 185.212.149.7
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
   xudp: true
 proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI40|7.5MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI41|1.6MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI35|1.3MB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

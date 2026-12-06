@@ -1,9 +1,35 @@
 proxies:
-- name: 🇧🇬 | @WhiteDNS | BG19|20.3MB/s|DNSOK|GPT⁺-BG
-  password: ''
+- client-fingerprint: chrome
+  name: 🇧🇬 | @WhiteDNS | BG14|7.4MB/s|DNSOK|GPT⁺-BG
+  network: ws
   port: 443
-  server: 109.204.88.17
-  skip-cert-verify: true
+  server: mirror.plumstatic.com
   tls: true
-  type: http
-  username: ''
+  type: vless
+  udp: true
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/56.0.2924.87 Safari/537.36
+    path: /ws
+  xudp: true
+  servername: mirror.plumstatic.com
+- client-fingerprint: chrome
+  name: 🇧🇬 | @WhiteDNS | BG15|3.3MB/s|DNSOK|GPT⁺-BG
+  network: ws
+  port: 443
+  server: assets2.plumstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /ws
+  xudp: true
+  servername: assets2.plumstatic.com

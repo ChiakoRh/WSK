@@ -14,7 +14,7 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - client-fingerprint: chrome
-  name: 🇱🇻 | @WhiteDNS | LV19|6.2MB/s|DNSOK|GPT⁺-LV
+  name: 🇱🇻 | @WhiteDNS | LV18|6.3MB/s|DNSOK|GPT⁺-LV
   network: ws
   port: 443
   server: dl.plumstatic.com
@@ -25,13 +25,13 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/61.0.3163.100 Safari/537.36
     path: /ws
   xudp: true
   servername: dl.plumstatic.com
 - client-fingerprint: chrome
-  name: 🇱🇻 | @WhiteDNS | LV20|4.8MB/s|DNSOK|GPT⁺-LV
+  name: 🇱🇻 | @WhiteDNS | LV19|4.7MB/s|DNSOK|GPT⁺-LV
   network: ws
   port: 443
   server: s3.plumstatic.com
@@ -42,8 +42,8 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/41.0.2272.101 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.181 Safari/537.36
     path: /ws
   xudp: true
   servername: s3.plumstatic.com
@@ -51,8 +51,8 @@ proxy-groups:
 - name: LV-Auto
   type: url-test
   proxies:
-  - 🇱🇻 | @WhiteDNS | LV19|6.2MB/s|DNSOK|GPT⁺-LV
-  - 🇱🇻 | @WhiteDNS | LV20|4.8MB/s|DNSOK|GPT⁺-LV
+  - 🇱🇻 | @WhiteDNS | LV18|6.3MB/s|DNSOK|GPT⁺-LV
+  - 🇱🇻 | @WhiteDNS | LV19|4.7MB/s|DNSOK|GPT⁺-LV
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

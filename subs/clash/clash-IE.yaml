@@ -13,20 +13,20 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇨🇾 | @WhiteDNS | CY3|5.0MB/s|DNSOK|GPT⁺-CY
+- name: 🇮🇪 | @WhiteDNS | IE2|2.2MB/s|DNSOK|GPT⁺-IE
   password: ''
-  port: 9443
-  server: 46.199.75.105
+  port: 443
+  server: 149.88.96.12
   skip-cert-verify: true
   tls: true
   type: http
   username: ''
 proxy-groups:
-- name: CY-Auto
+- name: IE-Auto
   type: url-test
   proxies:
-  - 🇨🇾 | @WhiteDNS | CY3|5.0MB/s|DNSOK|GPT⁺-CY
+  - 🇮🇪 | @WhiteDNS | IE2|2.2MB/s|DNSOK|GPT⁺-IE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,CY-Auto
+- MATCH,IE-Auto
