@@ -12,11 +12,27 @@ dns:
   nameserver:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
-proxies: []
+proxies:
+- name: ❓ | @WhiteDNS | OT308|1.0MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 80
+  server: gery.dimoby.ir
+  type: vless
+  udp: true
+  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+  ws-opts:
+    headers:
+      Host: gery.dimoby.ir
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/69.0.3497.100 Safari/537.36
+    path: /WEbSOCKLET
+  xudp: true
+  servername: gery.dimoby.ir
 proxy-groups:
 - name: OT-Auto
   type: url-test
-  proxies: []
+  proxies:
+  - ❓ | @WhiteDNS | OT308|1.0MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -13,11 +13,11 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇨🇱 | @WhiteDNS | CL3|1.6MB/s|DNSOK|GPT⁺-CL
-  network: raw
+  name: 🇨🇱 | @WhiteDNS | CL3|1.3MB/s|DNSOK|GPT⁺-CL
+  network: tcp
   port: 60702
   reality-opts:
     public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
@@ -30,9 +30,10 @@ proxies:
   xudp: true
   servername: www.cloudflare.com
 - client-fingerprint: firefox
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇨🇱 | @WhiteDNS | CL4|1.3MB/s|DNSOK|GPT⁺-CL
-  network: tcp
+  name: 🇨🇱 | @WhiteDNS | CL4|1.2MB/s|DNSOK|GPT⁺-CL
+  network: raw
   port: 60702
   reality-opts:
     public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
@@ -48,8 +49,8 @@ proxy-groups:
 - name: CL-Auto
   type: url-test
   proxies:
-  - 🇨🇱 | @WhiteDNS | CL3|1.6MB/s|DNSOK|GPT⁺-CL
-  - 🇨🇱 | @WhiteDNS | CL4|1.3MB/s|DNSOK|GPT⁺-CL
+  - 🇨🇱 | @WhiteDNS | CL3|1.3MB/s|DNSOK|GPT⁺-CL
+  - 🇨🇱 | @WhiteDNS | CL4|1.2MB/s|DNSOK|GPT⁺-CL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
