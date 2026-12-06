@@ -15,7 +15,7 @@ dns:
 proxies:
 - client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: 🇳🇴 | @WhiteDNS | NO4|4.2MB/s|DNSOK|GPT⁺-NO
+  name: 🇳🇴 | @WhiteDNS | NO5|19.1MB/s|DNSOK|GPT⁺-NO
   network: raw
   port: 8443
   reality-opts:
@@ -28,9 +28,10 @@ proxies:
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   xudp: true
   servername: no1.nfnpx.online
-- client-fingerprint: edge
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇳🇴 | @WhiteDNS | NO5|1.6MB/s|DNSOK|GPT⁺-NO
+  name: 🇳🇴 | @WhiteDNS | NO6|5.1MB/s|DNSOK|GPT⁺-NO
   network: tcp
   port: 8443
   reality-opts:
@@ -43,12 +44,26 @@ proxies:
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   xudp: true
   servername: no1.nfnpx.online
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: grpc
+  name: 🇳🇴 | @WhiteDNS | NO7|2.4MB/s|DNSOK|GPT⁺-NO
+  network: grpc
+  port: 8443
+  server: 185.181.61.65
+  tls: true
+  type: vless
+  udp: true
+  uuid: 702d73b6-db80-436b-bd7f-69c820b24089
+  xudp: true
+  servername: no.amplik.net
 proxy-groups:
 - name: NO-Auto
   type: url-test
   proxies:
-  - 🇳🇴 | @WhiteDNS | NO4|4.2MB/s|DNSOK|GPT⁺-NO
-  - 🇳🇴 | @WhiteDNS | NO5|1.6MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO5|19.1MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO6|5.1MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO7|2.4MB/s|DNSOK|GPT⁺-NO
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
