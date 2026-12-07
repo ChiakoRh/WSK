@@ -13,39 +13,7 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE213|45.1MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
-  server: 212.17.225.65
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  xudp: true
-  servername: ger10.starmy.store
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE214|42.7MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
-  server: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  xudp: true
-  servername: ger10.starmy.store
-- name: 🇩🇪 | @WhiteDNS | DE215|29.7MB/s|DNSOK|GPT⁺-DE
+- name: 🇩🇪 | @WhiteDNS | DE329|31.0MB/s|DNSOK|GPT⁺-DE
   password: None
   port: 443
   server: 149.36.50.1
@@ -53,27 +21,9 @@ proxies:
   tls: true
   type: http
   username: ''
-- client-fingerprint: firefox
-  name: 🇩🇪 | @WhiteDNS | DE216|7.0MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 443
-  server: 2.28.112.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0014494c-3294-4800-88cd-7a7d9ff7fb9a
-  xudp: true
-  servername: static.108.112.28.2.clients.your-server.de
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪 | @WhiteDNS | DE217|3.8MB/s|DNSOK|GPT⁺-NL
-  password: 2bueDRvM0TvY7ttZCGy9AB
-  port: 2342
-  server: 152.53.106.143
-  type: ss
-  udp: true
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE218|2.7MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE330|30.6MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 8443
   reality-opts:
@@ -86,30 +36,218 @@ proxies:
   uuid: b1cd5134-68fd-16b5-e134-b74a0c892c76
   xudp: true
   servername: www.aparat.com
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE331|28.6MB/s|DNSOK|GPT⁺-DE
+  password: DMOtVNe6RODF8kRMNmzCrw
+  port: 157
+  server: 201.79.86.171
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE332|13.0MB/s|DNSOK|GPT⁺-DE
+  password: g38L6zxglunlXu0CmjFayap/gpXmSKtU8i3MhcQ9uH4=
+  port: 59924
+  server: 130.61.35.156
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 | @WhiteDNS | DE333|7.4MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 8443
+  server: 49.13.132.54
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8bc73eae-38eb-4d6b-8a63-855d1aa14cfa
+  xudp: true
+  servername: static.54.132.13.49.clients.your-server.de
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇩🇪 | @WhiteDNS | DE334|7.2MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: XTl6i-FwdWvTPMdMlnMCw8UpwnT7Si-sMhkaGs5yClg
+    short-id: 3f0821a8da
+  server: g.bexmal.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: b1cd5134-68fd-16b5-e134-b74a0c892c76
+  xudp: true
+  servername: www.aparat.com
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE335|6.7MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 443
+  server: 178.170.177.213
+  tls: true
+  type: vless
+  udp: true
+  uuid: 151c6952-3285-4e29-9c8f-88e4c9b8eb5b
+  xhttp-opts:
+    host: mama120.baklajann.ru
+    mode: auto
+    path: /
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 0
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-concurrency: '0'
+      max-connections: '4'
+  xudp: true
+  servername: mama120.baklajann.ru
+- alpn:
+  - h3
+  down: ''
+  fingerprint: ''
+  name: 🇩🇪 | @WhiteDNS | DE336|5.6MB/s|DNSOK|GPT⁺-DE
+  obfs: salamander
+  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
+  port: 8443
+  server: 49.12.106.247
+  skip-cert-verify: false
+  sni: 49.12.106.247
+  type: hysteria2
+  up: ''
+- cipher: aes-256-gcm
+  name: 🇩🇪 | @WhiteDNS | DE337|5.3MB/s|DNSOK|GPT⁺-DE
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+  port: 1080
+  server: 138.201.189.65
+  type: ss
+  udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE338|5.3MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 4443
+  server: 178.105.180.142
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE339|5.0MB/s|DNSOK|GPT⁺-DE
+  password: EyFrrSuXBsCTs521b2Tw3WJHxmxxr4kV
+  port: 1080
+  server: 194.195.95.190
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 | @WhiteDNS | DE340|4.3MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 443
+  server: 31.59.190.57
+  tls: true
+  type: vless
+  udp: true
+  uuid: a7dc828f-d595-4260-b9a4-9243b93adc97
+  xudp: true
+  servername: cinema.makhkets.ru
+- encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE341|3.9MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE342|3.0MB/s|DNSOK|GPT⁺-DE
+  password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
+  port: 1202
+  server: mojigr.fusetea.ir
+  type: ss
+  udp: true
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇩🇪 | @WhiteDNS | DE343|2.8MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 47443
+  reality-opts:
+    public-key: rUVMdgpr8jwM4R_SEVraLl7daVpqaXy8LuhCYyhWrng
+    short-id: 16a2b3c4d5e6f708
+  server: 157.228.182.174
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1a5906da-d10b-45d1-a74b-c01716e6a899
+  xudp: true
+  servername: gateway.icloud.com
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: 🇩🇪 | @WhiteDNS | DE219|582KB/s|DNSOK|GPT⁺-FR
-  network: tcp
-  password: 7b3109586b86483e3cfbe7acf298df37
-  port: 2083
-  server: v.bitfabric.cam
-  skip-cert-verify: false
-  sni: v.bitfabric.cam
-  type: trojan
+  encryption: none
+  http-opts:
+    headers:
+      Host:
+      - amp-api.games.apple.com
+    path:
+    - /
+  name: 🇩🇪 | @WhiteDNS | DE344|2.5MB/s|DNSOK|GPT⁺-DE
+  network: http
+  port: 39011
+  server: 63.189.233.45
+  tls: true
+  type: vless
   udp: true
+  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
+  xudp: true
+  servername: 63.189.233.45
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE345|1.2MB/s|DNSOK|GPT⁺-NL
+  password: 2bueDRvM0TvY7ttZCGy9AB
+  port: 2342
+  server: 152.53.106.143
+  type: ss
+  udp: true
+- name: 🇩🇪 | @WhiteDNS | DE346|803KB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  xudp: true
+  servername: 159.195.207.238
 proxy-groups:
 - name: DE-Auto
   type: url-test
   proxies:
-  - 🇩🇪 | @WhiteDNS | DE213|45.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE214|42.7MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE215|29.7MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE216|7.0MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE217|3.8MB/s|DNSOK|GPT⁺-NL
-  - 🇩🇪 | @WhiteDNS | DE218|2.7MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE219|582KB/s|DNSOK|GPT⁺-FR
+  - 🇩🇪 | @WhiteDNS | DE329|31.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE330|30.6MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE331|28.6MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE332|13.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE333|7.4MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE334|7.2MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE335|6.7MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE336|5.6MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE337|5.3MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE338|5.3MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE339|5.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE340|4.3MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE341|3.9MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE342|3.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE343|2.8MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE344|2.5MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE345|1.2MB/s|DNSOK|GPT⁺-NL
+  - 🇩🇪 | @WhiteDNS | DE346|803KB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

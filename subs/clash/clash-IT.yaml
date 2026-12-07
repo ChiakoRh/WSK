@@ -13,15 +13,23 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇮🇹 | @WhiteDNS | IT34|52.2MB/s|DNSOK|GPT⁺-IT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇮🇹 | @WhiteDNS | IT36|37.5MB/s|DNSOK|GPT⁺-IT
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DIlZGHEdX4CPmtoF-7zSHpL53w7et-t_-wJUv7NP2go
+    short-id: a72c9a8e8ab585b0
+  server: 185.119.19.174
+  tls: true
+  type: vless
   udp: true
+  uuid: 01fa380c-ca14-4f22-9a1c-073103bafbae
+  xudp: true
+  servername: ru.investing.com
 - client-fingerprint: chrome
-  name: 🇮🇹 | @WhiteDNS | IT35|7.5MB/s|DNSOK|GPT⁺-IT
+  name: 🇮🇹 | @WhiteDNS | IT37|17.6MB/s|DNSOK|GPT⁺-IT
   network: ws
   port: 443
   server: audio.plumstatic.com
@@ -32,17 +40,36 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1.1; CPH1723 Build/N6F26Q) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
     path: /ws
   xudp: true
   servername: audio.plumstatic.com
+- client-fingerprint: firefox
+  name: 🇮🇹 | @WhiteDNS | IT38|8.3MB/s|DNSOK|GPT⁺-IT
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: FVpoYEGo-3mVvcV_I3UD7RGBdXIrV9j3U7TTVMvQLS4
+    short-id: 71c971aac56c52c2
+  server: 185.119.19.174
+  tls: true
+  type: vless
+  udp: true
+  uuid: 01fa380c-ca14-4f22-9a1c-073103bafbae
+  xhttp-opts:
+    host: multirex.ru.com
+    mode: auto
+    path: /razvivayuschie
+  xudp: true
+  servername: multirex.ru
 proxy-groups:
 - name: IT-Auto
   type: url-test
   proxies:
-  - 🇮🇹 | @WhiteDNS | IT34|52.2MB/s|DNSOK|GPT⁺-IT
-  - 🇮🇹 | @WhiteDNS | IT35|7.5MB/s|DNSOK|GPT⁺-IT
+  - 🇮🇹 | @WhiteDNS | IT36|37.5MB/s|DNSOK|GPT⁺-IT
+  - 🇮🇹 | @WhiteDNS | IT37|17.6MB/s|DNSOK|GPT⁺-IT
+  - 🇮🇹 | @WhiteDNS | IT38|8.3MB/s|DNSOK|GPT⁺-IT
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
