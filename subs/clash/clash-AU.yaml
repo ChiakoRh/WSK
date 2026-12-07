@@ -1,0 +1,49 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- down: ''
+  fingerprint: ''
+  name: 🇦🇺 | @WhiteDNS | AU10|1.7MB/s|DNSOK|GPT⁺-AU
+  obfs: ''
+  obfs-password: ''
+  password: 8b1faf91-b14b-49fb-8b48-5e836d1969ce
+  port: 51000
+  server: 192.9.179.140
+  skip-cert-verify: true
+  sni: cn.cremedelamer.com
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇦🇺 | @WhiteDNS | AU11|1.4MB/s|DNSOK|GPT⁺-AU
+  obfs: ''
+  obfs-password: ''
+  password: 89a3f2e7-5746-437f-8bb7-0739928a4c05
+  port: 51000
+  server: 140.238.201.8
+  skip-cert-verify: true
+  sni: cn.cremedelamer.com
+  type: hysteria2
+  up: ''
+proxy-groups:
+- name: AU-Auto
+  type: url-test
+  proxies:
+  - 🇦🇺 | @WhiteDNS | AU10|1.7MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU11|1.4MB/s|DNSOK|GPT⁺-AU
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,AU-Auto

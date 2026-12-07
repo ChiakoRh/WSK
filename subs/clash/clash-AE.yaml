@@ -14,7 +14,7 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - client-fingerprint: chrome
-  name: 🇦🇪 | @WhiteDNS | AE9|4.9MB/s|DNSOK|GPT⁺-AE
+  name: 🇦🇪 | @WhiteDNS | AE7|4.5MB/s|DNSOK|GPT⁺-AE
   network: ws
   port: 443
   server: static.plumstatic.com
@@ -25,13 +25,13 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/57.0.2987.133 Safari/537.36
     path: /ws
   xudp: true
   servername: static.plumstatic.com
 - client-fingerprint: chrome
-  name: 🇦🇪 | @WhiteDNS | AE10|3.4MB/s|DNSOK|GPT⁺-AE
+  name: 🇦🇪 | @WhiteDNS | AE8|3.3MB/s|DNSOK|GPT⁺-AE
   network: ws
   port: 443
   server: blob.plumstatic.com
@@ -42,48 +42,17 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.106 Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /ws
   xudp: true
   servername: blob.plumstatic.com
-- name: 🇦🇪 | @WhiteDNS | AE11|2.4MB/s|DNSOK|GPT⁺-AE
-  network: ws
-  port: 22573
-  server: 84.235.244.108
-  type: vless
-  udp: true
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/52.0.2743.116 Safari/537.36
-    path: /
-  xudp: true
-- name: 🇦🇪 | @WhiteDNS | AE12|2.0MB/s|DNSOK|GPT⁺-AE
-  network: ws
-  port: 22573
-  server: uae.unixzone.us
-  type: vless
-  udp: true
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/59.0.3071.115 Safari/537.36
-    path: /
-  xudp: true
-  servername: uae.unixzone.us
 proxy-groups:
 - name: AE-Auto
   type: url-test
   proxies:
-  - 🇦🇪 | @WhiteDNS | AE9|4.9MB/s|DNSOK|GPT⁺-AE
-  - 🇦🇪 | @WhiteDNS | AE10|3.4MB/s|DNSOK|GPT⁺-AE
-  - 🇦🇪 | @WhiteDNS | AE11|2.4MB/s|DNSOK|GPT⁺-AE
-  - 🇦🇪 | @WhiteDNS | AE12|2.0MB/s|DNSOK|GPT⁺-AE
+  - 🇦🇪 | @WhiteDNS | AE7|4.5MB/s|DNSOK|GPT⁺-AE
+  - 🇦🇪 | @WhiteDNS | AE8|3.3MB/s|DNSOK|GPT⁺-AE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

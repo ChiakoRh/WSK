@@ -13,41 +13,48 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇬🇧 | @WhiteDNS | GB96|23.4MB/s|DNSOK|GPT⁺-GB
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: TrrOW4PeXFd82thvwaQJRDSdvUzzPHoSAlGTIzm--S8
+    short-id: f6da84f2
+  server: 94.237.63.184
+  tls: true
+  type: vless
+  udp: true
+  uuid: 98d5c9d0-591f-491d-a2fd-077ba7eb5f53
+  xudp: true
+  servername: uk1.try2hide.shop
+- name: 🇬🇧 | @WhiteDNS | GB97|20.8MB/s|DNSOK|GPT⁺-GB
+  password: ''
+  port: 443
+  server: 212.102.63.61
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB104|23.5MB/s|DNSOK|GPT⁺-GB
+  name: 🇬🇧 | @WhiteDNS | GB98|9.8MB/s|DNSOK|GPT⁺-GB
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.201.129
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇬🇧 | @WhiteDNS | GB105|21.0MB/s|DNSOK|GPT⁺-GB
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.202.215
-  type: ss
-  udp: true
-- name: 🇬🇧 | @WhiteDNS | GB106|20.6MB/s|DNSOK|GPT⁺-GB
-  network: tcp
-  port: 4443
-  server: 57.129.131.200
-  type: vless
-  udp: true
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  xudp: true
-- name: 🇬🇧 | @WhiteDNS | GB107|12.7MB/s|DNSOK|GPT⁺-GB
-  network: tcp
-  port: 4443
-  server: 57.129.131.200
-  type: vless
-  udp: true
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  xudp: true
-  servername: 57.129.131.200
-- name: 🇬🇧 | @WhiteDNS | GB108|6.3MB/s|DNSOK|GPT⁺-GB
+- name: 🇬🇧 | @WhiteDNS | GB99|6.4MB/s|DNSOK|GPT⁺-GB
   password: ''
   port: 443
   server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇬🇧 | @WhiteDNS | GB100|4.6MB/s|DNSOK|GPT⁺-GB
+  password: ''
+  port: 443
+  server: 37.120.233.18
   skip-cert-verify: true
   tls: true
   type: http
@@ -56,11 +63,11 @@ proxy-groups:
 - name: GB-Auto
   type: url-test
   proxies:
-  - 🇬🇧 | @WhiteDNS | GB104|23.5MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB105|21.0MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB106|20.6MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB107|12.7MB/s|DNSOK|GPT⁺-GB
-  - 🇬🇧 | @WhiteDNS | GB108|6.3MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB96|23.4MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB97|20.8MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB98|9.8MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB99|6.4MB/s|DNSOK|GPT⁺-GB
+  - 🇬🇧 | @WhiteDNS | GB100|4.6MB/s|DNSOK|GPT⁺-GB
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

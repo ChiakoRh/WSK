@@ -1,21 +1,13 @@
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇮🇹 | @WhiteDNS | IT36|37.5MB/s|DNSOK|GPT⁺-IT
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DIlZGHEdX4CPmtoF-7zSHpL53w7et-t_-wJUv7NP2go
-    short-id: a72c9a8e8ab585b0
-  server: 185.119.19.174
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: 🇮🇹 | @WhiteDNS | IT177|21.1MB/s|DNSOK|GPT⁺-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  type: ss
   udp: true
-  uuid: 01fa380c-ca14-4f22-9a1c-073103bafbae
-  xudp: true
-  servername: ru.investing.com
 - client-fingerprint: chrome
-  name: 🇮🇹 | @WhiteDNS | IT37|17.6MB/s|DNSOK|GPT⁺-IT
+  name: 🇮🇹 | @WhiteDNS | IT178|17.7MB/s|DNSOK|GPT⁺-IT
   network: ws
   port: 443
   server: audio.plumstatic.com
@@ -26,26 +18,25 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610M Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
     path: /ws
   xudp: true
   servername: audio.plumstatic.com
-- client-fingerprint: firefox
-  name: 🇮🇹 | @WhiteDNS | IT38|8.3MB/s|DNSOK|GPT⁺-IT
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: FVpoYEGo-3mVvcV_I3UD7RGBdXIrV9j3U7TTVMvQLS4
-    short-id: 71c971aac56c52c2
-  server: 185.119.19.174
+- client-fingerprint: chrome
+  name: 🇮🇹 | @WhiteDNS | IT179|3.4MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 8443
+  server: 104.25.99.169
   tls: true
   type: vless
   udp: true
-  uuid: 01fa380c-ca14-4f22-9a1c-073103bafbae
-  xhttp-opts:
-    host: multirex.ru.com
-    mode: auto
-    path: /razvivayuschie
+  uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
+  ws-opts:
+    headers:
+      Host: cf-smart-354.pnihastam7021.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.139 Safari/537.36
+    path: /sync
   xudp: true
-  servername: multirex.ru
+  servername: cf-smart-354.pnihastam7021.workers.dev

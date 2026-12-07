@@ -13,51 +13,44 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: firefox
+- name: 🇵🇱 | @WhiteDNS | PL77|17.9MB/s|DNSOK|GPT⁺-PL
+  password: None
+  port: 443
+  server: 151.115.54.133
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: 🇵🇱 | @WhiteDNS | PL92|19.6MB/s|DNSOK|GPT⁺-PL
+  name: 🇵🇱 | @WhiteDNS | PL78|15.2MB/s|DNSOK|GPT⁺-PL
   network: tcp
-  port: 8443
+  port: 443
   reality-opts:
-    public-key: CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A
-    short-id: 52c92aac1925af3b
-  server: 82.40.62.137
+    public-key: TrrOW4PeXFd82thvwaQJRDSdvUzzPHoSAlGTIzm--S8
+    short-id: f6da84f2
+  server: 81.27.101.84
   tls: true
   type: vless
   udp: true
-  uuid: d7111544-b755-5ee9-9e1e-97faf99bc6a0
+  uuid: 98d5c9d0-591f-491d-a2fd-077ba7eb5f53
   xudp: true
-  servername: pl.illusion-vpn.ru
-- client-fingerprint: firefox
-  name: 🇵🇱 | @WhiteDNS | PL93|6.3MB/s|DNSOK|GPT⁺-PL
-  network: xhttp
-  port: 2053
-  reality-opts:
-    public-key: aWdMNx6OAzjKMWVEdxrxD-0U9i-NzXyuRRIiVdJHZE8
-    short-id: a43428ed58099200
-  server: 82.40.62.137
+  servername: pl1.try2hide.shop
+- name: 🇵🇱 | @WhiteDNS | PL79|3.3MB/s|DNSOK|GPT⁺-PL
+  password: 'null'
+  port: 443
+  server: 151.115.54.133
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 97f8deb1-9bb2-5e81-b069-81ca809f7c24
-  xhttp-opts:
-    mode: auto
-  xudp: true
-  servername: pl.illusion-vpn.ru
-- cipher: aes-256-gcm
-  name: 🇵🇱 | @WhiteDNS | PL94|1.3MB/s|DNSOK|GPT⁺-PL
-  password: tQEAA77-kx0ciqh-3lu_pIlD
-  port: 1080
-  server: 51.83.225.123
-  type: ss
-  udp: true
+  type: http
+  username: 'null'
 proxy-groups:
 - name: PL-Auto
   type: url-test
   proxies:
-  - 🇵🇱 | @WhiteDNS | PL92|19.6MB/s|DNSOK|GPT⁺-PL
-  - 🇵🇱 | @WhiteDNS | PL93|6.3MB/s|DNSOK|GPT⁺-PL
-  - 🇵🇱 | @WhiteDNS | PL94|1.3MB/s|DNSOK|GPT⁺-PL
+  - 🇵🇱 | @WhiteDNS | PL77|17.9MB/s|DNSOK|GPT⁺-PL
+  - 🇵🇱 | @WhiteDNS | PL78|15.2MB/s|DNSOK|GPT⁺-PL
+  - 🇵🇱 | @WhiteDNS | PL79|3.3MB/s|DNSOK|GPT⁺-PL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

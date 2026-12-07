@@ -1,58 +1,65 @@
 proxies:
-- alpn:
-  - h3
-  client-fingerprint: firefox
-  name: 🇫🇮 | @WhiteDNS | FI73|4.8MB/s|DNSOK|GPT⁺-FI
-  network: xhttp
-  port: 500
-  server: 94.103.2.241
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI72|15.8MB/s|DNSOK|GPT⁺-NO
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: TrrOW4PeXFd82thvwaQJRDSdvUzzPHoSAlGTIzm--S8
+    short-id: f6da84f2
+  server: 212.147.235.89
   tls: true
   type: vless
   udp: true
-  uuid: 3ed91dc0-297a-5657-94c8-6fa07525282b
+  uuid: 98d5c9d0-591f-491d-a2fd-077ba7eb5f53
+  xudp: true
+  servername: no1.try2hide.shop
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI73|14.5MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: TrrOW4PeXFd82thvwaQJRDSdvUzzPHoSAlGTIzm--S8
+    short-id: f6da84f2
+  server: 94.237.8.168
+  tls: true
+  type: vless
+  udp: true
+  uuid: 98d5c9d0-591f-491d-a2fd-077ba7eb5f53
+  xudp: true
+  servername: fi1.try2hide.shop
+- alpn:
+  - h2
+  client-fingerprint: unsafe
+  name: 🇫🇮 | @WhiteDNS | FI74|7.2MB/s|DNSOK|GPT⁺-FI
+  network: xhttp
+  port: 443
+  server: 188.114.98.0
+  tls: true
+  type: vless
+  udp: true
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   xhttp-opts:
-    host: ru2.illusion-vpn.ru
-    mode: packet-up
-    path: /live/seg
+    host: pics.plumstatic.com
+    mode: auto
+    path: /xh
   xudp: true
-  servername: ru2.illusion-vpn.ru
+  servername: pics.plumstatic.com
 - alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /3x
-  name: 🇫🇮 | @WhiteDNS | FI74|1.8MB/s|DNSOK|GPT⁺-FI
-  network: http
-  port: 52080
-  server: 185.212.149.7
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+  - h2
+  client-fingerprint: chrome
+  name: 🇫🇮 | @WhiteDNS | FI75|3.3MB/s|DNSOK|GPT⁺-FI
+  network: xhttp
+  port: 443
+  server: pics.plumstatic.com
+  tls: true
+  type: vless
   udp: true
-  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  xhttp-opts:
+    host: pics.plumstatic.com
+    mode: auto
+    path: /xh
   xudp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /3x
-  name: 🇫🇮 | @WhiteDNS | FI75|984KB/s|DNSOK|GPT⁺-FI
-  network: http
-  port: 2053
-  server: 185.212.149.7
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
-  xudp: true
+  servername: pics.plumstatic.com
