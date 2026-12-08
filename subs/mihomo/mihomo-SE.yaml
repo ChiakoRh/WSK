@@ -1,73 +1,58 @@
 proxies:
+- name: 🇸🇪 | @WhiteDNS | SE22|7.3MB/s|DNSOK|GPT⁺-SE
+  password: ''
+  port: 443
+  server: 149.50.216.65
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
-  name: 🇸🇪 | @WhiteDNS | SE40|19.9MB/s|DNSOK|GPT⁺-SE
-  network: grpc
+  flow: xtls-rprx-vision
+  name: 🇸🇪 | @WhiteDNS | SE23|6.4MB/s|DNSOK|GPT⁺-SE
+  network: tcp
   port: 443
   reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  server: 88.216.189.153
+    public-key: aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q
+    short-id: 4fa44664f6a566d3
+  server: 84.32.154.98
   tls: true
   type: vless
   udp: true
-  uuid: eababe24-e616-4d04-a1f7-64d737181bf4
+  uuid: ab22d4c0-89b4-4bbe-9684-144ee00e9fb8
   xudp: true
-  servername: my.lunarchaff.com
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
-  name: 🇸🇪 | @WhiteDNS | SE41|19.3MB/s|DNSOK|GPT⁺-SE
-  network: grpc
+  servername: nordway.superbuba.top
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+  name: 🇸🇪 | @WhiteDNS | SE24|6.4MB/s|DNSOK|GPT⁺-SE
+  network: xhttp
   port: 443
-  reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  server: multirouterapp.com
+  server: url.valuenethealth.ir
   tls: true
   type: vless
   udp: true
-  uuid: 58b3a7e0-e709-4241-a55a-837616735601
+  uuid: e2503076-9efb-dc26-58ab-015174650b25
+  xhttp-opts:
+    host: zormqavel.global.ssl.fastly.net
+    mode: auto
+    path: /
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 5
+      h-max-request-times: 300-600
+      h-max-reusable-secs: 180-300
+      max-concurrency: 2-4
+      max-connections: '0'
+    x-padding-bytes: 32-256
   xudp: true
-  servername: shop.lunarchaff.com
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
-  name: 🇸🇪 | @WhiteDNS | SE42|18.4MB/s|DNSOK|GPT⁺-SE
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  server: 88.216.60.147
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1434e9d6-6407-421e-90c9-49e68e81bcea
-  xudp: true
-  servername: lunarchaff.com
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
-  name: 🇸🇪 | @WhiteDNS | SE43|17.7MB/s|DNSOK|GPT⁺-SE
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  server: multirouterapp.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eababe24-e616-4d04-a1f7-64d737181bf4
-  xudp: true
-  servername: my.lunarchaff.com
+  servername: sni.valuenethealth.ir
 - client-fingerprint: chrome
   encryption: mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk
   flow: xtls-rprx-vision
-  name: 🇸🇪 | @WhiteDNS | SE44|16.9MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE25|2.8MB/s|DNSOK|GPT⁺-SE
   network: ws
   port: 443
   server: subgift2.gcorecdn.com
@@ -78,91 +63,17 @@ proxies:
   ws-opts:
     headers:
       Host: subgift2.gcorecdn.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; CPH1607 Build/MMB29M; wv) AppleWebKit/537.36
+        (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
     path: /t.me-SubGift
   xudp: true
   servername: subgift2.gcorecdn.com
-- name: 🇸🇪 | @WhiteDNS | SE45|16.2MB/s|DNSOK|GPT⁺-SE
-  password: ''
-  port: 443
-  server: 149.50.216.65
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
-  name: 🇸🇪 | @WhiteDNS | SE46|7.4MB/s|DNSOK|GPT⁺-SE
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  server: 88.216.129.114
-  tls: true
-  type: vless
-  udp: true
-  uuid: 58b3a7e0-e709-4241-a55a-837616735601
-  xudp: true
-  servername: shop.lunarchaff.com
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
-  name: 🇸🇪 | @WhiteDNS | SE47|6.7MB/s|DNSOK|GPT⁺-SE
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  server: multirouterapp.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8256a060-f82a-45b6-88e9-311f2c722521
-  xudp: true
-  servername: my.lunarchaff.com
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
-  name: 🇸🇪 | @WhiteDNS | SE48|6.4MB/s|DNSOK|GPT⁺-SE
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  server: multirouterapp.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1434e9d6-6407-421e-90c9-49e68e81bcea
-  xudp: true
-  servername: shop.lunarchaff.com
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
-  name: 🇸🇪 | @WhiteDNS | SE49|6.4MB/s|DNSOK|GPT⁺-SE
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  server: 88.216.129.114
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1434e9d6-6407-421e-90c9-49e68e81bcea
-  xudp: true
-  servername: shop.lunarchaff.com
 - alpn:
   - h2
   client-fingerprint: chrome
   encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
   fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-  name: 🇸🇪 | @WhiteDNS | SE50|6.3MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE26|2.8MB/s|DNSOK|GPT⁺-SE
   network: xhttp
   port: 443
   server: url.valuenethealth.ir
