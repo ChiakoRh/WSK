@@ -13,44 +13,18 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇵🇱 | @WhiteDNS | PL77|17.9MB/s|DNSOK|GPT⁺-PL
-  password: None
-  port: 443
-  server: 151.115.54.133
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 🇵🇱 | @WhiteDNS | PL78|15.2MB/s|DNSOK|GPT⁺-PL
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: TrrOW4PeXFd82thvwaQJRDSdvUzzPHoSAlGTIzm--S8
-    short-id: f6da84f2
-  server: 81.27.101.84
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: 🇵🇱 | @WhiteDNS | PL81|1.0MB/s|DNSOK|GPT⁺-PL
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+  port: 1080
+  server: 51.83.225.123
+  type: ss
   udp: true
-  uuid: 98d5c9d0-591f-491d-a2fd-077ba7eb5f53
-  xudp: true
-  servername: pl1.try2hide.shop
-- name: 🇵🇱 | @WhiteDNS | PL79|3.3MB/s|DNSOK|GPT⁺-PL
-  password: 'null'
-  port: 443
-  server: 151.115.54.133
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 proxy-groups:
 - name: PL-Auto
   type: url-test
   proxies:
-  - 🇵🇱 | @WhiteDNS | PL77|17.9MB/s|DNSOK|GPT⁺-PL
-  - 🇵🇱 | @WhiteDNS | PL78|15.2MB/s|DNSOK|GPT⁺-PL
-  - 🇵🇱 | @WhiteDNS | PL79|3.3MB/s|DNSOK|GPT⁺-PL
+  - 🇵🇱 | @WhiteDNS | PL81|1.0MB/s|DNSOK|GPT⁺-PL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

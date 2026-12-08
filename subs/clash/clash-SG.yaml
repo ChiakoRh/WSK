@@ -13,102 +13,58 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: chrome
-  name: 🇸🇬 | @WhiteDNS | SG133|2.9MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  password: gkar06wxcx9xu4uw
-  port: 443
-  server: free.free-host.store
-  skip-cert-verify: false
-  type: trojan
-  udp: true
-  sni: free.free-host.store
-- client-fingerprint: chrome
-  name: 🇸🇬 | @WhiteDNS | SG134|2.8MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  password: gkar06wxcx9xu4uw
-  port: 443
-  server: free.free-host.store
-  skip-cert-verify: true
-  sni: tiktok.com
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇸🇬 | @WhiteDNS | SG135|2.8MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  password: gkar06wxcx9xu4uw
-  port: 443
-  server: free.free-host.store
-  skip-cert-verify: true
-  sni: www.googleapis.cn
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇸🇬 | @WhiteDNS | SG136|2.7MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  password: gkar06wxcx9xu4uw
-  port: 443
-  server: free.free-host.store
-  skip-cert-verify: false
-  sni: free.free-host.store
-  type: trojan
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇸🇬 | @WhiteDNS | SG137|2.7MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
-    short-id: aac3e885ab704d81
-  server: 45.32.126.249
-  tls: true
-  type: vless
-  udp: true
-  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
-  xudp: true
-  servername: www.microsoft.com
 - cipher: chacha20-ietf-poly1305
-  name: 🇸🇬 | @WhiteDNS | SG138|2.3MB/s|DNSOK|GPT⁺-SG
-  password: mXUlAb2kektPns0ThbCPmA
-  port: 1081
-  server: sg.sth-outline.giize.com
+  name: 🇸🇬 | @WhiteDNS | SG183|2.4MB/s|DNSOK|GPT⁺-SG
+  password: 3042ff85fdcd417596b4924248632819
+  port: 1080
+  server: sg-telegram-khp25-viber-09773510813.premiumx.giize.com
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: 🇸🇬 | @WhiteDNS | SG139|2.0MB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG184|2.0MB/s|DNSOK|GPT⁺-SG
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.227.236
   type: ss
   udp: true
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 🇸🇬 | @WhiteDNS | SG140|2.0MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: TrrOW4PeXFd82thvwaQJRDSdvUzzPHoSAlGTIzm--S8
-    short-id: f6da84f2
-  server: 94.237.79.100
-  tls: true
+- cipher: rc4-md5
+  name: 🇸🇬 | @WhiteDNS | SG185|1.8MB/s|DNSOK|GPT⁺-SG
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  type: ss
+  udp: true
+- cipher: 2022-blake3-aes-256-gcm
+  name: 🇸🇬 | @WhiteDNS | SG186|1.8MB/s|DNSOK|GPT⁺-SG
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  port: 14384
+  server: 129.150.59.74
+  type: ss
+  udp: true
+- name: 🇸🇬 | @WhiteDNS | SG187|1022KB/s|DNSOK|GPT⁺-SG
+  network: ws
+  port: 80
+  server: support.zoom.us
   type: vless
   udp: true
-  uuid: 98d5c9d0-591f-491d-a2fd-077ba7eb5f53
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  ws-opts:
+    headers:
+      Host: sg2.encryzon.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.99 Safari/537.36
+    path: /
   xudp: true
-  servername: sg1.try2hide.shop
+  servername: support.zoom.us
 proxy-groups:
 - name: SG-Auto
   type: url-test
   proxies:
-  - 🇸🇬 | @WhiteDNS | SG133|2.9MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG134|2.8MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG135|2.8MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG136|2.7MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG137|2.7MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG138|2.3MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG139|2.0MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG140|2.0MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG183|2.4MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG184|2.0MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG185|1.8MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG186|1.8MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG187|1022KB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
