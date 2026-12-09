@@ -13,20 +13,22 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇦🇱 | @WhiteDNS | AL4|14.8MB/s|DNSOK|GPT⁺-AL
-  password: ''
+- fingerprint: ''
+  name: 🇹🇼 | @WhiteDNS | TW5|1.3MB/s|DNSOK|GPT⁺-TW
+  password: 0324fbc29561
   port: 443
-  server: 87.120.103.242
+  server: a54ge.df6h451rh.xin
   skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  username: 0324fbc29561
 proxy-groups:
-- name: AL-Auto
+- name: TW-Auto
   type: url-test
   proxies:
-  - 🇦🇱 | @WhiteDNS | AL4|14.8MB/s|DNSOK|GPT⁺-AL
+  - 🇹🇼 | @WhiteDNS | TW5|1.3MB/s|DNSOK|GPT⁺-TW
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,AL-Auto
+- MATCH,TW-Auto

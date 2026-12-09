@@ -13,7 +13,7 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇸🇪 | @WhiteDNS | SE22|7.3MB/s|DNSOK|GPT⁺-SE
+- name: 🇸🇪 | @WhiteDNS | SE28|5.8MB/s|DNSOK|GPT⁺-SE
   password: ''
   port: 443
   server: 149.50.216.65
@@ -21,52 +21,10 @@ proxies:
   tls: true
   type: http
   username: ''
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇸🇪 | @WhiteDNS | SE23|6.4MB/s|DNSOK|GPT⁺-SE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q
-    short-id: 4fa44664f6a566d3
-  server: 84.32.154.98
-  tls: true
-  type: vless
-  udp: true
-  uuid: ab22d4c0-89b4-4bbe-9684-144ee00e9fb8
-  xudp: true
-  servername: nordway.superbuba.top
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-  name: 🇸🇪 | @WhiteDNS | SE24|6.4MB/s|DNSOK|GPT⁺-SE
-  network: xhttp
-  port: 443
-  server: url.valuenethealth.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: e2503076-9efb-dc26-58ab-015174650b25
-  xhttp-opts:
-    host: zormqavel.global.ssl.fastly.net
-    mode: auto
-    path: /
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 5
-      h-max-request-times: 300-600
-      h-max-reusable-secs: 180-300
-      max-concurrency: 2-4
-      max-connections: '0'
-    x-padding-bytes: 32-256
-  xudp: true
-  servername: sni.valuenethealth.ir
 - client-fingerprint: chrome
   encryption: mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk
   flow: xtls-rprx-vision
-  name: 🇸🇪 | @WhiteDNS | SE25|2.8MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE29|5.5MB/s|DNSOK|GPT⁺-SE
   network: ws
   port: 443
   server: subgift2.gcorecdn.com
@@ -77,47 +35,17 @@ proxies:
   ws-opts:
     headers:
       Host: subgift2.gcorecdn.com
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; CPH1607 Build/MMB29M; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/70.0.3538.102 Safari/537.36
     path: /t.me-SubGift
   xudp: true
   servername: subgift2.gcorecdn.com
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-  name: 🇸🇪 | @WhiteDNS | SE26|2.8MB/s|DNSOK|GPT⁺-SE
-  network: xhttp
-  port: 443
-  server: url.valuenethealth.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d8a9bbe-e3a0-642f-ef53-4dede527b315
-  xhttp-opts:
-    host: qornqavel.global.ssl.fastly.net
-    mode: auto
-    path: /
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 5
-      h-max-request-times: 300-600
-      h-max-reusable-secs: 180-300
-      max-concurrency: 2-4
-      max-connections: '0'
-    x-padding-bytes: 32-256
-  xudp: true
-  servername: sni.valuenethealth.ir
 proxy-groups:
 - name: SE-Auto
   type: url-test
   proxies:
-  - 🇸🇪 | @WhiteDNS | SE22|7.3MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE23|6.4MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE24|6.4MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE25|2.8MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE26|2.8MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE28|5.8MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE29|5.5MB/s|DNSOK|GPT⁺-SE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

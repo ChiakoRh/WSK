@@ -13,16 +13,23 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇸🇬 | @WhiteDNS | SG111|2.6MB/s|DNSOK|GPT⁺-SG
-  password: 3042ff85fdcd417596b4924248632819
-  port: 1080
-  server: sg-telegram-khp25-viber-09773510813.premiumx.giize.com
+- cipher: rc4-md5
+  name: 🇸🇬 | @WhiteDNS | SG118|2.0MB/s|DNSOK|GPT⁺-SG
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 | @WhiteDNS | SG119|1.6MB/s|DNSOK|GPT⁺-SG
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.236
   type: ss
   udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇸🇬 | @WhiteDNS | SG112|2.5MB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG120|1.3MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 443
   reality-opts:
@@ -37,7 +44,7 @@ proxies:
   servername: www.samsung.com
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇸🇬 | @WhiteDNS | SG113|2.4MB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG121|1.2MB/s|DNSOK|GPT⁺-SG
   network: raw
   port: 443
   reality-opts:
@@ -51,7 +58,7 @@ proxies:
   xudp: true
   servername: www.samsung.com
 - cipher: 2022-blake3-aes-256-gcm
-  name: 🇸🇬 | @WhiteDNS | SG114|543KB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG122|667KB/s|DNSOK|GPT⁺-SG
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   port: 14384
   server: 129.150.59.74
@@ -61,10 +68,11 @@ proxy-groups:
 - name: SG-Auto
   type: url-test
   proxies:
-  - 🇸🇬 | @WhiteDNS | SG111|2.6MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG112|2.5MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG113|2.4MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG114|543KB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG118|2.0MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG119|1.6MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG120|1.3MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG121|1.2MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG122|667KB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

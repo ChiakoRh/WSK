@@ -13,19 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇨🇱 | @WhiteDNS | CL2|2.3MB/s|DNSOK|GPT⁺-CL
-  password: xBStBEVqvGwHPocc
-  port: 8388
-  server: 64.176.2.21
+- cipher: 2022-blake3-aes-128-gcm
+  name: 🇫🇮 | @WhiteDNS | FI45|6.3MB/s|DNSOK|GPT⁺-FI
+  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
+  port: 4680
+  server: 37.27.41.131
   type: ss
   udp: true
 proxy-groups:
-- name: CL-Auto
+- name: FI-Auto
   type: url-test
   proxies:
-  - 🇨🇱 | @WhiteDNS | CL2|2.3MB/s|DNSOK|GPT⁺-CL
+  - 🇫🇮 | @WhiteDNS | FI45|6.3MB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,CL-Auto
+- MATCH,FI-Auto

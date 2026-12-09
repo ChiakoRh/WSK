@@ -1,13 +1,13 @@
 proxies:
-- name: 🇩🇪 | @WhiteDNS | DE249|29.5MB/s|DNSOK|GPT⁺-DE
-  password: ''
-  port: 443
-  server: 149.36.50.1
+- name: 🇩🇪 | @WhiteDNS | DE313|32.3MB/s|DNSOK|GPT⁺-DE
+  password: None
+  port: 9002
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   username: ''
-- name: 🇩🇪 | @WhiteDNS | DE250|27.1MB/s|DNSOK|GPT⁺-DE
+- name: 🇩🇪 | @WhiteDNS | DE314|29.9MB/s|DNSOK|GPT⁺-DE
   password: None
   port: 443
   server: 149.36.50.1
@@ -15,7 +15,25 @@ proxies:
   tls: true
   type: http
   username: ''
-- name: 🇩🇪 | @WhiteDNS | DE251|8.2MB/s|DNSOK|GPT⁺-DE
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE315|24.1MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 8080
+  server: 172.104.240.130
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
+  xudp: true
+- name: 🇩🇪 | @WhiteDNS | DE316|19.2MB/s|DNSOK|GPT⁺-DE
   password: ''
   port: 9002
   server: 158.173.154.1
@@ -23,7 +41,33 @@ proxies:
   tls: true
   type: http
   username: ''
-- name: 🇩🇪 | @WhiteDNS | DE252|8.0MB/s|DNSOK|GPT⁺-DE
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE317|16.4MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 4443
+  server: 178.105.180.142
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE318|13.4MB/s|DNSOK|GPT⁺
+  network: raw
+  port: 4443
+  server: 178.105.180.142
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  xudp: true
+- name: 🇩🇪 | @WhiteDNS | DE319|8.4MB/s|DNSOK|GPT⁺-DE
   password: ''
   port: 9002
   server: 158.173.154.5
@@ -31,10 +75,137 @@ proxies:
   tls: true
   type: http
   username: ''
-- cipher: aes-256-gcm
-  name: 🇩🇪 | @WhiteDNS | DE253|5.6MB/s|DNSOK|GPT⁺-DE
-  password: tQEAA77-kx0ciqh-3lu_pIlD
-  port: 1080
-  server: 138.201.189.65
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE320|4.4MB/s|DNSOK|GPT⁺-DE
+  password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
+  port: 1202
+  server: mojigr.fusetea.ir
   type: ss
   udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  http-opts:
+    headers:
+      Host:
+      - amp-api.games.apple.com
+    path:
+    - /
+  name: 🇩🇪 | @WhiteDNS | DE321|2.6MB/s|DNSOK|GPT⁺-DE
+  network: http
+  port: 39011
+  server: 63.189.233.45
+  tls: true
+  type: vless
+  udp: true
+  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
+  xudp: true
+  servername: 63.189.233.45
+- cipher: 2022-blake3-aes-128-gcm
+  name: 🇩🇪 | @WhiteDNS | DE322|2.5MB/s|DNSOK|GPT⁺-DE
+  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
+  port: 4680
+  server: 178.105.36.17
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE323|2.4MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 8080
+  server: 172.104.240.130
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
+  xudp: true
+  servername: vlesse.fsonwon.tech
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE324|2.4MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 8080
+  server: vlesse.fsonwon.tech
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE325|2.4MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 8080
+  server: vlesse.fsonwon.tech
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
+  xudp: true
+  servername: vlesse.fsonwon.tech
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE326|1.7MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 443
+  server: vlesse.fsonwon.tech
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
+  xudp: true
+  servername: vlesse.fsonwon.tech
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE327|910KB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 443
+  server: 172.104.240.130
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
+  xudp: true
+  servername: vlesse.fsonwon.tech
+- encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE328|534KB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  xudp: true
