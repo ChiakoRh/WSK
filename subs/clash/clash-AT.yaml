@@ -1,0 +1,39 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- cipher: aes-256-gcm
+  name: 🇦🇹 | @WhiteDNS | AT9|32.6MB/s|DNSOK|GPT⁺-AT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.110.60.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇦🇹 | @WhiteDNS | AT10|10.3MB/s|DNSOK|GPT⁺-AT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-at4270.shopingggg.ir
+  type: ss
+  udp: true
+proxy-groups:
+- name: AT-Auto
+  type: url-test
+  proxies:
+  - 🇦🇹 | @WhiteDNS | AT9|32.6MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT10|10.3MB/s|DNSOK|GPT⁺-AT
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,AT-Auto

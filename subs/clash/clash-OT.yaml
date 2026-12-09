@@ -15,7 +15,7 @@ dns:
 proxies:
 - alterId: 0
   cipher: auto
-  name: ❓ | @WhiteDNS | OT182|850KB/s|DNSOK|GPT⁺
+  name: ❓ | @WhiteDNS | OT226|1.1MB/s|DNSOK|GPT⁺
   network: ws
   port: 80
   server: 152.67.8.205
@@ -28,12 +28,22 @@ proxies:
     headers: {}
     path: /
   xudp: true
-  servername: 🇮🇳in-152.67.8.205-5749 | 0.174mb
+  servername: 🇮🇳in-152.67.8.205-0202 | 2.706mb
+- encryption: none
+  name: ❓ | @WhiteDNS | OT227|1.0MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 18461
+  server: 168.110.21.56
+  type: vless
+  udp: true
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+  xudp: true
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT182|850KB/s|DNSOK|GPT⁺
+  - ❓ | @WhiteDNS | OT226|1.1MB/s|DNSOK|GPT⁺
+  - ❓ | @WhiteDNS | OT227|1.0MB/s|DNSOK|GPT⁺-JP
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

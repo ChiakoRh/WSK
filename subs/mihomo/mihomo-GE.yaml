@@ -1,0 +1,38 @@
+proxies:
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: qq
+  encryption: none
+  name: 🇬🇪 | @WhiteDNS | GE2|2.2MB/s|DNSOK|GPT⁺-GE
+  network: xhttp
+  port: 443
+  server: aura-vps.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50ac0fd7-2c1f-4142-aa05-da9d5223e3b3
+  xhttp-opts:
+    host: aura-vps.online
+    mode: packet-up
+    no-grpc-header: true
+    path: /assets/62e546f4f04f1c740b59/
+    reuse-settings:
+      c-max-reuse-times: 1000-2000
+      h-keep-alive-period: 5
+      h-max-request-times: 4000-8000
+      h-max-reusable-secs: 1800-3600
+      max-concurrency: 128-128
+      max-connections: '0'
+    sc-min-posts-interval-ms: 10
+    seq-placement: path
+    session-placement: path
+    uplink-chunk-size: 4000
+    uplink-data-key: _ym_uid
+    uplink-data-placement: cookie
+    x-padding-key: _ym_d
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: cookie
+  xudp: true
+  servername: aura-vps.online
