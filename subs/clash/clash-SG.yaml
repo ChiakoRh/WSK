@@ -13,44 +13,104 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇸🇬 | @WhiteDNS | SG146|4.6MB/s|DNSOK|GPT⁺-SG
+  network: ws
+  port: 8443
+  server: news.zoom.us
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: /
+  xudp: true
+  servername: matrix.phonicsindia.mobi
 - cipher: rc4-md5
-  name: 🇸🇬 | @WhiteDNS | SG110|2.4MB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG147|2.0MB/s|DNSOK|GPT⁺-SG
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.227.236
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: 🇸🇬 | @WhiteDNS | SG111|1.7MB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG148|1.9MB/s|DNSOK|GPT⁺-SG
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.227.4
   type: ss
   udp: true
-- alterId: 0
+- alpn:
+  - ''
+  alterId: '0'
   cipher: auto
-  name: 🇸🇬 | @WhiteDNS | SG112|715KB/s|DNSOK|GPT⁺-SG
+  name: 🇸🇬 | @WhiteDNS | SG149|1.8MB/s|DNSOK|GPT⁺-SG
   network: ws
-  port: 54327
-  server: 8.222.172.146
+  port: 8443
+  server: 141.193.213.21
   skip-cert-verify: false
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   ws-opts:
     headers:
-      Host: 8.222.172.146
-    path: /pages
+      Host: matrix.phonicsindia.mobi
+    path: /
   xudp: true
-  servername: 8.222.172.146
+  servername: matrix.phonicsindia.mobi
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇸🇬 | @WhiteDNS | SG150|1.1MB/s|DNSOK|GPT⁺-SG
+  network: ws
+  port: 8443
+  server: news.zoom.us
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: /
+  xudp: true
+  servername: matrix.phonicsindia.mobi
+- client-fingerprint: firefox
+  name: 🇸🇬 | @WhiteDNS | SG151|547KB/s|DNSOK|GPT⁺-SG
+  network: ws
+  port: 443
+  server: www.zoom.us
+  tls: true
+  type: vless
+  udp: true
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
+    path: /
+  xudp: true
+  servername: matrix.phonicsindia.mobi
 proxy-groups:
 - name: SG-Auto
   type: url-test
   proxies:
-  - 🇸🇬 | @WhiteDNS | SG110|2.4MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG111|1.7MB/s|DNSOK|GPT⁺-SG
-  - 🇸🇬 | @WhiteDNS | SG112|715KB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG146|4.6MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG147|2.0MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG148|1.9MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG149|1.8MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG150|1.1MB/s|DNSOK|GPT⁺-SG
+  - 🇸🇬 | @WhiteDNS | SG151|547KB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

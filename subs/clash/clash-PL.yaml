@@ -13,31 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇵🇱 | @WhiteDNS | PL70|3.3MB/s|DNSOK|GPT⁺-PL
-  password: tQEAA77-kx0ciqh-3lu_pIlD
-  port: 1080
-  server: 51.83.225.123
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇵🇱 | @WhiteDNS | PL71|3.2MB/s|DNSOK|GPT⁺-PL
-  network: tcp
-  port: 8443
-  server: 51.83.225.123
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
-  xudp: true
+- name: 🇵🇱 | @WhiteDNS | PL78|6.7MB/s|DNSOK|GPT⁺-PL
+  password: ''
+  port: 443
+  server: 151.115.54.133
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 proxy-groups:
 - name: PL-Auto
   type: url-test
   proxies:
-  - 🇵🇱 | @WhiteDNS | PL70|3.3MB/s|DNSOK|GPT⁺-PL
-  - 🇵🇱 | @WhiteDNS | PL71|3.2MB/s|DNSOK|GPT⁺-PL
+  - 🇵🇱 | @WhiteDNS | PL78|6.7MB/s|DNSOK|GPT⁺-PL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

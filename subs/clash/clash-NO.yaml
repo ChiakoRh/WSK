@@ -13,10 +13,42 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: edge
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇳🇴 | @WhiteDNS | NO7|18.7MB/s|DNSOK|GPT⁺-NO
-  network: raw
+  name: 🇳🇴 | @WhiteDNS | NO5|17.9MB/s|DNSOK|GPT⁺-NO
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
+  server: 91.217.206.61
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  xudp: true
+  servername: no2.starmy.store
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇴 | @WhiteDNS | NO6|13.1MB/s|DNSOK|GPT⁺-NO
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
+  server: no2.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  xudp: true
+  servername: no2.starmy.store
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇳🇴 | @WhiteDNS | NO7|6.0MB/s|DNSOK|GPT⁺-NO
+  network: tcp
   port: 8443
   reality-opts:
     public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
@@ -28,11 +60,10 @@ proxies:
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   xudp: true
   servername: no1.nfnpx.online
-- client-fingerprint: chrome
-  encryption: none
+- client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: 🇳🇴 | @WhiteDNS | NO8|18.4MB/s|DNSOK|GPT⁺-NO
-  network: tcp
+  name: 🇳🇴 | @WhiteDNS | NO8|5.8MB/s|DNSOK|GPT⁺-NO
+  network: raw
   port: 8443
   reality-opts:
     public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
@@ -48,8 +79,10 @@ proxy-groups:
 - name: NO-Auto
   type: url-test
   proxies:
-  - 🇳🇴 | @WhiteDNS | NO7|18.7MB/s|DNSOK|GPT⁺-NO
-  - 🇳🇴 | @WhiteDNS | NO8|18.4MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO5|17.9MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO6|13.1MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO7|6.0MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO8|5.8MB/s|DNSOK|GPT⁺-NO
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

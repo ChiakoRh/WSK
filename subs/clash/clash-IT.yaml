@@ -14,41 +14,35 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇮🇹 | @WhiteDNS | IT44|34.9MB/s|DNSOK|GPT⁺-IT
+  name: 🇮🇹 | @WhiteDNS | IT373|33.0MB/s|DNSOK|GPT⁺-IT
   password: itzvpn@321
   port: 8388
   server: 57.131.27.21
   type: ss
   udp: true
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇮🇹 | @WhiteDNS | IT45|33.9MB/s|DNSOK|GPT⁺-IT
-  network: tcp
-  port: 63409
-  reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  server: 104.105.78.166
+  name: 🇮🇹 | @WhiteDNS | IT374|2.7MB/s|DNSOK|GPT⁺-US
+  network: ws
+  port: 8443
+  server: 104.25.99.169
   tls: true
   type: vless
   udp: true
-  uuid: ace100cb-9a4b-4412-ae3c-92de6d3362ff
+  uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
+  ws-opts:
+    headers:
+      Host: cf-smart-354.pnihastam7021.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX3 Build/HUAWEITRT-LX3) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /sync
   xudp: true
-  servername: www.cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇮🇹 | @WhiteDNS | IT46|8.3MB/s|DNSOK|GPT⁺-IT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
+  servername: cf-smart-354.pnihastam7021.workers.dev
 proxy-groups:
 - name: IT-Auto
   type: url-test
   proxies:
-  - 🇮🇹 | @WhiteDNS | IT44|34.9MB/s|DNSOK|GPT⁺-IT
-  - 🇮🇹 | @WhiteDNS | IT45|33.9MB/s|DNSOK|GPT⁺-IT
-  - 🇮🇹 | @WhiteDNS | IT46|8.3MB/s|DNSOK|GPT⁺-IT
+  - 🇮🇹 | @WhiteDNS | IT373|33.0MB/s|DNSOK|GPT⁺-IT
+  - 🇮🇹 | @WhiteDNS | IT374|2.7MB/s|DNSOK|GPT⁺-US
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
