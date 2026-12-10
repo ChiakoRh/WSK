@@ -13,20 +13,20 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇬🇷 | @WhiteDNS | GR3|15.4MB/s|DNSOK|GPT⁺-GR
-  password: ''
-  port: 443
-  server: 149.22.85.65
+- name: 🇧🇦 | @WhiteDNS | BA2|16.7MB/s|DNSOK|GPT⁺-BA
+  password: None
+  port: 9443
+  server: 185.164.35.16
   skip-cert-verify: true
   tls: true
   type: http
   username: ''
 proxy-groups:
-- name: GR-Auto
+- name: BA-Auto
   type: url-test
   proxies:
-  - 🇬🇷 | @WhiteDNS | GR3|15.4MB/s|DNSOK|GPT⁺-GR
+  - 🇧🇦 | @WhiteDNS | BA2|16.7MB/s|DNSOK|GPT⁺-BA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,GR-Auto
+- MATCH,BA-Auto
