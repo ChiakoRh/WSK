@@ -1,0 +1,40 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇦🇱 | @WhiteDNS | AL7|3.3MB/s|DNSOK|GPT⁺-AL
+  network: tcp
+  port: 22542
+  reality-opts:
+    public-key: 5HFT7xa6H2zRUNDR0c-MNYH4DM_clxtV5nuSwtwBhzc
+    short-id: 9c
+  server: al3.parand.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: d5ea271f-0d36-4eab-be26-d05166b70613
+  xudp: true
+  servername: digikala.com
+proxy-groups:
+- name: AL-Auto
+  type: url-test
+  proxies:
+  - 🇦🇱 | @WhiteDNS | AL7|3.3MB/s|DNSOK|GPT⁺-AL
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,AL-Auto

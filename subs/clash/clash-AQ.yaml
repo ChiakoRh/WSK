@@ -13,19 +13,20 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA31|3.0MB/s|DNSOK|GPT⁺-CA
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  type: ss
-  udp: true
+- name: 🇦🇶 | @WhiteDNS | AQ2|2.9MB/s|DNSOK|GPT⁺-CA
+  password: ''
+  port: 9443
+  server: 149.57.28.9
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 proxy-groups:
-- name: CA-Auto
+- name: AQ-Auto
   type: url-test
   proxies:
-  - 🇨🇦 | @WhiteDNS | CA31|3.0MB/s|DNSOK|GPT⁺-CA
+  - 🇦🇶 | @WhiteDNS | AQ2|2.9MB/s|DNSOK|GPT⁺-CA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,CA-Auto
+- MATCH,AQ-Auto

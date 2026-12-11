@@ -13,8 +13,87 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI43|19.7MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 443
+  server: 62.238.77.47
+  tls: true
+  type: vless
+  udp: true
+  uuid: 04067326-f783-41ec-9bc4-c62d4a4a6e20
+  xudp: true
+  servername: static.62.173.31.2.clients.your-server.de
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI44|18.2MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 443
+  server: static.47.77.238.62.clients.your-server.de
+  tls: true
+  type: vless
+  udp: true
+  uuid: 04067326-f783-41ec-9bc4-c62d4a4a6e20
+  xudp: true
+  servername: static.62.173.31.2.clients.your-server.de
+- encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
+  http-opts:
+    headers:
+      Host:
+      - chatgpt.com
+    path:
+    - /
+  name: 🇫🇮 | @WhiteDNS | FI45|16.9MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 25565
+  server: play.rivenbrook.com
+  type: vless
+  udp: true
+  uuid: 9df8abae-763c-00ff-90d1-1bb7955dbd9c
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI46|14.7MB/s|DNSOK|GPT⁺-FI
+  network: xhttp
+  port: 443
+  server: static.17.103.98.91.clients.your-server.de
+  tls: true
+  type: vless
+  udp: true
+  uuid: 77b55289-6a3d-4b6a-8f67-ed831df0fad3
+  xhttp-opts:
+    host: dediextern.your-server.de
+    mode: auto
+    path: /gxh
+  xudp: true
+  servername: static.17.103.98.91.clients.your-server.de
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI47|6.7MB/s|DNSOK|GPT⁺-FI
+  network: xhttp
+  port: 443
+  server: static.0.104.98.91.clients.your-server.de
+  tls: true
+  type: vless
+  udp: true
+  uuid: 77b55289-6a3d-4b6a-8f67-ed831df0fad3
+  xhttp-opts:
+    host: dediextern.your-server.de
+    mode: auto
+    path: /gxheb7e4d
+  xudp: true
+  servername: static.0.104.98.91.clients.your-server.de
 - encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI44|6.6MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI48|3.3MB/s|DNSOK|GPT⁺-FI
   network: tcp
   port: 8585
   server: 65.109.182.74
@@ -26,7 +105,12 @@ proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI44|6.6MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI43|19.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI44|18.2MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI45|16.9MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI46|14.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI47|6.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI48|3.3MB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
