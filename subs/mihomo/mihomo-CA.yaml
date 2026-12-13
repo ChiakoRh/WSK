@@ -1,16 +1,23 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA34|3.7MB/s|DNSOK|GPT⁺-CA
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  type: ss
-  udp: true
-- name: 🇨🇦 | @WhiteDNS | CA35|3.3MB/s|DNSOK|GPT⁺-CA
-  password: ''
-  port: 9443
-  server: 149.57.28.9
-  skip-cert-verify: true
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇨🇦 | @WhiteDNS | CA36|2.6MB/s|DNSOK|GPT⁺-CA
+  network: ws
+  port: 8443
+  server: e6pk0ecg.easyiran.org
   tls: true
-  type: http
-  username: ''
+  type: vless
+  udp: true
+  uuid: 9ebac74d-6c47-41d1-951f-f05790d216b2
+  ws-opts:
+    headers:
+      Host: e6pk0ecg.easyiran.org
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; CAM-L03 Build/HUAWEICAM-L03) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /
+  xudp: true
+  servername: e6pk0ecg.easyiran.org

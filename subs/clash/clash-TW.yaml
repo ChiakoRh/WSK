@@ -14,7 +14,7 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - fingerprint: ''
-  name: 🇹🇼 | @WhiteDNS | TW8|1.0MB/s|DNSOK|GPT⁺-TW
+  name: 🇹🇼 | @WhiteDNS | TW9|1.5MB/s|DNSOK|GPT⁺-TW
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -23,11 +23,20 @@ proxies:
   type: anytls
   udp: true
   username: 0324fbc29561
+- name: 🇹🇼 | @WhiteDNS | TW10|563KB/s|DNSOK|GPT⁺-TW
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+  sni: a54ge.df6h451rh.xin
 proxy-groups:
 - name: TW-Auto
   type: url-test
   proxies:
-  - 🇹🇼 | @WhiteDNS | TW8|1.0MB/s|DNSOK|GPT⁺-TW
+  - 🇹🇼 | @WhiteDNS | TW9|1.5MB/s|DNSOK|GPT⁺-TW
+  - 🇹🇼 | @WhiteDNS | TW10|563KB/s|DNSOK|GPT⁺-TW
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
