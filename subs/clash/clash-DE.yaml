@@ -13,7 +13,73 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇩🇪 | @WhiteDNS | DE158|38.4MB/s|DNSOK|GPT⁺-DE
+- name: 🇩🇪 | @WhiteDNS | DE180|37.8MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  xudp: true
+- name: 🇩🇪 | @WhiteDNS | DE181|33.2MB/s|DNSOK|GPT⁺-DE
+  password: ''
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪 | @WhiteDNS | DE182|31.5MB/s|DNSOK|GPT⁺-DE
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪 | @WhiteDNS | DE183|31.1MB/s|DNSOK|GPT⁺-DE
+  password: ''
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪 | @WhiteDNS | DE184|28.5MB/s|DNSOK|GPT⁺-DE
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE185|28.4MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 1270
+  server: 82.153.62.26
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 🇩🇪 | @WhiteDNS | DE186|26.6MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 11371
+  server: 82.153.62.69
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 | @WhiteDNS | DE187|7.6MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 49313
   server: 159.195.207.238
@@ -22,144 +88,44 @@ proxies:
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
   xudp: true
   servername: 159.195.207.238
-- name: 🇩🇪 | @WhiteDNS | DE159|32.1MB/s|DNSOK|GPT⁺-DE
-  password: ''
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇩🇪 | @WhiteDNS | DE160|31.1MB/s|DNSOK|GPT⁺-DE
-  password: ''
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- encryption: mlkem768x25519plus.native.0rtt.a-O8vclPKEmja2wpkSPAaIn5JFCtyTsou_LbgwpBIQQ
-  flow: xtls-rprx-vision
-  http-opts:
-    headers:
-      Host:
-      - play.google.com
-    path:
-    - /
-  name: 🇩🇪 | @WhiteDNS | DE161|30.7MB/s|DNSOK|GPT⁺-DE
-  network: http
-  port: 8443
-  server: rpdh6f0y07b2.dop55.com
-  type: vless
-  udp: true
-  uuid: e0e9cd52-080d-485e-8430-f6fe1b4e34f9
-  xudp: true
-- encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
-  http-opts:
-    headers:
-      Host:
-      - chatgpt.com
-    path:
-    - /
-  name: 🇩🇪 | @WhiteDNS | DE162|29.9MB/s|DNSOK|GPT⁺-DE
-  network: http
-  port: 22
-  server: dev.rivenbrook.com
-  type: vless
-  udp: true
-  uuid: 4d309e74-dd6a-00ff-965c-9101d101efc1
-  xudp: true
-- name: 🇩🇪 | @WhiteDNS | DE163|26.8MB/s|DNSOK|GPT⁺-DE
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- alpn:
-  - h2
-  - http/1.1
-  alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇩🇪 | @WhiteDNS | DE164|26.5MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE188|4.5MB/s|DNSOK|GPT⁺-DE
   network: tcp
-  port: 2083
-  server: rpdh6f0y07b2.dop55.com
+  port: 1270
+  server: 217.216.246.8
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
-  uuid: e0e9cd52-080d-485e-8430-f6fe1b4e34f9
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-  servername: rpdh6f0y07b2.dop55.com
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.B3AByAKIPQccnmUZ0qI9Vs7b4u354Z4cbQyLyuL7Kho
-  name: 🇩🇪 | @WhiteDNS | DE165|20.7MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 2053
-  server: goodpanelfast.subpannelfast.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: ad4f0622-1bfb-475a-8191-38c0fbe67e07
-  xudp: true
-  servername: goodpanelfast.subpannelfast.site
-- name: 🇩🇪 | @WhiteDNS | DE166|7.8MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 49313
-  server: 159.195.207.238
-  type: vless
-  udp: true
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  - h3
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.ZBx6mIZuqIJMIZxpKFOtm_lGWqog0ROy1OU9WN51Knc
-  grpc-opts:
-    grpc-service-name: grpc
-  name: 🇩🇪 | @WhiteDNS | DE167|6.9MB/s|DNSOK|GPT⁺-DE
-  network: grpc
-  port: 8443
-  server: goodpanelfast.subpannelfast.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: ad4f0622-1bfb-475a-8191-38c0fbe67e07
-  xudp: true
-  servername: goodpanelfast.subpannelfast.site
-- name: 🇩🇪 | @WhiteDNS | DE168|6.0MB/s|DNSOK|GPT⁺-DE
-  password: ''
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE169|2.0MB/s|DNSOK|GPT⁺
-  network: tcp
+  servername: xmfhlpy.com
+- client-fingerprint: firefox
+  name: 🇩🇪 | @WhiteDNS | DE189|3.0MB/s|DNSOK|GPT⁺-DE
+  network: ws
   port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  server: 161.97.160.224
+  server: passgertuntls04.passershopir9803.top
   tls: true
   type: vless
   udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  uuid: a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0
+  ws-opts:
+    headers:
+      Host: passgerdir02.passershopir9803.top
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/61.0.3163.100 Safari/537.36
+    path: /vr1027
   xudp: true
-  servername: passport.yandex.ru
-- encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE170|1.9MB/s|DNSOK|GPT⁺-DE
+  servername: passgerdir02.passershopir9803.top
+- cipher: 2022-blake3-aes-256-gcm
+  name: 🇩🇪 | @WhiteDNS | DE190|2.3MB/s|DNSOK|GPT⁺-DE
+  password: YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=:17l4Z2Qi1a7Fr0FcBwQ7Hk0Ti5+LCCrrlM1gFUY8Bbo=
+  port: 35184
+  server: 88.198.75.112
+  type: ss
+  udp: true
+- name: 🇩🇪 | @WhiteDNS | DE191|885KB/s|DNSOK|GPT⁺-DE
   network: ws
   port: 443
   server: london1.herfeishoo20.com
@@ -168,60 +134,44 @@ proxies:
   uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
   ws-opts:
     headers:
-      Host: varzesh3.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+      Host: london1.herfeishoo20.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/68.0.3440.75 Safari/537.36
     path: /
   xudp: true
-- encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE171|1.7MB/s|DNSOK|GPT⁺-DE
+  servername: varzesh3.com
+- name: 🇩🇪 | @WhiteDNS | DE192|543KB/s|DNSOK|GPT⁺-DE
   network: ws
   port: 443
-  server: leviko-de1688.shopingggg.ir
+  server: london1.herfeishoo20.com
   type: vless
   udp: true
   uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
   ws-opts:
     headers:
-      Host: leviko-de1688.shopingggg.ir
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+      Host: london1.herfeishoo20.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/54.0.2840.99 Safari/537.36
     path: /
   xudp: true
-- encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE172|1018KB/s|DNSOK|GPT⁺-DE
-  network: ws
-  port: 443
-  server: leviko-de6039.shopingggg.ir
-  type: vless
-  udp: true
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-  ws-opts:
-    headers:
-      Host: varzesh3.com
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
-    path: /
-  xudp: true
+  servername: london1.herfeishoo20.com
 proxy-groups:
 - name: DE-Auto
   type: url-test
   proxies:
-  - 🇩🇪 | @WhiteDNS | DE158|38.4MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE159|32.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE160|31.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE161|30.7MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE162|29.9MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE163|26.8MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE164|26.5MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE165|20.7MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE166|7.8MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE167|6.9MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE168|6.0MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE169|2.0MB/s|DNSOK|GPT⁺
-  - 🇩🇪 | @WhiteDNS | DE170|1.9MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE171|1.7MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE172|1018KB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE180|37.8MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE181|33.2MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE182|31.5MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE183|31.1MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE184|28.5MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE185|28.4MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE186|26.6MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE187|7.6MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE188|4.5MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE189|3.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE190|2.3MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE191|885KB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE192|543KB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

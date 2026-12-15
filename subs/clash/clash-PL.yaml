@@ -1,0 +1,73 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇵🇱 | @WhiteDNS | PL54|28.0MB/s|DNSOK|GPT⁺-PL
+  network: tcp
+  port: 443
+  server: 83.168.122.242
+  tls: true
+  type: vless
+  udp: true
+  uuid: dccc5d31-e265-4a1e-a83b-548d57fc2f8c
+  xudp: true
+  servername: pine-cabinet-l26.river-fishing.org
+- alterId: 0
+  cipher: auto
+  name: 🇵🇱 | @WhiteDNS | PL55|21.0MB/s|DNSOK|GPT⁺-PL
+  port: 11371
+  server: 178.95.224.6
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇵🇱 | @WhiteDNS | PL56|19.5MB/s|DNSOK|GPT⁺-PL
+  port: 1270
+  server: 178.95.224.8
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇵🇱 | @WhiteDNS | PL57|2.2MB/s|DNSOK|GPT⁺-PL
+  network: tcp
+  port: 443
+  server: 83.168.122.242
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3328f319-dc53-4d89-99b7-fa3168382aad
+  xudp: true
+  servername: pine-cabinet-l26.river-fishing.org
+proxy-groups:
+- name: PL-Auto
+  type: url-test
+  proxies:
+  - 🇵🇱 | @WhiteDNS | PL54|28.0MB/s|DNSOK|GPT⁺-PL
+  - 🇵🇱 | @WhiteDNS | PL55|21.0MB/s|DNSOK|GPT⁺-PL
+  - 🇵🇱 | @WhiteDNS | PL56|19.5MB/s|DNSOK|GPT⁺-PL
+  - 🇵🇱 | @WhiteDNS | PL57|2.2MB/s|DNSOK|GPT⁺-PL
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,PL-Auto
