@@ -13,9 +13,22 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE8|21.8MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE14|20.7MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 1270
+  server: 82.152.192.233
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇪 | @WhiteDNS | BE15|20.6MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 11371
   server: 82.152.192.21
@@ -26,12 +39,19 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇧🇪 | @WhiteDNS | BE16|20.5MB/s|DNSOK|GPT⁺-BE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.152.192.250
+  type: ss
+  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE9|19.8MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE17|20.3MB/s|DNSOK|GPT⁺-BE
   network: tcp
-  port: 1270
-  server: 82.152.192.118
+  port: 11371
+  server: 82.152.192.183
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -39,17 +59,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 🇧🇪 | @WhiteDNS | BE10|16.5MB/s|DNSOK|GPT⁺-BE
-  password: ''
-  port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE11|16.0MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE18|19.6MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 1270
   server: 82.152.192.110
@@ -60,12 +72,27 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- alterId: 0
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇧🇪 | @WhiteDNS | BE19|19.3MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.152.192.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE12|6.0MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE20|18.7MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 1270
-  server: 188.191.111.8
+  server: 82.152.192.161
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -75,7 +102,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE13|5.1MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE21|18.2MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 11371
   server: 82.152.192.64
@@ -86,16 +113,41 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇪 | @WhiteDNS | BE22|6.0MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 1270
+  server: 82.152.192.38
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇧🇪 | @WhiteDNS | BE23|5.3MB/s|DNSOK|GPT⁺-BE
+  password: ''
+  port: 443
+  server: 146.70.123.98
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 proxy-groups:
 - name: BE-Auto
   type: url-test
   proxies:
-  - 🇧🇪 | @WhiteDNS | BE8|21.8MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE9|19.8MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE10|16.5MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE11|16.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE12|6.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE13|5.1MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE14|20.7MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE15|20.6MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE16|20.5MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE17|20.3MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE18|19.6MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE19|19.3MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE20|18.7MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE21|18.2MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE22|6.0MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE23|5.3MB/s|DNSOK|GPT⁺-BE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

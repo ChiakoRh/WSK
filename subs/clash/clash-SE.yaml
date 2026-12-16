@@ -13,16 +13,9 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇸🇪 | @WhiteDNS | SE31|17.2MB/s|DNSOK|GPT⁺-SE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
-  type: ss
-  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇸🇪 | @WhiteDNS | SE32|6.1MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE29|17.0MB/s|DNSOK|GPT⁺-SE
   network: tcp
   port: 1270
   server: 151.247.88.44
@@ -33,22 +26,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇸🇪 | @WhiteDNS | SE33|6.0MB/s|DNSOK|GPT⁺-SE
-  network: tcp
-  port: 1270
-  server: 151.247.88.8
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇸🇪 | @WhiteDNS | SE34|6.0MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE30|6.0MB/s|DNSOK|GPT⁺-SE
   network: tcp
   port: 11371
   server: 151.247.88.87
@@ -59,12 +39,12 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇸🇪 | @WhiteDNS | SE35|5.9MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE31|6.0MB/s|DNSOK|GPT⁺-SE
   network: tcp
   port: 1270
-  server: 45.159.13.8
+  server: 151.247.88.8
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -76,11 +56,9 @@ proxy-groups:
 - name: SE-Auto
   type: url-test
   proxies:
-  - 🇸🇪 | @WhiteDNS | SE31|17.2MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE32|6.1MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE33|6.0MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE34|6.0MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE35|5.9MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE29|17.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE30|6.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE31|6.0MB/s|DNSOK|GPT⁺-SE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

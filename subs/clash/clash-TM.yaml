@@ -13,20 +13,23 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇩🇰 | @WhiteDNS | DK4|19.3MB/s|DNSOK|GPT⁺-DK
-  password: ''
-  port: 443
-  server: 185.245.84.50
+- alterId: 0
+  cipher: auto
+  name: 🇹🇲 | @WhiteDNS | TM2|34.5MB/s|DNSOK|GPT⁺-DE
+  port: 11371
+  server: 212.60.154.15
   skip-cert-verify: true
   tls: true
-  type: http
-  username: ''
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
 proxy-groups:
-- name: DK-Auto
+- name: TM-Auto
   type: url-test
   proxies:
-  - 🇩🇰 | @WhiteDNS | DK4|19.3MB/s|DNSOK|GPT⁺-DK
+  - 🇹🇲 | @WhiteDNS | TM2|34.5MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,DK-Auto
+- MATCH,TM-Auto
