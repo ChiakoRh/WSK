@@ -15,20 +15,36 @@ dns:
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇳🇵 | @WhiteDNS | NP2|1.3MB/s|DNSOK|GPT⁺-SG
+  name: 🇳🇵 | @WhiteDNS | NP3|1.3MB/s|DNSOK|GPT⁺-SG
+  network: tcp
   port: 11371
   server: 147.136.86.6
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇳🇵 | @WhiteDNS | NP4|1.2MB/s|DNSOK|GPT⁺-SG
+  network: raw
+  port: 11371
+  server: 147.136.86.6
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
   servername: xmfhlpy.com
 proxy-groups:
 - name: NP-Auto
   type: url-test
   proxies:
-  - 🇳🇵 | @WhiteDNS | NP2|1.3MB/s|DNSOK|GPT⁺-SG
+  - 🇳🇵 | @WhiteDNS | NP3|1.3MB/s|DNSOK|GPT⁺-SG
+  - 🇳🇵 | @WhiteDNS | NP4|1.2MB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

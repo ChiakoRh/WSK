@@ -15,7 +15,7 @@ dns:
 proxies:
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇳🇴 | @WhiteDNS | NO2|2.8MB/s|DNSOK|GPT⁺-NO
+  name: 🇳🇴 | @WhiteDNS | NO4|16.3MB/s|DNSOK|GPT⁺-NO
   network: tcp
   port: 52014
   reality-opts:
@@ -24,13 +24,41 @@ proxies:
   server: 82.40.51.16
   tls: true
   type: vless
+  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
   servername: cloudflare.com
+- alterId: 0
+  cipher: auto
+  name: 🇳🇴 | @WhiteDNS | NO5|5.9MB/s|DNSOK|GPT⁺-NO
+  port: 1270
+  server: 82.40.51.17
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇳🇴 | @WhiteDNS | NO6|5.8MB/s|DNSOK|GPT⁺-NO
+  network: tcp
+  port: 11371
+  server: 82.40.51.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: NO-Auto
   type: url-test
   proxies:
-  - 🇳🇴 | @WhiteDNS | NO2|2.8MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO4|16.3MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO5|5.9MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO6|5.8MB/s|DNSOK|GPT⁺-NO
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

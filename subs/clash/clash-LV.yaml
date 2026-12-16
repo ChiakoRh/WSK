@@ -15,7 +15,7 @@ dns:
 proxies:
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇱🇻 | @WhiteDNS | LV19|8.1MB/s|DNSOK|GPT⁺-DE
+  name: 🇱🇻 | @WhiteDNS | LV21|43.0MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
@@ -24,31 +24,37 @@ proxies:
   server: 87.82.206.16
   tls: true
   type: vless
+  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
   servername: cloudflare.com
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇱🇻 | @WhiteDNS | LV20|7.4MB/s|DNSOK|GPT⁺-DE
+  name: 🇱🇻 | @WhiteDNS | LV22|36.3MB/s|DNSOK|GPT⁺-DE
+  network: tcp
   port: 1270
   server: 87.82.206.17
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇱🇻 | @WhiteDNS | LV21|7.0MB/s|DNSOK|GPT⁺-DE
+  name: 🇱🇻 | @WhiteDNS | LV23|36.1MB/s|DNSOK|GPT⁺-DE
+  network: tcp
   port: 11371
   server: 87.82.206.15
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
-- name: 🇱🇻 | @WhiteDNS | LV22|2.7MB/s|DNSOK|GPT⁺-LV
+- name: 🇱🇻 | @WhiteDNS | LV24|5.8MB/s|DNSOK|GPT⁺-LV
   password: ''
   port: 443
   server: 85.203.39.130
@@ -60,10 +66,10 @@ proxy-groups:
 - name: LV-Auto
   type: url-test
   proxies:
-  - 🇱🇻 | @WhiteDNS | LV19|8.1MB/s|DNSOK|GPT⁺-DE
-  - 🇱🇻 | @WhiteDNS | LV20|7.4MB/s|DNSOK|GPT⁺-DE
-  - 🇱🇻 | @WhiteDNS | LV21|7.0MB/s|DNSOK|GPT⁺-DE
-  - 🇱🇻 | @WhiteDNS | LV22|2.7MB/s|DNSOK|GPT⁺-LV
+  - 🇱🇻 | @WhiteDNS | LV21|43.0MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV22|36.3MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV23|36.1MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV24|5.8MB/s|DNSOK|GPT⁺-LV
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
