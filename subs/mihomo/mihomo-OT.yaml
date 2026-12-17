@@ -1,16 +1,50 @@
 proxies:
-- name: ❓ | @WhiteDNS | OT235|1.2MB/s|DNSOK|GPT⁺-US
-  network: ws
-  port: 80
-  server: 3h-unitedstates1.09vpn.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT262|8.0MB/s|DNSOK|GPT⁺-GB
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.97
+  tls: true
   type: vless
   udp: true
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
-  ws-opts:
-    headers:
-      Host: 3h-unitedstates1.09vpn.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/64.0.3282.186 Safari/537.36
-    path: /vless/
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: 3h-unitedstates1.09vpn.com
+  servername: cloudflare.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT263|1.8MB/s|DNSOK|GPT⁺-US
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 207.210.125.43
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- down: ''
+  fingerprint: ''
+  name: ❓ | @WhiteDNS | OT264|1.7MB/s|DNSOK|GPT⁺
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+  password: HowdyHysteria2023w0W
+  port: 8443
+  server: hysteria.udpgw.com
+  skip-cert-verify: true
+  sni: hysteria.udpgw.com
+  type: hysteria2
+  up: ''
+- name: ❓ | @WhiteDNS | OT265|994KB/s|DNSOK|GPT⁺
+  password: ''
+  port: 1080
+  server: 178.158.196.154
+  skip-cert-verify: true
+  type: socks5
+  username: ''

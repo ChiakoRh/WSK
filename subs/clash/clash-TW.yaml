@@ -13,29 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼 | @WhiteDNS | TW12|2.1MB/s|DNSOK|GPT⁺-JP
-  network: tcp
-  port: 11371
-  server: 136.176.200.15
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+- fingerprint: ''
+  name: 🇹🇼 | @WhiteDNS | TW14|1.7MB/s|DNSOK|GPT⁺-TW
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇹🇼 | @WhiteDNS | TW13|2.0MB/s|DNSOK|GPT⁺-JP
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.18
-  type: ss
-  udp: true
+  username: 0324fbc29561
 - alterId: '0'
   cipher: auto
-  name: 🇹🇼 | @WhiteDNS | TW14|1.9MB/s|DNSOK|GPT⁺-JP
+  name: 🇹🇼 | @WhiteDNS | TW15|1.6MB/s|DNSOK|GPT⁺-JP
   network: raw
   port: 11371
   server: 136.176.200.15
@@ -46,24 +36,12 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- fingerprint: ''
-  name: 🇹🇼 | @WhiteDNS | TW15|1.3MB/s|DNSOK|GPT⁺-TW
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-  username: 0324fbc29561
 proxy-groups:
 - name: TW-Auto
   type: url-test
   proxies:
-  - 🇹🇼 | @WhiteDNS | TW12|2.1MB/s|DNSOK|GPT⁺-JP
-  - 🇹🇼 | @WhiteDNS | TW13|2.0MB/s|DNSOK|GPT⁺-JP
-  - 🇹🇼 | @WhiteDNS | TW14|1.9MB/s|DNSOK|GPT⁺-JP
-  - 🇹🇼 | @WhiteDNS | TW15|1.3MB/s|DNSOK|GPT⁺-TW
+  - 🇹🇼 | @WhiteDNS | TW14|1.7MB/s|DNSOK|GPT⁺-TW
+  - 🇹🇼 | @WhiteDNS | TW15|1.6MB/s|DNSOK|GPT⁺-JP
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
