@@ -13,8 +13,16 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- name: 🇦🇺 | @WhiteDNS | AU20|1.8MB/s|DNSOK|GPT⁺-AU
+  password: ''
+  port: 443
+  server: 103.1.212.242
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - cipher: aes-256-gcm
-  name: 🇦🇺 | @WhiteDNS | AU21|2.0MB/s|DNSOK|GPT⁺-AU
+  name: 🇦🇺 | @WhiteDNS | AU21|1.6MB/s|DNSOK|GPT⁺-AU
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.18.209
@@ -24,7 +32,8 @@ proxy-groups:
 - name: AU-Auto
   type: url-test
   proxies:
-  - 🇦🇺 | @WhiteDNS | AU21|2.0MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU20|1.8MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU21|1.6MB/s|DNSOK|GPT⁺-AU
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
