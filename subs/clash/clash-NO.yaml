@@ -15,10 +15,10 @@ dns:
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇵🇱 | @WhiteDNS | PL78|19.7MB/s|DNSOK|GPT⁺-PL
+  name: 🇳🇴 | @WhiteDNS | NO5|5.5MB/s|DNSOK|GPT⁺-NO
   network: tcp
   port: 1270
-  server: 178.95.224.8
+  server: 82.40.51.17
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -28,10 +28,10 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇵🇱 | @WhiteDNS | PL79|17.4MB/s|DNSOK|GPT⁺-PL
+  name: 🇳🇴 | @WhiteDNS | NO6|5.5MB/s|DNSOK|GPT⁺-NO
   network: tcp
   port: 11371
-  server: 178.95.224.6
+  server: 82.40.51.15
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -39,30 +39,29 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- client-fingerprint: chrome
-  name: 🇵🇱 | @WhiteDNS | PL80|5.3MB/s|DNSOK|GPT⁺-PL
-  network: xhttp
-  port: 2053
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇳🇴 | @WhiteDNS | NO7|4.4MB/s|DNSOK|GPT⁺-NO
+  network: tcp
+  port: 52014
   reality-opts:
-    public-key: aWdMNx6OAzjKMWVEdxrxD-0U9i-NzXyuRRIiVdJHZE8
-    short-id: a43428ed58099200
-  server: 82.40.62.137
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.40.51.16
   tls: true
   type: vless
   udp: true
-  uuid: 97f8deb1-9bb2-5e81-b069-81ca809f7c24
-  xhttp-opts:
-    mode: auto
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: pl.illusion-vpn.ru
+  servername: cloudflare.com
 proxy-groups:
-- name: PL-Auto
+- name: NO-Auto
   type: url-test
   proxies:
-  - 🇵🇱 | @WhiteDNS | PL78|19.7MB/s|DNSOK|GPT⁺-PL
-  - 🇵🇱 | @WhiteDNS | PL79|17.4MB/s|DNSOK|GPT⁺-PL
-  - 🇵🇱 | @WhiteDNS | PL80|5.3MB/s|DNSOK|GPT⁺-PL
+  - 🇳🇴 | @WhiteDNS | NO5|5.5MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO6|5.5MB/s|DNSOK|GPT⁺-NO
+  - 🇳🇴 | @WhiteDNS | NO7|4.4MB/s|DNSOK|GPT⁺-NO
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,PL-Auto
+- MATCH,NO-Auto

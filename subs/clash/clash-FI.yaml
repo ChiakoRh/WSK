@@ -13,21 +13,50 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- cipher: 2022-blake3-aes-128-gcm
+  name: 🇫🇮 | @WhiteDNS | FI63|6.1MB/s|DNSOK|GPT⁺-FI
+  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
+  port: 4680
+  server: 65.109.163.3
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI38|5.0MB/s|DNSOK|GPT⁺-FI
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI64|5.1MB/s|DNSOK|GPT⁺-FI
   network: tcp
-  port: 1030
+  port: 52014
   reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-  server: p11real2.greewebservices.ir
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: leviko-fi2936.shopingggg.ir
   tls: true
   type: vless
   udp: true
-  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: play.googleapis.com
+  servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇫🇮 | @WhiteDNS | FI65|5.0MB/s|DNSOK|GPT⁺-FI
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 107.149.35.18
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI66|2.8MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 107.149.35.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - alpn:
   - ''
   alterId: '0'
@@ -38,7 +67,7 @@ proxies:
       - down-cdn.dingtalk.com
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI39|809KB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI67|1009KB/s|DNSOK|GPT⁺-FI
   network: http
   port: 52080
   server: 185.212.149.7
@@ -48,12 +77,36 @@ proxies:
   udp: true
   uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
   xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI68|996KB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 2053
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
+  xudp: true
 proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI38|5.0MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI39|809KB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI63|6.1MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI64|5.1MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI65|5.0MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI66|2.8MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI67|1009KB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI68|996KB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
