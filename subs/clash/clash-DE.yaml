@@ -13,112 +13,24 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇩🇪 | @WhiteDNS | DE194|33.3MB/s|DNSOK|GPT⁺-DE
-  password: ''
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE195|33.1MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.153.62.88
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE196|32.0MB/s|DNSOK|GPT⁺-DE
-  network: tcp
+- cipher: xchacha20-ietf-poly1305
+  name: 🇩🇪 | @WhiteDNS | DE243|42.5MB/s|DNSOK|GPT⁺-DE
+  password: boj52l1lkjwgvr0vsjsi0wydsiwjoip
   port: 443
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-  server: 78.47.57.251
-  tls: true
-  type: vless
-  udp: true
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-  xudp: true
-  servername: www.asus.com
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE197|30.1MB/s|DNSOK|GPT⁺-DE
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-  server: 78.47.57.251
-  tls: true
-  type: vless
-  udp: true
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-  xudp: true
-  servername: www.asus.com
-- cipher: 2022-blake3-aes-256-gcm
-  name: 🇩🇪 | @WhiteDNS | DE198|28.4MB/s|DNSOK|GPT⁺-DE
-  password: YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=:17l4Z2Qi1a7Fr0FcBwQ7Hk0Ti5+LCCrrlM1gFUY8Bbo=
-  port: 35184
-  server: 88.198.75.112
+  server: 172.104.159.28
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪 | @WhiteDNS | DE199|27.9MB/s|DNSOK|GPT⁺-DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.140.209
-  type: ss
-  udp: true
-- name: 🇩🇪 | @WhiteDNS | DE200|27.6MB/s|DNSOK|GPT⁺-DE
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 | @WhiteDNS | DE201|27.1MB/s|DNSOK|GPT⁺-DE
-  port: 1270
-  server: 82.153.62.35
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 | @WhiteDNS | DE244|33.8MB/s|DNSOK|GPT⁺-DE
   network: tcp
-  servername: xmfhlpy.com
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE202|27.1MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 1230
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-  server: p1real1.greewebservices.ir
-  tls: true
+  port: 49313
+  server: 159.195.207.238
   type: vless
   udp: true
-  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
   xudp: true
-  servername: play.googleapis.com
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE203|25.3MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE245|31.5MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
@@ -131,55 +43,39 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇩🇪 | @WhiteDNS | DE204|25.1MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 8080
-  server: novin.pelnaro.ir
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: dca503fb-8b4d-4388-ac46-cd2cf1f7e26c
-  xudp: true
-- client-fingerprint: random
+- client-fingerprint: firefox
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE205|22.8MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 52014
+  name: 🇩🇪 | @WhiteDNS | DE246|31.3MB/s|DNSOK|GPT⁺-DE
+  network: raw
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.153.62.115
+    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
+    short-id: a7eaa85e1caf87f3
+  server: 78.47.57.251
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
   xudp: true
-  servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇩🇪 | @WhiteDNS | DE206|7.4MB/s|DNSOK|GPT⁺-DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.204.18
-  type: ss
-  udp: true
-- cipher: 2022-blake3-aes-128-gcm
-  name: 🇩🇪 | @WhiteDNS | DE207|7.0MB/s|DNSOK|GPT⁺-DE
-  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
-  port: 4680
-  server: de-smart.rehan-iogsar.ir
-  type: ss
-  udp: true
+  servername: www.asus.com
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE247|30.8MB/s|DNSOK|GPT⁺-DE
+  port: 1270
+  server: 82.153.62.35
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇩🇪 | @WhiteDNS | DE208|6.8MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE248|28.0MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 1270
-  server: 82.153.62.26
+  server: 82.153.62.35
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -189,7 +85,81 @@ proxies:
   servername: xmfhlpy.com
 - client-fingerprint: chrome
   encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE209|5.7MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE249|23.3MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 1230
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+    short-id: 9b60d3
+  server: p1real1.greewebservices.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
+  xudp: true
+  servername: play.googleapis.com
+- encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE250|17.9MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 2053
+  server: ci.cloudof1.ir
+  type: vless
+  udp: true
+  uuid: 2aad78e0-bb27-49cd-a116-3e5ea45f70df
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪 | @WhiteDNS | DE251|7.9MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
+    short-id: a7eaa85e1caf87f3
+  server: 78.47.57.251
+  tls: true
+  type: vless
+  udp: true
+  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
+  xudp: true
+  servername: www.asus.com
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE252|7.0MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 11371
+  server: 82.153.62.69
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 | @WhiteDNS | DE253|6.9MB/s|DNSOK|GPT⁺-DE
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇪 | @WhiteDNS | DE254|6.0MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 11371
+  server: 64.204.147.150
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE255|5.7MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 1020
   reality-opts:
@@ -202,95 +172,62 @@ proxies:
   uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
   xudp: true
   servername: play.googleapis.com
-- name: 🇩🇪 | @WhiteDNS | DE210|5.5MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 49313
-  server: 159.195.207.238
-  type: vless
-  udp: true
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  xudp: true
-  servername: 159.195.207.238
 - client-fingerprint: chrome
   encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE211|4.9MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 1240
+  name: 🇩🇪 | @WhiteDNS | DE256|5.6MB/s|DNSOK|GPT⁺-DE
+  network: raw
+  port: 1020
   reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-  server: p1real2.greewebservices.ir
+    public-key: xwbp4EcOtus1W5Au4XCJJbCl9jCb4DwGgYQYEwUDqTY
+    short-id: 354e34396eaa89ab
+  server: p11real1.greewebservices.ir
   tls: true
   type: vless
   udp: true
   uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
   xudp: true
   servername: play.googleapis.com
-- encryption: none
-  name: 🇩🇪 | @WhiteDNS | DE212|4.6MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 49313
-  server: 159.195.207.238
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 | @WhiteDNS | DE257|4.7MB/s|DNSOK|GPT⁺-DE
+  network: xhttp
+  port: 2053
+  server: 48.102.246.81
+  tls: true
   type: vless
   udp: true
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  uuid: 3a5f281d-8d63-4360-ba47-970178b442c9
+  xhttp-opts:
+    host: stream.dhelps.com
+    mode: auto
+    path: /assets/stream-7e92c4/
   xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇩🇪 | @WhiteDNS | DE213|4.4MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 11371
-  server: 64.204.147.150
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- cipher: xchacha20-ietf-poly1305
-  name: 🇩🇪 | @WhiteDNS | DE214|2.8MB/s|DNSOK|GPT⁺-DE
-  password: boj52l1lkjwgvr0vsjsi0wydsiwjoip
+  servername: stream.dhelps.com
+- down: ''
+  fingerprint: 70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61
+  name: 🇩🇪 | @WhiteDNS | DE258|2.5MB/s|DNSOK|GPT⁺-DE
+  obfs: ''
+  obfs-password: ''
+  password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
-  server: 172.104.159.28
+  server: 188.225.38.181
+  skip-cert-verify: false
+  sni: www.godotengine.org
+  type: hysteria2
+  up: ''
+- cipher: 2022-blake3-aes-256-gcm
+  name: 🇩🇪 | @WhiteDNS | DE259|2.4MB/s|DNSOK|GPT⁺-DE
+  password: YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=:17l4Z2Qi1a7Fr0FcBwQ7Hk0Ti5+LCCrrlM1gFUY8Bbo=
+  port: 35184
+  server: 88.198.75.112
   type: ss
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE215|2.7MB/s|DNSOK|GPT⁺-FR
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  server: 161.97.160.224
-  tls: true
-  type: vless
-  udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  xudp: true
-  servername: passport.yandex.ru
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE216|2.6MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  server: leviko-de6323.shopingggg.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  xudp: true
-  servername: www.asus.com
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE217|2.3MB/s|DNSOK|GPT⁺-DE
+  name: 🇩🇪 | @WhiteDNS | DE260|2.1MB/s|DNSOK|GPT⁺-DE
   network: raw
   port: 443
   reality-opts:
@@ -303,70 +240,41 @@ proxies:
   uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
   xudp: true
   servername: www.asus.com
-- alpn:
-  - http%2f1.1
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪 | @WhiteDNS | DE218|1.8MB/s|DNSOK|GPT⁺
-  network: raw
+- down: ''
+  fingerprint: ''
+  name: 🇩🇪 | @WhiteDNS | DE261|1.4MB/s|DNSOK|GPT⁺-DE
+  obfs: ''
+  obfs-password: ''
+  password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  server: 161.97.160.224
-  tls: true
-  type: vless
-  udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  xudp: true
-  servername: passport.yandex.ru
-- client-fingerprint: chrome
-  name: 🇩🇪 | @WhiteDNS | DE219|1.2MB/s|DNSOK|GPT⁺-DE
-  network: ws
-  port: 2083
-  server: 159.112.235.52
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /
-  xudp: true
-  servername: site.check-looks.space
+  server: 188.225.83.219
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  type: hysteria2
+  up: ''
 proxy-groups:
 - name: DE-Auto
   type: url-test
   proxies:
-  - 🇩🇪 | @WhiteDNS | DE194|33.3MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE195|33.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE196|32.0MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE197|30.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE198|28.4MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE199|27.9MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE200|27.6MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE201|27.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE202|27.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE203|25.3MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE204|25.1MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE205|22.8MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE206|7.4MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE207|7.0MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE208|6.8MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE209|5.7MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE210|5.5MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE211|4.9MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE212|4.6MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE213|4.4MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE214|2.8MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE215|2.7MB/s|DNSOK|GPT⁺-FR
-  - 🇩🇪 | @WhiteDNS | DE216|2.6MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE217|2.3MB/s|DNSOK|GPT⁺-DE
-  - 🇩🇪 | @WhiteDNS | DE218|1.8MB/s|DNSOK|GPT⁺
-  - 🇩🇪 | @WhiteDNS | DE219|1.2MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE243|42.5MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE244|33.8MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE245|31.5MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE246|31.3MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE247|30.8MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE248|28.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE249|23.3MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE250|17.9MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE251|7.9MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE252|7.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE253|6.9MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE254|6.0MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE255|5.7MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE256|5.6MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE257|4.7MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE258|2.5MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE259|2.4MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE260|2.1MB/s|DNSOK|GPT⁺-DE
+  - 🇩🇪 | @WhiteDNS | DE261|1.4MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

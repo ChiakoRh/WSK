@@ -13,19 +13,20 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇨🇲 | @WhiteDNS | CM5|1.9MB/s|DNSOK|GPT⁺-CM
+- name: 🇱🇻 | @WhiteDNS | LV21|5.0MB/s|DNSOK|GPT⁺-LV
   password: ''
-  port: 8081
-  server: 102.244.78.61
+  port: 443
+  server: 85.203.39.130
   skip-cert-verify: true
+  tls: true
   type: http
   username: ''
 proxy-groups:
-- name: CM-Auto
+- name: LV-Auto
   type: url-test
   proxies:
-  - 🇨🇲 | @WhiteDNS | CM5|1.9MB/s|DNSOK|GPT⁺-CM
+  - 🇱🇻 | @WhiteDNS | LV21|5.0MB/s|DNSOK|GPT⁺-LV
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,CM-Auto
+- MATCH,LV-Auto
