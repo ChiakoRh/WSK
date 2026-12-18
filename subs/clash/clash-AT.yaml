@@ -13,46 +13,10 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇦🇹 | @WhiteDNS | AT23|32.3MB/s|DNSOK|GPT⁺-AT
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.77.117.9
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇦🇹 | @WhiteDNS | AT24|31.4MB/s|DNSOK|GPT⁺-AT
-  network: tcp
-  port: 1270
-  server: 82.110.60.89
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇦🇹 | @WhiteDNS | AT25|28.7MB/s|DNSOK|GPT⁺-AT
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.110.60.25
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇦🇹 | @WhiteDNS | AT26|22.1MB/s|DNSOK|GPT⁺-AT
+  name: 🇦🇹 | @WhiteDNS | AT23|34.9MB/s|DNSOK|GPT⁺-AT
   network: tcp
   port: 52014
   reality-opts:
@@ -65,8 +29,71 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇦🇹 | @WhiteDNS | AT24|30.9MB/s|DNSOK|GPT⁺-AT
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.110.60.25
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇦🇹 | @WhiteDNS | AT25|29.4MB/s|DNSOK|GPT⁺-AT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.77.117.18
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇦🇹 | @WhiteDNS | AT26|27.3MB/s|DNSOK|GPT⁺-AT
+  network: tcp
+  port: 1270
+  server: 82.110.60.89
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇦🇹 | @WhiteDNS | AT27|21.9MB/s|DNSOK|GPT⁺-AT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.77.117.9
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇦🇹 | @WhiteDNS | AT28|21.6MB/s|DNSOK|GPT⁺-AT
+  network: tcp
+  port: 11371
+  server: 82.110.60.69
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇦🇹 | @WhiteDNS | AT29|8.9MB/s|DNSOK|GPT⁺-AT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.110.60.9
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇦🇹 | @WhiteDNS | AT27|1.6MB/s|DNSOK|GPT⁺-AT
+  name: 🇦🇹 | @WhiteDNS | AT30|881KB/s|DNSOK|GPT⁺-AT
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   port: 8388
   server: 152.53.1.57
@@ -76,11 +103,14 @@ proxy-groups:
 - name: AT-Auto
   type: url-test
   proxies:
-  - 🇦🇹 | @WhiteDNS | AT23|32.3MB/s|DNSOK|GPT⁺-AT
-  - 🇦🇹 | @WhiteDNS | AT24|31.4MB/s|DNSOK|GPT⁺-AT
-  - 🇦🇹 | @WhiteDNS | AT25|28.7MB/s|DNSOK|GPT⁺-AT
-  - 🇦🇹 | @WhiteDNS | AT26|22.1MB/s|DNSOK|GPT⁺-AT
-  - 🇦🇹 | @WhiteDNS | AT27|1.6MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT23|34.9MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT24|30.9MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT25|29.4MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT26|27.3MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT27|21.9MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT28|21.6MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT29|8.9MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT30|881KB/s|DNSOK|GPT⁺-AT
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

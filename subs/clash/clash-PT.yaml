@@ -14,7 +14,27 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇵🇹 | @WhiteDNS | PT6|17.1MB/s|DNSOK|GPT⁺-PT
+  name: 🇵🇹 | @WhiteDNS | PT6|17.0MB/s|DNSOK|GPT⁺-PT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.222.203.9
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇹 | @WhiteDNS | PT7|5.8MB/s|DNSOK|GPT⁺-PT
+  network: tcp
+  port: 1270
+  server: 185.222.203.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇵🇹 | @WhiteDNS | PT8|2.7MB/s|DNSOK|GPT⁺-PT
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.222.203.18
@@ -24,7 +44,9 @@ proxy-groups:
 - name: PT-Auto
   type: url-test
   proxies:
-  - 🇵🇹 | @WhiteDNS | PT6|17.1MB/s|DNSOK|GPT⁺-PT
+  - 🇵🇹 | @WhiteDNS | PT6|17.0MB/s|DNSOK|GPT⁺-PT
+  - 🇵🇹 | @WhiteDNS | PT7|5.8MB/s|DNSOK|GPT⁺-PT
+  - 🇵🇹 | @WhiteDNS | PT8|2.7MB/s|DNSOK|GPT⁺-PT
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
