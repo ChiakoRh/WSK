@@ -13,16 +13,15 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: chrome
-  encryption: none
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇲🇩 | @WhiteDNS | MD5|35.1MB/s|DNSOK|GPT⁺-DE
+  name: 🇲🇩 | @WhiteDNS | MD7|38.2MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 158.173.196.71
+  server: 158.173.196.80
   tls: true
   type: vless
   udp: true
@@ -30,26 +29,18 @@ proxies:
   xudp: true
   servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇲🇩 | @WhiteDNS | MD6|7.5MB/s|DNSOK|GPT⁺-DE
+  name: 🇲🇩 | @WhiteDNS | MD8|36.5MB/s|DNSOK|GPT⁺-DE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: leviko-md1474.shopingggg.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇲🇩 | @WhiteDNS | MD7|7.3MB/s|DNSOK|GPT⁺-DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.196.73
+  server: 158.173.196.82
   type: ss
   udp: true
 proxy-groups:
 - name: MD-Auto
   type: url-test
   proxies:
-  - 🇲🇩 | @WhiteDNS | MD5|35.1MB/s|DNSOK|GPT⁺-DE
-  - 🇲🇩 | @WhiteDNS | MD6|7.5MB/s|DNSOK|GPT⁺-DE
-  - 🇲🇩 | @WhiteDNS | MD7|7.3MB/s|DNSOK|GPT⁺-DE
+  - 🇲🇩 | @WhiteDNS | MD7|38.2MB/s|DNSOK|GPT⁺-DE
+  - 🇲🇩 | @WhiteDNS | MD8|36.5MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
