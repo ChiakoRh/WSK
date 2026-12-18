@@ -13,24 +13,27 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: '0'
-  cipher: auto
-  name: 🇹🇯 | @WhiteDNS | TJ5|35.7MB/s|DNSOK|GPT⁺-DE
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇹🇯 | @WhiteDNS | TJ7|44.7MB/s|DNSOK|GPT⁺-DE
   network: tcp
-  port: 11371
-  server: 186.241.190.6
-  skip-cert-verify: false
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 186.241.190.16
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
 proxy-groups:
 - name: TJ-Auto
   type: url-test
   proxies:
-  - 🇹🇯 | @WhiteDNS | TJ5|35.7MB/s|DNSOK|GPT⁺-DE
+  - 🇹🇯 | @WhiteDNS | TJ7|44.7MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -13,29 +13,52 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇫🇮 | @WhiteDNS | FI28|19.7MB/s|DNSOK|GPT⁺-FI
-  network: tcp
-  port: 8585
-  server: 65.109.182.74
-  type: vless
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI41|1.7MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 52080
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
   xudp: true
-- name: 🇫🇮 | @WhiteDNS | FI29|19.6MB/s|DNSOK|GPT⁺-FI
-  network: tcp
-  port: 8585
-  server: 65.109.182.74
-  type: vless
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI42|1.2MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 2053
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
   xudp: true
-  servername: 65.109.182.74
 proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI28|19.7MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI29|19.6MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI41|1.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI42|1.2MB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

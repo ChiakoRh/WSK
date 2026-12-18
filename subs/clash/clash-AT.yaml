@@ -13,20 +13,24 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🇦🇹 | @WhiteDNS | AT11|26.3MB/s|DNSOK|GPT⁺-AT
-  port: 11371
-  server: 82.110.60.96
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇦🇹 | @WhiteDNS | AT17|29.3MB/s|DNSOK|GPT⁺-AT
   network: tcp
-  servername: xmfhlpy.com
-- alterId: 0
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.110.60.97
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: '0'
   cipher: auto
-  name: 🇦🇹 | @WhiteDNS | AT12|17.9MB/s|DNSOK|GPT⁺-AT
+  name: 🇦🇹 | @WhiteDNS | AT18|28.5MB/s|DNSOK|GPT⁺-AT
   network: tcp
   port: 11371
   server: 82.110.60.96
@@ -37,12 +41,38 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇦🇹 | @WhiteDNS | AT19|25.2MB/s|DNSOK|GPT⁺-AT
+  network: tcp
+  port: 1270
+  server: 31.77.117.17
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇦🇹 | @WhiteDNS | AT20|5.4MB/s|DNSOK|GPT⁺-AT
+  port: 11371
+  server: 82.110.60.96
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AT-Auto
   type: url-test
   proxies:
-  - 🇦🇹 | @WhiteDNS | AT11|26.3MB/s|DNSOK|GPT⁺-AT
-  - 🇦🇹 | @WhiteDNS | AT12|17.9MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT17|29.3MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT18|28.5MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT19|25.2MB/s|DNSOK|GPT⁺-AT
+  - 🇦🇹 | @WhiteDNS | AT20|5.4MB/s|DNSOK|GPT⁺-AT
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
