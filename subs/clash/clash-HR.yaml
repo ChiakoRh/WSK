@@ -15,7 +15,7 @@ dns:
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇷 | @WhiteDNS | HR7|5.8MB/s|DNSOK|GPT⁺-HR
+  name: 🇭🇷 | @WhiteDNS | HR7|5.3MB/s|DNSOK|GPT⁺-HR
   network: tcp
   port: 52014
   reality-opts:
@@ -28,11 +28,28 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇭🇷 | @WhiteDNS | HR8|4.5MB/s|DNSOK|GPT⁺-HR
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.142.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 proxy-groups:
 - name: HR-Auto
   type: url-test
   proxies:
-  - 🇭🇷 | @WhiteDNS | HR7|5.8MB/s|DNSOK|GPT⁺-HR
+  - 🇭🇷 | @WhiteDNS | HR7|5.3MB/s|DNSOK|GPT⁺-HR
+  - 🇭🇷 | @WhiteDNS | HR8|4.5MB/s|DNSOK|GPT⁺-HR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
