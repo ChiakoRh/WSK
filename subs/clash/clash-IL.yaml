@@ -13,9 +13,43 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- alterId: '0'
+  cipher: auto
+  name: 🇮🇱 | @WhiteDNS | IL7|10.5MB/s|DNSOK|GPT⁺-IL
+  network: tcp
+  port: 11371
+  server: 79.176.255.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇮🇱 | @WhiteDNS | IL8|10.4MB/s|DNSOK|GPT⁺-IL
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-il7994.shopingggg.ir
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇱 | @WhiteDNS | IL9|5.3MB/s|DNSOK|GPT⁺-IL
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.176.255.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇱 | @WhiteDNS | IL10|4.8MB/s|DNSOK|GPT⁺-IL
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.176.255.9
+  type: ss
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇮🇱 | @WhiteDNS | IL8|5.3MB/s|DNSOK|GPT⁺-IL
+  name: 🇮🇱 | @WhiteDNS | IL11|4.2MB/s|DNSOK|GPT⁺-IL
   network: tcp
   port: 52014
   reality-opts:
@@ -28,49 +62,15 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇮🇱 | @WhiteDNS | IL9|5.2MB/s|DNSOK|GPT⁺-IL
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.176.255.9
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇱 | @WhiteDNS | IL10|5.1MB/s|DNSOK|GPT⁺-IL
-  network: tcp
-  port: 11371
-  server: 79.176.255.15
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇮🇱 | @WhiteDNS | IL11|4.8MB/s|DNSOK|GPT⁺-IL
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-il7994.shopingggg.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇱 | @WhiteDNS | IL12|1.6MB/s|DNSOK|GPT⁺-IL
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.176.255.18
-  type: ss
-  udp: true
 proxy-groups:
 - name: IL-Auto
   type: url-test
   proxies:
-  - 🇮🇱 | @WhiteDNS | IL8|5.3MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL9|5.2MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL10|5.1MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL11|4.8MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL12|1.6MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL7|10.5MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL8|10.4MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL9|5.3MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL10|4.8MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL11|4.2MB/s|DNSOK|GPT⁺-IL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
