@@ -15,41 +15,31 @@ dns:
 proxies:
 - client-fingerprint: chrome
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI38|6.5MB/s|DNSOK|GPT⁺-FI
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI39|4.1MB/s|DNSOK|GPT⁺-FI
   network: tcp
-  port: 1250
+  port: 52014
   reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-  server: p1real3.greewebservices.ir
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 107.149.35.16
   tls: true
   type: vless
   udp: true
-  uuid: fa95793c-2bf4-4286-953c-ada3f7623edb
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: play.googleapis.com
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI39|5.5MB/s|DNSOK|GPT⁺-FI
-  network: tcp
-  port: 1030
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-  server: p11real2.greewebservices.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: fa95793c-2bf4-4286-953c-ada3f7623edb
-  xudp: true
-  servername: play.googleapis.com
-- alterId: '0'
+  servername: cloudflare.com
+- alpn:
+  - ''
+  alterId: '0'
   cipher: auto
   http-opts:
-    headers: {}
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI40|1.0MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI40|1005KB/s|DNSOK|GPT⁺-FI
   network: http
   port: 2053
   server: 185.212.149.7
@@ -64,12 +54,10 @@ proxies:
   alterId: '0'
   cipher: auto
   http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
+    headers: {}
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI41|858KB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI41|841KB/s|DNSOK|GPT⁺-FI
   network: http
   port: 52080
   server: 185.212.149.7
@@ -83,10 +71,9 @@ proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI38|6.5MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI39|5.5MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI40|1.0MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI41|858KB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI39|4.1MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI40|1005KB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI41|841KB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

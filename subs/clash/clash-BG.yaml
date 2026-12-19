@@ -13,25 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: '0'
-  cipher: auto
-  name: 🇵🇭 | @WhiteDNS | PH7|2.4MB/s|DNSOK|GPT⁺-SG
-  network: raw
-  port: 1270
-  server: 217.119.143.10
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: 🇧🇬 | @WhiteDNS | BG15|24.1MB/s|DNSOK|GPT⁺-BG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.22.99.9
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇵🇭 | @WhiteDNS | PH8|1.7MB/s|DNSOK|GPT⁺-SG
+  name: 🇧🇬 | @WhiteDNS | BG16|20.4MB/s|DNSOK|GPT⁺-BG
   network: tcp
-  port: 1270
-  server: 217.119.143.10
+  port: 11371
+  server: 82.22.99.6
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -40,12 +34,12 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 proxy-groups:
-- name: PH-Auto
+- name: BG-Auto
   type: url-test
   proxies:
-  - 🇵🇭 | @WhiteDNS | PH7|2.4MB/s|DNSOK|GPT⁺-SG
-  - 🇵🇭 | @WhiteDNS | PH8|1.7MB/s|DNSOK|GPT⁺-SG
+  - 🇧🇬 | @WhiteDNS | BG15|24.1MB/s|DNSOK|GPT⁺-BG
+  - 🇧🇬 | @WhiteDNS | BG16|20.4MB/s|DNSOK|GPT⁺-BG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,PH-Auto
+- MATCH,BG-Auto

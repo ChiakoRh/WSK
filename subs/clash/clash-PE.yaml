@@ -13,29 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇹🇭 | @WhiteDNS | TH25|1.7MB/s|DNSOK|GPT⁺-TH
-  network: ws
-  port: 53612
-  server: 8.213.215.69
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+- cipher: aes-256-gcm
+  name: 🇵🇪 | @WhiteDNS | PE2|2.0MB/s|DNSOK|GPT⁺-PE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.13.18
+  type: ss
   udp: true
-  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
-  ws-opts:
-    headers: {}
-    path: /111
-  xudp: true
 proxy-groups:
-- name: TH-Auto
+- name: PE-Auto
   type: url-test
   proxies:
-  - 🇹🇭 | @WhiteDNS | TH25|1.7MB/s|DNSOK|GPT⁺-TH
+  - 🇵🇪 | @WhiteDNS | PE2|2.0MB/s|DNSOK|GPT⁺-PE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,TH-Auto
+- MATCH,PE-Auto
