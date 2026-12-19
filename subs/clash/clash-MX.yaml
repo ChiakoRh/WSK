@@ -13,31 +13,32 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: 0
+- cipher: aes-256-gcm
+  name: 🇲🇽 | @WhiteDNS | MX13|1.8MB/s|DNSOK|GPT⁺-MX
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.20.18
+  type: ss
+  udp: true
+- alterId: '0'
   cipher: auto
-  name: 🇲🇽 | @WhiteDNS | MX12|1.2MB/s|DNSOK|GPT⁺-MX
+  name: 🇲🇽 | @WhiteDNS | MX14|1.2MB/s|DNSOK|GPT⁺-MX
+  network: tcp
   port: 11371
   server: 151.242.20.15
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇲🇽 | @WhiteDNS | MX13|1.2MB/s|DNSOK|GPT⁺-MX
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.20.36
-  type: ss
-  udp: true
 proxy-groups:
 - name: MX-Auto
   type: url-test
   proxies:
-  - 🇲🇽 | @WhiteDNS | MX12|1.2MB/s|DNSOK|GPT⁺-MX
-  - 🇲🇽 | @WhiteDNS | MX13|1.2MB/s|DNSOK|GPT⁺-MX
+  - 🇲🇽 | @WhiteDNS | MX13|1.8MB/s|DNSOK|GPT⁺-MX
+  - 🇲🇽 | @WhiteDNS | MX14|1.2MB/s|DNSOK|GPT⁺-MX
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

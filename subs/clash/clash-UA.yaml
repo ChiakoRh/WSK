@@ -14,17 +14,51 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇺🇦 | @WhiteDNS | UA7|6.2MB/s|DNSOK|GPT⁺-UA
+  name: 🇺🇦 | @WhiteDNS | UA9|18.3MB/s|DNSOK|GPT⁺-UA
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.94.237.18
   type: ss
   udp: true
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇦 | @WhiteDNS | UA10|6.2MB/s|DNSOK|GPT⁺-UA
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.94.237.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇦 | @WhiteDNS | UA11|4.9MB/s|DNSOK|GPT⁺-UA
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: leviko-ua6265.shopingggg.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 proxy-groups:
 - name: UA-Auto
   type: url-test
   proxies:
-  - 🇺🇦 | @WhiteDNS | UA7|6.2MB/s|DNSOK|GPT⁺-UA
+  - 🇺🇦 | @WhiteDNS | UA9|18.3MB/s|DNSOK|GPT⁺-UA
+  - 🇺🇦 | @WhiteDNS | UA10|6.2MB/s|DNSOK|GPT⁺-UA
+  - 🇺🇦 | @WhiteDNS | UA11|4.9MB/s|DNSOK|GPT⁺-UA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
