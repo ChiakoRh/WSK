@@ -14,22 +14,22 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: chacha20-ietf-poly1305
-  name: 🇿🇦 | @WhiteDNS | ZA10|2.5MB/s|DNSOK|GPT⁺-ZA
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  port: 16233
-  server: 102.133.165.160
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇿🇦 | @WhiteDNS | ZA11|2.4MB/s|DNSOK|GPT⁺-ZA
+  name: 🇿🇦 | @WhiteDNS | ZA9|2.4MB/s|DNSOK|GPT⁺-ZA
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 🇿🇦 | @WhiteDNS | ZA10|1.6MB/s|DNSOK|GPT⁺-ZA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.217.207.18
+  type: ss
+  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇿🇦 | @WhiteDNS | ZA12|1.7MB/s|DNSOK|GPT⁺-ZA
+  name: 🇿🇦 | @WhiteDNS | ZA11|1.3MB/s|DNSOK|GPT⁺-ZA
   network: tcp
   port: 1270
   server: 217.217.207.17
@@ -40,21 +40,13 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇿🇦 | @WhiteDNS | ZA13|1.6MB/s|DNSOK|GPT⁺-ZA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.217.207.18
-  type: ss
-  udp: true
 proxy-groups:
 - name: ZA-Auto
   type: url-test
   proxies:
-  - 🇿🇦 | @WhiteDNS | ZA10|2.5MB/s|DNSOK|GPT⁺-ZA
-  - 🇿🇦 | @WhiteDNS | ZA11|2.4MB/s|DNSOK|GPT⁺-ZA
-  - 🇿🇦 | @WhiteDNS | ZA12|1.7MB/s|DNSOK|GPT⁺-ZA
-  - 🇿🇦 | @WhiteDNS | ZA13|1.6MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA9|2.4MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA10|1.6MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA11|1.3MB/s|DNSOK|GPT⁺-ZA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

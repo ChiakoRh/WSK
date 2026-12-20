@@ -13,25 +13,26 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alpn:
-  - http/1.1
-  alterId: 0
-  cipher: auto
-  name: ❓ | @WhiteDNS | OT219|1.4MB/s|DNSOK|GPT⁺-US
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT201|7.9MB/s|DNSOK|GPT⁺-NL
   network: tcp
-  port: 48111
-  server: 129.146.143.80
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.23.165.52
+  tls: true
+  type: vless
   udp: true
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
+  servername: cloudflare.com
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT219|1.4MB/s|DNSOK|GPT⁺-US
+  - ❓ | @WhiteDNS | OT201|7.9MB/s|DNSOK|GPT⁺-NL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

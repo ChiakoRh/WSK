@@ -13,15 +13,16 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: random
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇲🇩 | @WhiteDNS | MD6|47.1MB/s|DNSOK|GPT⁺-DE
+  name: 🇭🇷 | @WhiteDNS | HR6|15.2MB/s|DNSOK|GPT⁺-HR
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 158.173.196.80
+  server: 82.47.142.16
   tls: true
   type: vless
   udp: true
@@ -29,19 +30,19 @@ proxies:
   xudp: true
   servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇲🇩 | @WhiteDNS | MD7|7.1MB/s|DNSOK|GPT⁺-DE
+  name: 🇭🇷 | @WhiteDNS | HR7|5.5MB/s|DNSOK|GPT⁺-HR
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.196.82
+  server: 82.47.142.9
   type: ss
   udp: true
 proxy-groups:
-- name: MD-Auto
+- name: HR-Auto
   type: url-test
   proxies:
-  - 🇲🇩 | @WhiteDNS | MD6|47.1MB/s|DNSOK|GPT⁺-DE
-  - 🇲🇩 | @WhiteDNS | MD7|7.1MB/s|DNSOK|GPT⁺-DE
+  - 🇭🇷 | @WhiteDNS | HR6|15.2MB/s|DNSOK|GPT⁺-HR
+  - 🇭🇷 | @WhiteDNS | HR7|5.5MB/s|DNSOK|GPT⁺-HR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,MD-Auto
+- MATCH,HR-Auto
