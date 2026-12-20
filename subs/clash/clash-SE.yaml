@@ -13,26 +13,129 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇪 | @WhiteDNS | SE44|36.1MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 194.45.47.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇸🇪 | @WhiteDNS | SE43|16.2MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE45|17.3MB/s|DNSOK|GPT⁺-SE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.159.13.18
+  server: 45.159.13.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇸🇪 | @WhiteDNS | SE44|13.5MB/s|DNSOK|GPT⁺-SE
+  name: 🇸🇪 | @WhiteDNS | SE46|17.0MB/s|DNSOK|GPT⁺-SE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.54
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪 | @WhiteDNS | SE47|15.0MB/s|DNSOK|GPT⁺-SE
+  port: 1270
+  server: 151.247.88.35
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇸🇪 | @WhiteDNS | SE48|5.9MB/s|DNSOK|GPT⁺-SE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-se9772.shopingggg.ir
   type: ss
   udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇸🇪 | @WhiteDNS | SE49|5.7MB/s|DNSOK|GPT⁺-SE
+  network: tcp
+  port: 11371
+  server: 151.247.88.33
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇸🇪 | @WhiteDNS | SE50|5.6MB/s|DNSOK|GPT⁺-SE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.36
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇪 | @WhiteDNS | SE51|5.0MB/s|DNSOK|GPT⁺-SE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.88.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇸🇪 | @WhiteDNS | SE52|5.0MB/s|DNSOK|GPT⁺-SE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.18
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇸🇪 | @WhiteDNS | SE53|804KB/s|DNSOK|GPT⁺-SE
+  network: ws
+  port: 443
+  server: 31.76.29.167
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2be1ccaf-08f8-460f-9b9c-ce52edcdf0cc
+  ws-opts:
+    headers:
+      Host: lvi-sub.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/45.0.2454.85 Safari/537.36
+    path: /vpn-relay?token=ff200d031522b7bfb8aa63cdcc725178&pool=auto
+  xudp: true
+  servername: lvi-sub.xyz
 proxy-groups:
 - name: SE-Auto
   type: url-test
   proxies:
-  - 🇸🇪 | @WhiteDNS | SE43|16.2MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE44|13.5MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE44|36.1MB/s|DNSOK|GPT⁺-DE
+  - 🇸🇪 | @WhiteDNS | SE45|17.3MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE46|17.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE47|15.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE48|5.9MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE49|5.7MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE50|5.6MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE51|5.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE52|5.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE53|804KB/s|DNSOK|GPT⁺-SE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

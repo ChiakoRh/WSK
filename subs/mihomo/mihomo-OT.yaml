@@ -1,34 +1,15 @@
 proxies:
-- name: ❓ | @WhiteDNS | OT256|2.5MB/s|DNSOK|GPT⁺-AE
-  network: ws
-  port: 22573
-  server: 84.235.244.108
-  type: vless
+- alpn:
+  - http/1.1
+  alterId: 0
+  cipher: auto
+  name: ❓ | @WhiteDNS | OT219|1.4MB/s|DNSOK|GPT⁺-US
+  network: tcp
+  port: 48111
+  server: 129.146.143.80
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /
+  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
   xudp: true
-- name: ❓ | @WhiteDNS | OT257|2.0MB/s|DNSOK|GPT⁺-CM
-  password: ''
-  port: 8083
-  server: 102.244.78.61
-  skip-cert-verify: true
-  type: http
-  username: ''
-- down: ''
-  fingerprint: ''
-  name: ❓ | @WhiteDNS | OT258|841KB/s|DNSOK|GPT⁺-FR
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-  password: HowdyHysteria2023w0W
-  port: 8443
-  server: 51.15.19.206
-  skip-cert-verify: true
-  sni: hysteria.udpgw.com
-  type: hysteria2
-  up: ''
