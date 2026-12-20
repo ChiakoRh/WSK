@@ -13,19 +13,12 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA124|4.3MB/s|DNSOK|GPT⁺-CA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.18
-  type: ss
-  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇨🇦 | @WhiteDNS | CA125|4.0MB/s|DNSOK|GPT⁺-CA
+  name: 🇨🇦 | @WhiteDNS | CA130|4.3MB/s|DNSOK|GPT⁺-CA
   network: tcp
   port: 11371
-  server: 178.93.212.24
+  server: 178.93.212.204
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -33,15 +26,55 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇨🇦 | @WhiteDNS | CA131|4.2MB/s|DNSOK|GPT⁺-CA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.207
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇦 | @WhiteDNS | CA132|4.1MB/s|DNSOK|GPT⁺-CA
+  network: tcp
+  port: 1270
+  server: 178.93.212.89
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 | @WhiteDNS | CA133|3.0MB/s|DNSOK|GPT⁺-CA
+  network: raw
+  port: 1270
+  server: 178.93.212.152
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇨🇦 | @WhiteDNS | CA134|3.0MB/s|DNSOK|GPT⁺-CA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.180
+  type: ss
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇨🇦 | @WhiteDNS | CA126|2.8MB/s|DNSOK|GPT⁺-CA
+  name: 🇨🇦 | @WhiteDNS | CA135|2.8MB/s|DNSOK|GPT⁺-CA
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.16
+  server: 178.93.212.88
   tls: true
   type: vless
   udp: true
@@ -49,55 +82,23 @@ proxies:
   xudp: true
   servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA127|2.8MB/s|DNSOK|GPT⁺-CA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.216
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA128|2.8MB/s|DNSOK|GPT⁺-CA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA129|2.8MB/s|DNSOK|GPT⁺-CA
+  name: 🇨🇦 | @WhiteDNS | CA136|2.6MB/s|DNSOK|GPT⁺-CA
   password: itzvpn@321
   port: 8388
   server: 192.99.151.230
   type: ss
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇨🇦 | @WhiteDNS | CA130|2.6MB/s|DNSOK|GPT⁺
-  network: ws
-  port: 8443
-  server: lfk45ky1.zibayeman.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
-  ws-opts:
-    headers:
-      Host: lfk45ky1.zibayeman.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /
-  xudp: true
-  servername: lfk45ky1.zibayeman.com
 proxy-groups:
 - name: CA-Auto
   type: url-test
   proxies:
-  - 🇨🇦 | @WhiteDNS | CA124|4.3MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA125|4.0MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA126|2.8MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA127|2.8MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA128|2.8MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA129|2.8MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA130|2.6MB/s|DNSOK|GPT⁺
+  - 🇨🇦 | @WhiteDNS | CA130|4.3MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA131|4.2MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA132|4.1MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA133|3.0MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA134|3.0MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA135|2.8MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA136|2.6MB/s|DNSOK|GPT⁺-CA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

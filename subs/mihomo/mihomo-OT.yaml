@@ -1,13 +1,29 @@
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT201|7.9MB/s|DNSOK|GPT⁺-NL
+  name: ❓ | @WhiteDNS | OT253|2.9MB/s|DNSOK|GPT⁺-US
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.169
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT254|1.4MB/s|DNSOK|GPT⁺-US
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.23.165.52
+  server: 45.43.206.160
   tls: true
   type: vless
   udp: true

@@ -13,9 +13,35 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇭 | @WhiteDNS | PH7|2.6MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 1270
+  server: 217.119.143.10
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇭 | @WhiteDNS | PH8|2.6MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 11371
+  server: 217.119.143.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇵🇭 | @WhiteDNS | PH7|2.6MB/s|DNSOK|GPT⁺-SG
+  name: 🇵🇭 | @WhiteDNS | PH9|1.3MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 52014
   reality-opts:
@@ -28,23 +54,27 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇵🇭 | @WhiteDNS | PH8|1.2MB/s|DNSOK|GPT⁺-SG
-  port: 11371
-  server: 217.119.143.8
-  skip-cert-verify: true
+  name: 🇵🇭 | @WhiteDNS | PH10|1.2MB/s|DNSOK|GPT⁺-SG
+  network: raw
+  port: 1270
+  server: 217.119.143.10
+  skip-cert-verify: false
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
+  xudp: true
   servername: xmfhlpy.com
 proxy-groups:
 - name: PH-Auto
   type: url-test
   proxies:
   - 🇵🇭 | @WhiteDNS | PH7|2.6MB/s|DNSOK|GPT⁺-SG
-  - 🇵🇭 | @WhiteDNS | PH8|1.2MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH8|2.6MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH9|1.3MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH10|1.2MB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

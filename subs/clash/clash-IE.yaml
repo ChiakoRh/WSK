@@ -13,22 +13,9 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇪 | @WhiteDNS | IE7|6.2MB/s|DNSOK|GPT⁺-IE
-  network: tcp
-  port: 1270
-  server: 151.245.149.8
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇮🇪 | @WhiteDNS | IE8|2.5MB/s|DNSOK|GPT⁺-IE
+  name: 🇮🇪 | @WhiteDNS | IE7|18.4MB/s|DNSOK|GPT⁺-IE
   network: tcp
   port: 52014
   reality-opts:
@@ -41,12 +28,55 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇮🇪 | @WhiteDNS | IE8|16.7MB/s|DNSOK|GPT⁺-IE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.245.149.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇮🇪 | @WhiteDNS | IE9|15.4MB/s|DNSOK|GPT⁺-IE
+  network: tcp
+  port: 11371
+  server: 151.245.149.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇮🇪 | @WhiteDNS | IE10|6.0MB/s|DNSOK|GPT⁺-IE
+  network: tcp
+  port: 1270
+  server: 151.245.149.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: IE-Auto
   type: url-test
   proxies:
-  - 🇮🇪 | @WhiteDNS | IE7|6.2MB/s|DNSOK|GPT⁺-IE
-  - 🇮🇪 | @WhiteDNS | IE8|2.5MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE7|18.4MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE8|16.7MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE9|15.4MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE10|6.0MB/s|DNSOK|GPT⁺-IE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

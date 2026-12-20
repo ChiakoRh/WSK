@@ -13,16 +13,17 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇨🇿 | @WhiteDNS | CZ7|26.7MB/s|DNSOK|GPT⁺-CZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.146.124.9
-  type: ss
-  udp: true
+- name: 🇨🇿 | @WhiteDNS | CZ6|23.7MB/s|DNSOK|GPT⁺-CZ
+  password: None
+  port: 9443
+  server: 152.233.16.174
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇨🇿 | @WhiteDNS | CZ8|26.1MB/s|DNSOK|GPT⁺-CZ
+  name: 🇨🇿 | @WhiteDNS | CZ7|2.1MB/s|DNSOK|GPT⁺-CZ
   network: tcp
   port: 52014
   reality-opts:
@@ -35,35 +36,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- alterId: '0'
-  cipher: auto
-  name: 🇨🇿 | @WhiteDNS | CZ9|6.8MB/s|DNSOK|GPT⁺-CZ
-  network: tcp
-  port: 1270
-  server: 91.146.124.8
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- name: 🇨🇿 | @WhiteDNS | CZ10|5.3MB/s|DNSOK|GPT⁺-CZ
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 proxy-groups:
 - name: CZ-Auto
   type: url-test
   proxies:
-  - 🇨🇿 | @WhiteDNS | CZ7|26.7MB/s|DNSOK|GPT⁺-CZ
-  - 🇨🇿 | @WhiteDNS | CZ8|26.1MB/s|DNSOK|GPT⁺-CZ
-  - 🇨🇿 | @WhiteDNS | CZ9|6.8MB/s|DNSOK|GPT⁺-CZ
-  - 🇨🇿 | @WhiteDNS | CZ10|5.3MB/s|DNSOK|GPT⁺-CZ
+  - 🇨🇿 | @WhiteDNS | CZ6|23.7MB/s|DNSOK|GPT⁺-CZ
+  - 🇨🇿 | @WhiteDNS | CZ7|2.1MB/s|DNSOK|GPT⁺-CZ
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
