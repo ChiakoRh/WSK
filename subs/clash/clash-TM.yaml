@@ -13,12 +13,12 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇵🇪 | @WhiteDNS | PE3|2.2MB/s|DNSOK|GPT⁺-PE
+  name: 🇹🇲 | @WhiteDNS | TM8|31.1MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 1270
-  server: 82.47.13.17
+  server: 212.60.154.17
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -27,19 +27,33 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: 🇵🇪 | @WhiteDNS | PE4|1.6MB/s|DNSOK|GPT⁺-PE
+  name: 🇹🇲 | @WhiteDNS | TM9|30.8MB/s|DNSOK|GPT⁺-DE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.47.13.18
+  server: 212.60.154.18
   type: ss
   udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇹🇲 | @WhiteDNS | TM10|28.7MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 11371
+  server: 212.60.154.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 proxy-groups:
-- name: PE-Auto
+- name: TM-Auto
   type: url-test
   proxies:
-  - 🇵🇪 | @WhiteDNS | PE3|2.2MB/s|DNSOK|GPT⁺-PE
-  - 🇵🇪 | @WhiteDNS | PE4|1.6MB/s|DNSOK|GPT⁺-PE
+  - 🇹🇲 | @WhiteDNS | TM8|31.1MB/s|DNSOK|GPT⁺-DE
+  - 🇹🇲 | @WhiteDNS | TM9|30.8MB/s|DNSOK|GPT⁺-DE
+  - 🇹🇲 | @WhiteDNS | TM10|28.7MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,PE-Auto
+- MATCH,TM-Auto

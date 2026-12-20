@@ -14,8 +14,9 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇸🇪 | @WhiteDNS | SE61|27.8MB/s|DNSOK|GPT⁺-DE
+  name: 🇸🇪 | @WhiteDNS | SE61|31.2MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
@@ -28,58 +29,106 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇸🇪 | @WhiteDNS | SE62|17.9MB/s|DNSOK|GPT⁺-SE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇪 | @WhiteDNS | SE63|16.7MB/s|DNSOK|GPT⁺-SE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.18
-  type: ss
-  udp: true
-- alpn:
-  - h2
+- alterId: 0
+  cipher: auto
   client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
-  name: 🇸🇪 | @WhiteDNS | SE64|5.7MB/s|DNSOK|GPT⁺-SE
-  network: xhttp
-  port: 443
-  server: vpnosiris-id-3.avngshop.ir
+  name: 🇸🇪 | @WhiteDNS | SE62|24.0MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 11371
+  server: 194.45.47.6
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇸🇪 | @WhiteDNS | SE63|15.3MB/s|DNSOK|GPT⁺-SE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.54
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇸🇪 | @WhiteDNS | SE64|14.8MB/s|DNSOK|GPT⁺-SE
+  network: tcp
+  port: 11371
+  server: 151.247.88.87
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇪 | @WhiteDNS | SE65|6.0MB/s|DNSOK|GPT⁺-SE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.88.88
   tls: true
   type: vless
   udp: true
-  uuid: 0ed069b5-9b1e-bb29-757e-3dc1730179ce
-  xhttp-opts:
-    host: ulvazoren.global.ssl.fastly.net
-    mode: auto
-    path: /
-    sc-max-each-post-bytes: 32768
-    sc-min-posts-interval-ms: 5
-    x-padding-bytes: 32-256
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: office.net
-- cipher: aes-256-gcm
-  name: 🇸🇪 | @WhiteDNS | SE65|2.4MB/s|DNSOK|GPT⁺-SE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-se9772.shopingggg.ir
-  type: ss
+  servername: cloudflare.com
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪 | @WhiteDNS | SE66|6.0MB/s|DNSOK|GPT⁺-SE
+  network: tcp
+  port: 1270
+  server: 151.247.88.53
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇸🇪 | @WhiteDNS | SE67|6.0MB/s|DNSOK|GPT⁺-SE
+  network: tcp
+  port: 1270
+  server: 151.247.88.89
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  country: 🇮🇷IR
+  h2-opts: {}
+  http-opts: {}
+  name: 🇸🇪 | @WhiteDNS | SE68|5.5MB/s|DNSOK|GPT⁺-SE
+  network: tcp
+  port: 1270
+  server: 151.247.88.89
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: SE-Auto
   type: url-test
   proxies:
-  - 🇸🇪 | @WhiteDNS | SE61|27.8MB/s|DNSOK|GPT⁺-DE
-  - 🇸🇪 | @WhiteDNS | SE62|17.9MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE63|16.7MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE64|5.7MB/s|DNSOK|GPT⁺-SE
-  - 🇸🇪 | @WhiteDNS | SE65|2.4MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE61|31.2MB/s|DNSOK|GPT⁺-DE
+  - 🇸🇪 | @WhiteDNS | SE62|24.0MB/s|DNSOK|GPT⁺-DE
+  - 🇸🇪 | @WhiteDNS | SE63|15.3MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE64|14.8MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE65|6.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE66|6.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE67|6.0MB/s|DNSOK|GPT⁺-SE
+  - 🇸🇪 | @WhiteDNS | SE68|5.5MB/s|DNSOK|GPT⁺-SE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

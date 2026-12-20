@@ -13,54 +13,92 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA158|4.3MB/s|DNSOK|GPT⁺-CA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.18
-  type: ss
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇦 | @WhiteDNS | CA161|4.2MB/s|DNSOK|GPT⁺-CA
+  network: tcp
+  port: 11371
+  server: 178.93.212.96
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA159|2.9MB/s|DNSOK|GPT⁺-CA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.99
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA160|2.8MB/s|DNSOK|GPT⁺-CA
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦 | @WhiteDNS | CA161|2.7MB/s|DNSOK|GPT⁺-CA
+  name: 🇨🇦 | @WhiteDNS | CA162|3.8MB/s|DNSOK|GPT⁺-CA
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.16.9
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇦 | @WhiteDNS | CA163|3.6MB/s|DNSOK|GPT⁺-CA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.180
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇦 | @WhiteDNS | CA164|3.4MB/s|DNSOK|GPT⁺-CA
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.93.212.52
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 | @WhiteDNS | CA162|2.6MB/s|DNSOK|GPT⁺-CA
+  country: 🇺🇦UA
+  h2-opts: {}
+  http-opts: {}
+  name: 🇨🇦 | @WhiteDNS | CA165|2.9MB/s|DNSOK|GPT⁺-CA
+  network: tcp
   port: 11371
-  server: 178.93.212.213
+  server: 178.93.212.177
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇦 | @WhiteDNS | CA166|2.8MB/s|DNSOK|GPT⁺-CA
   network: tcp
+  port: 11371
+  server: 178.93.212.204
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇨🇦 | @WhiteDNS | CA167|2.7MB/s|DNSOK|GPT⁺-CA
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  type: ss
+  udp: true
 proxy-groups:
 - name: CA-Auto
   type: url-test
   proxies:
-  - 🇨🇦 | @WhiteDNS | CA158|4.3MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA159|2.9MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA160|2.8MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA161|2.7MB/s|DNSOK|GPT⁺-CA
-  - 🇨🇦 | @WhiteDNS | CA162|2.6MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA161|4.2MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA162|3.8MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA163|3.6MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA164|3.4MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA165|2.9MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA166|2.8MB/s|DNSOK|GPT⁺-CA
+  - 🇨🇦 | @WhiteDNS | CA167|2.7MB/s|DNSOK|GPT⁺-CA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

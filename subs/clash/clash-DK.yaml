@@ -15,10 +15,10 @@ dns:
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇨🇴 | @WhiteDNS | CO5|2.0MB/s|DNSOK|GPT⁺-CO
+  name: 🇩🇰 | @WhiteDNS | DK3|20.9MB/s|DNSOK|GPT⁺-DK
   network: tcp
   port: 11371
-  server: 78.105.114.15
+  server: 31.77.118.6
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -27,11 +27,11 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 proxy-groups:
-- name: CO-Auto
+- name: DK-Auto
   type: url-test
   proxies:
-  - 🇨🇴 | @WhiteDNS | CO5|2.0MB/s|DNSOK|GPT⁺-CO
+  - 🇩🇰 | @WhiteDNS | DK3|20.9MB/s|DNSOK|GPT⁺-DK
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,CO-Auto
+- MATCH,DK-Auto
