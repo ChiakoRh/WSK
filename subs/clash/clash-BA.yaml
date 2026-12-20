@@ -13,27 +13,20 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇨🇲 | @WhiteDNS | CM5|1.8MB/s|DNSOK|GPT⁺-CM
-  password: ''
-  port: 8084
-  server: 102.244.78.61
+- name: 🇧🇦 | @WhiteDNS | BA2|15.3MB/s|DNSOK|GPT⁺-BA
+  password: None
+  port: 9443
+  server: 185.164.35.16
   skip-cert-verify: true
-  type: http
-  username: ''
-- name: 🇨🇲 | @WhiteDNS | CM6|1.3MB/s|DNSOK|GPT⁺-CM
-  password: ''
-  port: 8081
-  server: 102.244.78.61
-  skip-cert-verify: true
+  tls: true
   type: http
   username: ''
 proxy-groups:
-- name: CM-Auto
+- name: BA-Auto
   type: url-test
   proxies:
-  - 🇨🇲 | @WhiteDNS | CM5|1.8MB/s|DNSOK|GPT⁺-CM
-  - 🇨🇲 | @WhiteDNS | CM6|1.3MB/s|DNSOK|GPT⁺-CM
+  - 🇧🇦 | @WhiteDNS | BA2|15.3MB/s|DNSOK|GPT⁺-BA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,CM-Auto
+- MATCH,BA-Auto

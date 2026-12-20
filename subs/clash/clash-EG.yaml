@@ -13,9 +13,25 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇪🇬 | @WhiteDNS | EG7|38.7MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.83.235.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇪🇬 | @WhiteDNS | EG6|31.4MB/s|DNSOK|GPT⁺-DE
+  name: 🇪🇬 | @WhiteDNS | EG8|35.7MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 11371
   server: 87.83.235.15
@@ -30,7 +46,8 @@ proxy-groups:
 - name: EG-Auto
   type: url-test
   proxies:
-  - 🇪🇬 | @WhiteDNS | EG6|31.4MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇬 | @WhiteDNS | EG7|38.7MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇬 | @WhiteDNS | EG8|35.7MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
