@@ -14,31 +14,14 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  name: 🇸🇰 | @WhiteDNS | SK7|23.0MB/s|DNSOK|GPT⁺-SK
+  name: 🇲🇩 | @WhiteDNS | MD7|4.7MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.150.16
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇰 | @WhiteDNS | SK8|6.8MB/s|DNSOK|GPT⁺-SK
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: leviko-sk4030.shopingggg.ir
+  server: 158.173.196.80
   tls: true
   type: vless
   udp: true
@@ -46,12 +29,11 @@ proxies:
   xudp: true
   servername: cloudflare.com
 proxy-groups:
-- name: SK-Auto
+- name: MD-Auto
   type: url-test
   proxies:
-  - 🇸🇰 | @WhiteDNS | SK7|23.0MB/s|DNSOK|GPT⁺-SK
-  - 🇸🇰 | @WhiteDNS | SK8|6.8MB/s|DNSOK|GPT⁺-SK
+  - 🇲🇩 | @WhiteDNS | MD7|4.7MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,SK-Auto
+- MATCH,MD-Auto

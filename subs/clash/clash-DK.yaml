@@ -13,24 +13,27 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: '0'
-  cipher: auto
-  name: 🇩🇰 | @WhiteDNS | DK3|20.9MB/s|DNSOK|GPT⁺-DK
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇰 | @WhiteDNS | DK3|21.7MB/s|DNSOK|GPT⁺-DK
   network: tcp
-  port: 11371
-  server: 31.77.118.6
-  skip-cert-verify: false
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 31.77.118.16
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
 proxy-groups:
 - name: DK-Auto
   type: url-test
   proxies:
-  - 🇩🇰 | @WhiteDNS | DK3|20.9MB/s|DNSOK|GPT⁺-DK
+  - 🇩🇰 | @WhiteDNS | DK3|21.7MB/s|DNSOK|GPT⁺-DK
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
