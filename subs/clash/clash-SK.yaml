@@ -16,47 +16,42 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇲 | @WhiteDNS | TM6|44.0MB/s|DNSOK|GPT⁺-DE
+  name: 🇸🇰 | @WhiteDNS | SK7|28.4MB/s|DNSOK|GPT⁺-SK
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 212.60.154.7
+  server: 178.83.150.16
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇹🇲 | @WhiteDNS | TM7|27.7MB/s|DNSOK|GPT⁺-DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 212.60.154.9
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇹🇲 | @WhiteDNS | TM8|6.7MB/s|DNSOK|GPT⁺-DE
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇰 | @WhiteDNS | SK8|25.5MB/s|DNSOK|GPT⁺-SK
   network: tcp
-  port: 1270
-  server: 212.60.154.8
-  skip-cert-verify: false
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: leviko-sk4030.shopingggg.ir
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
 proxy-groups:
-- name: TM-Auto
+- name: SK-Auto
   type: url-test
   proxies:
-  - 🇹🇲 | @WhiteDNS | TM6|44.0MB/s|DNSOK|GPT⁺-DE
-  - 🇹🇲 | @WhiteDNS | TM7|27.7MB/s|DNSOK|GPT⁺-DE
-  - 🇹🇲 | @WhiteDNS | TM8|6.7MB/s|DNSOK|GPT⁺-DE
+  - 🇸🇰 | @WhiteDNS | SK7|28.4MB/s|DNSOK|GPT⁺-SK
+  - 🇸🇰 | @WhiteDNS | SK8|25.5MB/s|DNSOK|GPT⁺-SK
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,TM-Auto
+- MATCH,SK-Auto

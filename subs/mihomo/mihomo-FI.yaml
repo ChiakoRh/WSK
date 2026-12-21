@@ -1,7 +1,7 @@
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: qq
   encryption: none
-  name: 🇫🇮 | @WhiteDNS | FI36|2.9MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI30|3.0MB/s|DNSOK|GPT⁺-FI
   network: tcp
   port: 2012
   reality-opts:
@@ -14,3 +14,23 @@ proxies:
   uuid: 7c755b59-d9c8-4045-93d3-2f9e0ae7560b
   xudp: true
   servername: play.google.com
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI31|1.2MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 52080
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  xudp: true
