@@ -13,19 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇨🇲 | @WhiteDNS | CM8|2.1MB/s|DNSOK|GPT⁺-CM
-  password: ''
-  port: 8088
-  server: 102.244.78.61
-  skip-cert-verify: true
-  type: http
-  username: ''
+- cipher: aes-256-gcm
+  name: 🇰🇭 | @WhiteDNS | KH4|2.6MB/s|DNSOK|GPT⁺-SG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 164.37.216.18
+  type: ss
+  udp: true
 proxy-groups:
-- name: CM-Auto
+- name: KH-Auto
   type: url-test
   proxies:
-  - 🇨🇲 | @WhiteDNS | CM8|2.1MB/s|DNSOK|GPT⁺-CM
+  - 🇰🇭 | @WhiteDNS | KH4|2.6MB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,CM-Auto
+- MATCH,KH-Auto

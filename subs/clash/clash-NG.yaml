@@ -15,7 +15,7 @@ dns:
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇳🇬 | @WhiteDNS | NG10|2.9MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG9|2.5MB/s|DNSOK|GPT⁺-NG
   network: tcp
   port: 11371
   server: 31.57.98.6
@@ -26,12 +26,19 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇳🇬 | @WhiteDNS | NG10|2.4MB/s|DNSOK|GPT⁺-NG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.57.98.9
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   country: 🇮🇷IR
   h2-opts: {}
   http-opts: {}
-  name: 🇳🇬 | @WhiteDNS | NG11|2.7MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG11|2.3MB/s|DNSOK|GPT⁺-NG
   network: tcp
   port: 11371
   server: 31.57.98.6
@@ -40,14 +47,7 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇳🇬 | @WhiteDNS | NG12|2.5MB/s|DNSOK|GPT⁺-NG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.57.98.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇳🇬 | @WhiteDNS | NG13|1.8MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG12|1.8MB/s|DNSOK|GPT⁺-NG
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 31.57.98.18
@@ -57,10 +57,10 @@ proxy-groups:
 - name: NG-Auto
   type: url-test
   proxies:
-  - 🇳🇬 | @WhiteDNS | NG10|2.9MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG11|2.7MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG12|2.5MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG13|1.8MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG9|2.5MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG10|2.4MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG11|2.3MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG12|1.8MB/s|DNSOK|GPT⁺-NG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

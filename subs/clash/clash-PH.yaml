@@ -1,0 +1,89 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- cipher: aes-256-gcm
+  name: 🇵🇭 | @WhiteDNS | PH8|2.9MB/s|DNSOK|GPT⁺-SG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.119.143.20
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇵🇭 | @WhiteDNS | PH9|2.6MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 11371
+  server: 217.119.143.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇭 | @WhiteDNS | PH10|2.5MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 1270
+  server: 217.119.143.10
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇵🇭 | @WhiteDNS | PH11|1.6MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 217.119.143.9
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇭 | @WhiteDNS | PH12|1.3MB/s|DNSOK|GPT⁺-SG
+  network: raw
+  port: 1270
+  server: 217.119.143.10
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+proxy-groups:
+- name: PH-Auto
+  type: url-test
+  proxies:
+  - 🇵🇭 | @WhiteDNS | PH8|2.9MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH9|2.6MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH10|2.5MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH11|1.6MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH12|1.3MB/s|DNSOK|GPT⁺-SG
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,PH-Auto
