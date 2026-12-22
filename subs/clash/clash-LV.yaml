@@ -16,29 +16,13 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇱🇺 | @WhiteDNS | LU9|41.4MB/s|DNSOK|GPT⁺-DE
+  name: 🇱🇻 | @WhiteDNS | LV12|42.5MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: leviko-lu9294.shopingggg.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇱🇺 | @WhiteDNS | LU10|4.6MB/s|DNSOK|GPT⁺-DE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 158.173.198.16
+  server: 87.82.206.7
   tls: true
   type: vless
   udp: true
@@ -47,10 +31,10 @@ proxies:
   servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇱🇺 | @WhiteDNS | LU11|1.6MB/s|DNSOK|GPT⁺-DE
+  name: 🇱🇻 | @WhiteDNS | LV13|20.5MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 11371
-  server: 158.173.198.15
+  server: 87.82.206.6
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -58,14 +42,41 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇱🇻 | @WhiteDNS | LV14|16.2MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 1270
+  server: 87.82.206.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  country: 🇬🇧GB
+  h2-opts: {}
+  http-opts: {}
+  name: 🇱🇻 | @WhiteDNS | LV15|5.9MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 1270
+  server: 87.82.206.8
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
-- name: LU-Auto
+- name: LV-Auto
   type: url-test
   proxies:
-  - 🇱🇺 | @WhiteDNS | LU9|41.4MB/s|DNSOK|GPT⁺-DE
-  - 🇱🇺 | @WhiteDNS | LU10|4.6MB/s|DNSOK|GPT⁺-DE
-  - 🇱🇺 | @WhiteDNS | LU11|1.6MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV12|42.5MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV13|20.5MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV14|16.2MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV15|5.9MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,LU-Auto
+- MATCH,LV-Auto

@@ -14,16 +14,89 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - alpn:
+  - h3
+  down: ''
+  fingerprint: ''
+  name: 🇫🇮 | @WhiteDNS | FI35|6.5MB/s|DNSOK|GPT⁺-FI
+  obfs: salamander
+  obfs-password: eqzkfwjlso4xl4dn
+  password: 55sr4jfcmwvaddh4
+  port: 27822
+  server: dl.shayanshopsoftnew.ir
+  skip-cert-verify: false
+  sni: dl.shayanshopsoftnew.ir
+  type: hysteria2
+  up: ''
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI36|5.2MB/s|DNSOK|GPT⁺-FI
+  network: ws
+  port: 2096
+  server: moadab-bash-lashi.dunnexa.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 76603821-674f-4381-9cac-6c1d69d01d76
+  ws-opts:
+    headers:
+      Host: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /
+  xudp: true
+  servername: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+- alpn:
+  - h3
+  down: ''
+  fingerprint: ''
+  name: 🇫🇮 | @WhiteDNS | FI37|4.7MB/s|DNSOK|GPT⁺-FI
+  obfs: salamander
+  obfs-password: eqzkfwjlso4xl4dn
+  password: kimvkvwo4gmzidpy
+  port: 27822
+  server: dl.shayanshopsoftnew.ir
+  skip-cert-verify: false
+  sni: dl.shayanshopsoftnew.ir
+  type: hysteria2
+  up: ''
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI38|4.2MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 1030
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+    short-id: 9b60d3
+  server: p11real2.greewebservices.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: aa835723-fd33-427d-9d44-50b12a17bfb1
+  xudp: true
+  servername: play.googleapis.com
+- alpn:
   - ''
   alterId: '0'
   cipher: auto
+  name: 🇫🇮 | @WhiteDNS | FI39|1.6MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 5390
+  server: dashboard.parsishop.top
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 2887fce4-7c6d-4c10-a201-76062b657cdf
+  xudp: true
+- alterId: 0
+  cipher: auto
   http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
+    headers: {}
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI29|853KB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI40|1.2MB/s|DNSOK|GPT⁺-FI
   network: http
   port: 2053
   server: 185.212.149.7
@@ -33,11 +106,37 @@ proxies:
   udp: true
   uuid: aeb3c019-ae83-4677-af97-846baa787ad5
   xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI41|714KB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 52080
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  xudp: true
 proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI29|853KB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI35|6.5MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI36|5.2MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI37|4.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI38|4.2MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI39|1.6MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI40|1.2MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI41|714KB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

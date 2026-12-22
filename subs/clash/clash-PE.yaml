@@ -13,25 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇬 | @WhiteDNS | BG18|18.1MB/s|DNSOK|GPT⁺-BG
-  network: tcp
-  port: 1270
-  server: 82.22.99.17
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: 🇵🇪 | @WhiteDNS | PE5|1.1MB/s|DNSOK|GPT⁺-PE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.13.9
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 proxy-groups:
-- name: BG-Auto
+- name: PE-Auto
   type: url-test
   proxies:
-  - 🇧🇬 | @WhiteDNS | BG18|18.1MB/s|DNSOK|GPT⁺-BG
+  - 🇵🇪 | @WhiteDNS | PE5|1.1MB/s|DNSOK|GPT⁺-PE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,BG-Auto
+- MATCH,PE-Auto
