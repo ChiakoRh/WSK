@@ -13,14 +13,7 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇳🇵 | @WhiteDNS | NP8|2.1MB/s|DNSOK|GPT⁺-SG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 147.136.86.18
-  type: ss
-  udp: true
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇳🇵 | @WhiteDNS | NP9|1.6MB/s|DNSOK|GPT⁺-SG
   network: tcp
@@ -35,12 +28,19 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇳🇵 | @WhiteDNS | NP10|1.2MB/s|DNSOK|GPT⁺-SG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 147.136.86.18
+  type: ss
+  udp: true
 proxy-groups:
 - name: NP-Auto
   type: url-test
   proxies:
-  - 🇳🇵 | @WhiteDNS | NP8|2.1MB/s|DNSOK|GPT⁺-SG
   - 🇳🇵 | @WhiteDNS | NP9|1.6MB/s|DNSOK|GPT⁺-SG
+  - 🇳🇵 | @WhiteDNS | NP10|1.2MB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

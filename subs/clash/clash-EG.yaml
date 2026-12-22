@@ -16,7 +16,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇪🇬 | @WhiteDNS | EG8|42.9MB/s|DNSOK|GPT⁺-DE
+  name: 🇪🇬 | @WhiteDNS | EG7|43.4MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
@@ -29,13 +29,13 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  client-fingerprint: chrome
-  name: 🇪🇬 | @WhiteDNS | EG9|24.2MB/s|DNSOK|GPT⁺-DE
+  name: 🇪🇬 | @WhiteDNS | EG8|35.3MB/s|DNSOK|GPT⁺-DE
   network: tcp
-  port: 1270
-  server: 87.83.235.17
+  port: 11371
+  server: 87.83.235.15
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -44,10 +44,10 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇪🇬 | @WhiteDNS | EG10|7.3MB/s|DNSOK|GPT⁺-DE
+  name: 🇪🇬 | @WhiteDNS | EG9|28.1MB/s|DNSOK|GPT⁺-DE
   network: tcp
-  port: 11371
-  server: 87.83.235.15
+  port: 1270
+  server: 87.83.235.17
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -59,9 +59,9 @@ proxy-groups:
 - name: EG-Auto
   type: url-test
   proxies:
-  - 🇪🇬 | @WhiteDNS | EG8|42.9MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇬 | @WhiteDNS | EG9|24.2MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇬 | @WhiteDNS | EG10|7.3MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇬 | @WhiteDNS | EG7|43.4MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇬 | @WhiteDNS | EG8|35.3MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇬 | @WhiteDNS | EG9|28.1MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
