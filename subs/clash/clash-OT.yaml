@@ -13,42 +13,42 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT257|6.8MB/s|DNSOK|GPT⁺-SE
+  name: ❓ | @WhiteDNS | OT210|2.8MB/s|DNSOK|GPT⁺-US
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.16
+  server: 173.232.201.52
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT258|3.0MB/s|DNSOK|GPT⁺-NL
+  name: ❓ | @WhiteDNS | OT211|2.0MB/s|DNSOK|GPT⁺-US
   network: raw
-  port: 443
+  port: 52014
   reality-opts:
-    public-key: Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28
-    short-id: 52c723e0fad49689
-  server: 152.70.58.201
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.124
   tls: true
   type: vless
   udp: true
-  uuid: 8892e34a-339b-4526-b88d-cf68c516231c
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-  servername: www.nvidia.com
+  servername: cloudflare.com
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT257|6.8MB/s|DNSOK|GPT⁺-SE
-  - ❓ | @WhiteDNS | OT258|3.0MB/s|DNSOK|GPT⁺-NL
+  - ❓ | @WhiteDNS | OT210|2.8MB/s|DNSOK|GPT⁺-US
+  - ❓ | @WhiteDNS | OT211|2.0MB/s|DNSOK|GPT⁺-US
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
