@@ -13,42 +13,12 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇮🇩 | @WhiteDNS | ID12|2.6MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.229.48.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇮🇩 | @WhiteDNS | ID13|1.6MB/s|DNSOK|GPT⁺-SG
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.229.48.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇮🇩 | @WhiteDNS | ID14|1.5MB/s|DNSOK|GPT⁺-SG
-  network: raw
-  port: 11371
-  server: 87.229.48.6
+  name: 🇧🇬 | @WhiteDNS | BG20|20.1MB/s|DNSOK|GPT⁺-BG
+  network: tcp
+  port: 1270
+  server: 82.22.99.17
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -56,12 +26,43 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇧🇬 | @WhiteDNS | BG21|6.6MB/s|DNSOK|GPT⁺-BG
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.22.99.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇧🇬 | @WhiteDNS | BG22|6.3MB/s|DNSOK|GPT⁺-BG
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.22.99.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇮🇩 | @WhiteDNS | ID15|1.2MB/s|DNSOK|GPT⁺-SG
+  name: 🇧🇬 | @WhiteDNS | BG23|4.8MB/s|DNSOK|GPT⁺-BG
   network: tcp
-  port: 1270
-  server: 87.229.48.8
+  port: 11371
+  server: 82.22.99.15
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -70,14 +71,14 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 proxy-groups:
-- name: ID-Auto
+- name: BG-Auto
   type: url-test
   proxies:
-  - 🇮🇩 | @WhiteDNS | ID12|2.6MB/s|DNSOK|GPT⁺-SG
-  - 🇮🇩 | @WhiteDNS | ID13|1.6MB/s|DNSOK|GPT⁺-SG
-  - 🇮🇩 | @WhiteDNS | ID14|1.5MB/s|DNSOK|GPT⁺-SG
-  - 🇮🇩 | @WhiteDNS | ID15|1.2MB/s|DNSOK|GPT⁺-SG
+  - 🇧🇬 | @WhiteDNS | BG20|20.1MB/s|DNSOK|GPT⁺-BG
+  - 🇧🇬 | @WhiteDNS | BG21|6.6MB/s|DNSOK|GPT⁺-BG
+  - 🇧🇬 | @WhiteDNS | BG22|6.3MB/s|DNSOK|GPT⁺-BG
+  - 🇧🇬 | @WhiteDNS | BG23|4.8MB/s|DNSOK|GPT⁺-BG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,ID-Auto
+- MATCH,BG-Auto

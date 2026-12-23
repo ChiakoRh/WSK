@@ -1,10 +1,10 @@
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇮🇪 | @WhiteDNS | IE9|18.3MB/s|DNSOK|GPT⁺-IE
+  name: 🇮🇪 | @WhiteDNS | IE11|5.9MB/s|DNSOK|GPT⁺-IE
   network: tcp
-  port: 11371
-  server: 151.245.149.15
+  port: 1270
+  server: 151.245.149.8
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -12,31 +12,26 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇮🇪 | @WhiteDNS | IE10|16.6MB/s|DNSOK|GPT⁺-IE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.245.149.18
-  type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇮🇪 | @WhiteDNS | IE11|16.1MB/s|DNSOK|GPT⁺-IE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.245.149.16
+- client-fingerprint: chrome
+  name: 🇮🇪 | @WhiteDNS | IE12|5.2MB/s|DNSOK|GPT⁺-IE
+  network: ws
+  port: 443
+  server: 99.80.253.204
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
   xudp: true
-  servername: cloudflare.com
+  servername: aws59-8a46.ir-learn.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇮🇪 | @WhiteDNS | IE12|3.0MB/s|DNSOK|GPT⁺-IE
+  name: 🇮🇪 | @WhiteDNS | IE13|4.2MB/s|DNSOK|GPT⁺-IE
   network: tcp
   port: 52014
   reality-opts:
@@ -49,29 +44,43 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇪 | @WhiteDNS | IE13|2.5MB/s|DNSOK|GPT⁺-IE
-  network: tcp
-  port: 1270
-  server: 151.245.149.8
-  skip-cert-verify: false
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇮🇪 | @WhiteDNS | IE14|3.5MB/s|DNSOK|GPT⁺-IE
+  network: ws
+  port: 443
+  server: aws5-0a94.ir-learn.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 09bd1111-3003-4570-aae3-4f1f09921bd4
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.63 Safari/537.36
+    path: /Cpanel/Api/Logs/key=azlzwffsssgzk7gc2my9jaqb3vptaisnbitftlakqk5lr0kdfzsf6u8dn9p9wsoh
   xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇪 | @WhiteDNS | IE14|2.4MB/s|DNSOK|GPT⁺-IE
-  network: tcp
-  port: 1270
-  server: 151.245.149.17
-  skip-cert-verify: false
+  servername: aws5-0a94.ir-learn.com
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇮🇪 | @WhiteDNS | IE15|1.3MB/s|DNSOK|GPT⁺-IE
+  network: ws
+  port: 443
+  server: aws32-6220.ir-learn.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
   xudp: true
-  servername: xmfhlpy.com
+  servername: aws32-6220.ir-learn.com
