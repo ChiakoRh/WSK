@@ -16,13 +16,43 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT238|8.5MB/s|DNSOK|GPT⁺-GB
+  name: ❓ | @WhiteDNS | OT265|9.3MB/s|DNSOK|GPT⁺-IT
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 87.82.61.16
+  server: 185.164.175.106
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT266|2.9MB/s|DNSOK|GPT⁺-US
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 104.247.222.25
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT267|1.9MB/s|DNSOK|GPT⁺-US
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.25
   tls: true
   type: vless
   udp: true
@@ -33,7 +63,9 @@ proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT238|8.5MB/s|DNSOK|GPT⁺-GB
+  - ❓ | @WhiteDNS | OT265|9.3MB/s|DNSOK|GPT⁺-IT
+  - ❓ | @WhiteDNS | OT266|2.9MB/s|DNSOK|GPT⁺-US
+  - ❓ | @WhiteDNS | OT267|1.9MB/s|DNSOK|GPT⁺-US
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

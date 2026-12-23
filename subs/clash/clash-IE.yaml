@@ -13,15 +13,35 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- alterId: '0'
+  cipher: auto
+  name: 🇮🇪 | @WhiteDNS | IE9|18.3MB/s|DNSOK|GPT⁺-IE
+  network: tcp
+  port: 11371
+  server: 151.245.149.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇮🇪 | @WhiteDNS | IE10|16.6MB/s|DNSOK|GPT⁺-IE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.245.149.18
+  type: ss
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇪🇬 | @WhiteDNS | EG8|50.0MB/s|DNSOK|GPT⁺-DE
+  name: 🇮🇪 | @WhiteDNS | IE11|16.1MB/s|DNSOK|GPT⁺-IE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 87.83.235.7
+  server: 151.245.149.16
   tls: true
   type: vless
   udp: true
@@ -29,15 +49,14 @@ proxies:
   xudp: true
   servername: cloudflare.com
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  name: 🇪🇬 | @WhiteDNS | EG9|46.6MB/s|DNSOK|GPT⁺-DE
+  name: 🇮🇪 | @WhiteDNS | IE12|3.0MB/s|DNSOK|GPT⁺-IE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 87.83.235.16
+  server: 151.245.149.7
   tls: true
   type: vless
   udp: true
@@ -46,10 +65,10 @@ proxies:
   servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇪🇬 | @WhiteDNS | EG10|37.2MB/s|DNSOK|GPT⁺-DE
+  name: 🇮🇪 | @WhiteDNS | IE13|2.5MB/s|DNSOK|GPT⁺-IE
   network: tcp
-  port: 11371
-  server: 87.83.235.15
+  port: 1270
+  server: 151.245.149.8
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -59,10 +78,10 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇪🇬 | @WhiteDNS | EG11|31.5MB/s|DNSOK|GPT⁺-DE
+  name: 🇮🇪 | @WhiteDNS | IE14|2.4MB/s|DNSOK|GPT⁺-IE
   network: tcp
   port: 1270
-  server: 87.83.235.17
+  server: 151.245.149.17
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -71,14 +90,16 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 proxy-groups:
-- name: EG-Auto
+- name: IE-Auto
   type: url-test
   proxies:
-  - 🇪🇬 | @WhiteDNS | EG8|50.0MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇬 | @WhiteDNS | EG9|46.6MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇬 | @WhiteDNS | EG10|37.2MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇬 | @WhiteDNS | EG11|31.5MB/s|DNSOK|GPT⁺-DE
+  - 🇮🇪 | @WhiteDNS | IE9|18.3MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE10|16.6MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE11|16.1MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE12|3.0MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE13|2.5MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE14|2.4MB/s|DNSOK|GPT⁺-IE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,EG-Auto
+- MATCH,IE-Auto

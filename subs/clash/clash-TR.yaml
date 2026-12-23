@@ -13,26 +13,17 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇹🇷 | @WhiteDNS | TR22|6.1MB/s|DNSOK|GPT⁺-TR
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: leviko-tr5724.shopingggg.ir
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: 🇹🇷 | @WhiteDNS | TR20|5.3MB/s|DNSOK|GPT⁺-TR
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 168.222.66.9
+  type: ss
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇷 | @WhiteDNS | TR23|5.7MB/s|DNSOK|GPT⁺-TR
+  name: 🇹🇷 | @WhiteDNS | TR21|5.3MB/s|DNSOK|GPT⁺-TR
   network: tcp
   port: 52014
   reality-opts:
@@ -45,20 +36,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇹🇷 | @WhiteDNS | TR24|5.0MB/s|DNSOK|GPT⁺-TR
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 168.222.66.9
-  type: ss
-  udp: true
 proxy-groups:
 - name: TR-Auto
   type: url-test
   proxies:
-  - 🇹🇷 | @WhiteDNS | TR22|6.1MB/s|DNSOK|GPT⁺-TR
-  - 🇹🇷 | @WhiteDNS | TR23|5.7MB/s|DNSOK|GPT⁺-TR
-  - 🇹🇷 | @WhiteDNS | TR24|5.0MB/s|DNSOK|GPT⁺-TR
+  - 🇹🇷 | @WhiteDNS | TR20|5.3MB/s|DNSOK|GPT⁺-TR
+  - 🇹🇷 | @WhiteDNS | TR21|5.3MB/s|DNSOK|GPT⁺-TR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -13,21 +13,8 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- alterId: '0'
-  cipher: auto
-  name: 🇺🇦 | @WhiteDNS | UA12|17.6MB/s|DNSOK|GPT⁺-UA
-  network: tcp
-  port: 11371
-  server: 178.94.237.6
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: 🇺🇦 | @WhiteDNS | UA13|5.7MB/s|DNSOK|GPT⁺-UA
+  name: 🇺🇦 | @WhiteDNS | UA10|6.0MB/s|DNSOK|GPT⁺-UA
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.94.237.18
@@ -35,7 +22,7 @@ proxies:
   udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇺🇦 | @WhiteDNS | UA14|5.5MB/s|DNSOK|GPT⁺-UA
+  name: 🇺🇦 | @WhiteDNS | UA11|4.6MB/s|DNSOK|GPT⁺-UA
   network: tcp
   port: 52014
   reality-opts:
@@ -52,9 +39,8 @@ proxy-groups:
 - name: UA-Auto
   type: url-test
   proxies:
-  - 🇺🇦 | @WhiteDNS | UA12|17.6MB/s|DNSOK|GPT⁺-UA
-  - 🇺🇦 | @WhiteDNS | UA13|5.7MB/s|DNSOK|GPT⁺-UA
-  - 🇺🇦 | @WhiteDNS | UA14|5.5MB/s|DNSOK|GPT⁺-UA
+  - 🇺🇦 | @WhiteDNS | UA10|6.0MB/s|DNSOK|GPT⁺-UA
+  - 🇺🇦 | @WhiteDNS | UA11|4.6MB/s|DNSOK|GPT⁺-UA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
