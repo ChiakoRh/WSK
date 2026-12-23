@@ -15,7 +15,7 @@ dns:
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇵🇭 | @WhiteDNS | PH9|2.6MB/s|DNSOK|GPT⁺-SG
+  name: 🇵🇭 | @WhiteDNS | PH9|2.4MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 11371
   server: 217.119.143.8
@@ -26,22 +26,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇵🇭 | @WhiteDNS | PH10|2.5MB/s|DNSOK|GPT⁺-SG
-  network: tcp
-  port: 1270
-  server: 217.119.143.10
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇵🇭 | @WhiteDNS | PH11|2.1MB/s|DNSOK|GPT⁺-SG
+  name: 🇵🇭 | @WhiteDNS | PH10|2.4MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 52014
   reality-opts:
@@ -54,16 +41,9 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇵🇭 | @WhiteDNS | PH12|1.6MB/s|DNSOK|GPT⁺-SG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.119.143.20
-  type: ss
-  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇵🇭 | @WhiteDNS | PH13|1.3MB/s|DNSOK|GPT⁺-SG
+  name: 🇵🇭 | @WhiteDNS | PH11|1.9MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 52014
   reality-opts:
@@ -78,7 +58,7 @@ proxies:
   servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇵🇭 | @WhiteDNS | PH14|1.2MB/s|DNSOK|GPT⁺-SG
+  name: 🇵🇭 | @WhiteDNS | PH12|1.9MB/s|DNSOK|GPT⁺-SG
   network: raw
   port: 1270
   server: 217.119.143.10
@@ -89,16 +69,36 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇭 | @WhiteDNS | PH13|1.3MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 1270
+  server: 217.119.143.10
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇵🇭 | @WhiteDNS | PH14|1.3MB/s|DNSOK|GPT⁺-SG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.119.143.20
+  type: ss
+  udp: true
 proxy-groups:
 - name: PH-Auto
   type: url-test
   proxies:
-  - 🇵🇭 | @WhiteDNS | PH9|2.6MB/s|DNSOK|GPT⁺-SG
-  - 🇵🇭 | @WhiteDNS | PH10|2.5MB/s|DNSOK|GPT⁺-SG
-  - 🇵🇭 | @WhiteDNS | PH11|2.1MB/s|DNSOK|GPT⁺-SG
-  - 🇵🇭 | @WhiteDNS | PH12|1.6MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH9|2.4MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH10|2.4MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH11|1.9MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH12|1.9MB/s|DNSOK|GPT⁺-SG
   - 🇵🇭 | @WhiteDNS | PH13|1.3MB/s|DNSOK|GPT⁺-SG
-  - 🇵🇭 | @WhiteDNS | PH14|1.2MB/s|DNSOK|GPT⁺-SG
+  - 🇵🇭 | @WhiteDNS | PH14|1.3MB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

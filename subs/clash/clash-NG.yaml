@@ -13,9 +13,23 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- cipher: aes-256-gcm
+  name: 🇳🇬 | @WhiteDNS | NG22|2.4MB/s|DNSOK|GPT⁺-NG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.57.98.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇳🇬 | @WhiteDNS | NG23|1.6MB/s|DNSOK|GPT⁺-NG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.57.98.18
+  type: ss
+  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇳🇬 | @WhiteDNS | NG20|2.9MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG24|1.6MB/s|DNSOK|GPT⁺-NG
   network: tcp
   port: 11371
   server: 31.57.98.6
@@ -26,35 +40,8 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇳🇬 | @WhiteDNS | NG21|2.3MB/s|DNSOK|GPT⁺-NG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.57.98.18
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  country: 🇮🇷IR
-  h2-opts: {}
-  http-opts: {}
-  name: 🇳🇬 | @WhiteDNS | NG22|2.3MB/s|DNSOK|GPT⁺-NG
-  network: tcp
-  port: 11371
-  server: 31.57.98.6
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇳🇬 | @WhiteDNS | NG23|1.7MB/s|DNSOK|GPT⁺-NG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.57.98.9
-  type: ss
-  udp: true
 - client-fingerprint: chrome
-  name: 🇳🇬 | @WhiteDNS | NG24|1.6MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG25|1.5MB/s|DNSOK|GPT⁺-NG
   password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
   port: 55619
   server: 152.175.12.244
@@ -64,7 +51,7 @@ proxies:
   udp: true
   network: tcp
 - client-fingerprint: chrome
-  name: 🇳🇬 | @WhiteDNS | NG25|1.4MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG26|1.4MB/s|DNSOK|GPT⁺-NG
   network: tcp
   password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
   port: 55619
@@ -77,12 +64,11 @@ proxy-groups:
 - name: NG-Auto
   type: url-test
   proxies:
-  - 🇳🇬 | @WhiteDNS | NG20|2.9MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG21|2.3MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG22|2.3MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG23|1.7MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG22|2.4MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG23|1.6MB/s|DNSOK|GPT⁺-NG
   - 🇳🇬 | @WhiteDNS | NG24|1.6MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG25|1.4MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG25|1.5MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG26|1.4MB/s|DNSOK|GPT⁺-NG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

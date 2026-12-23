@@ -13,71 +13,30 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇷🇴 | @WhiteDNS | RO28|5.5MB/s|DNSOK|GPT⁺-RO
-  password: 'null'
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: 🇷🇴 | @WhiteDNS | RO30|5.6MB/s|DNSOK|GPT⁺-RO
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.130.18
+  type: ss
+  udp: true
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇷🇴 | @WhiteDNS | RO31|5.6MB/s|DNSOK|GPT⁺-RO
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 172.111.130.16
   tls: true
-  type: http
-  username: 'null'
-- name: 🇷🇴 | @WhiteDNS | RO29|4.8MB/s|DNSOK|GPT⁺-RO
-  password: ''
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇷🇴 | @WhiteDNS | RO30|3.0MB/s|DNSOK|GPT⁺-RO
-  password: ''
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇷🇴 | @WhiteDNS | RO31|2.6MB/s|DNSOK|GPT⁺-RO
-  password: 'null'
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇷🇴 | @WhiteDNS | RO32|2.5MB/s|DNSOK|GPT⁺-RO
-  password: ''
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇷🇴 | @WhiteDNS | RO33|1.8MB/s|DNSOK|GPT⁺-RO
-  password: 'null'
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇷🇴 | @WhiteDNS | RO34|1.8MB/s|DNSOK|GPT⁺-RO
-  password: ''
-  port: 9002
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇷🇴 | @WhiteDNS | RO35|1.7MB/s|DNSOK|GPT⁺-RO
-  password: ''
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇷🇴 | @WhiteDNS | RO36|1.7MB/s|DNSOK|GPT⁺-RO
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇷🇴 | @WhiteDNS | RO32|4.8MB/s|DNSOK|GPT⁺-RO
   password: ''
   port: 9002
   server: 193.176.84.36
@@ -85,19 +44,153 @@ proxies:
   tls: true
   type: http
   username: ''
+- name: 🇷🇴 | @WhiteDNS | RO33|4.7MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- alterId: '0'
+  cipher: auto
+  name: 🇷🇴 | @WhiteDNS | RO34|4.4MB/s|DNSOK|GPT⁺-RO
+  network: tcp
+  port: 11371
+  server: 172.111.130.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- name: 🇷🇴 | @WhiteDNS | RO35|3.9MB/s|DNSOK|GPT⁺-RO
+  password: 'null'
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇷🇴 | @WhiteDNS | RO36|2.9MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇷🇴 | @WhiteDNS | RO37|2.8MB/s|DNSOK|GPT⁺-RO
+  password: 'null'
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇷🇴 | @WhiteDNS | RO38|2.7MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇷🇴 | @WhiteDNS | RO39|2.7MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇷🇴 | @WhiteDNS | RO40|2.5MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇷🇴 | @WhiteDNS | RO41|1.6MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇷🇴 | @WhiteDNS | RO42|1.6MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇷🇴 | @WhiteDNS | RO43|1.6MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇷🇴 | @WhiteDNS | RO44|1.4MB/s|DNSOK|GPT⁺-RO
+  password: 'null'
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇷🇴 | @WhiteDNS | RO45|1.4MB/s|DNSOK|GPT⁺-RO
+  password: ''
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇷🇴 | @WhiteDNS | RO46|1.3MB/s|DNSOK|GPT⁺-RO
+  password: 'null'
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇷🇴 | @WhiteDNS | RO47|1.3MB/s|DNSOK|GPT⁺-RO
+  password: 'null'
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 proxy-groups:
 - name: RO-Auto
   type: url-test
   proxies:
-  - 🇷🇴 | @WhiteDNS | RO28|5.5MB/s|DNSOK|GPT⁺-RO
-  - 🇷🇴 | @WhiteDNS | RO29|4.8MB/s|DNSOK|GPT⁺-RO
-  - 🇷🇴 | @WhiteDNS | RO30|3.0MB/s|DNSOK|GPT⁺-RO
-  - 🇷🇴 | @WhiteDNS | RO31|2.6MB/s|DNSOK|GPT⁺-RO
-  - 🇷🇴 | @WhiteDNS | RO32|2.5MB/s|DNSOK|GPT⁺-RO
-  - 🇷🇴 | @WhiteDNS | RO33|1.8MB/s|DNSOK|GPT⁺-RO
-  - 🇷🇴 | @WhiteDNS | RO34|1.8MB/s|DNSOK|GPT⁺-RO
-  - 🇷🇴 | @WhiteDNS | RO35|1.7MB/s|DNSOK|GPT⁺-RO
-  - 🇷🇴 | @WhiteDNS | RO36|1.7MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO30|5.6MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO31|5.6MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO32|4.8MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO33|4.7MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO34|4.4MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO35|3.9MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO36|2.9MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO37|2.8MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO38|2.7MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO39|2.7MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO40|2.5MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO41|1.6MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO42|1.6MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO43|1.6MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO44|1.4MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO45|1.4MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO46|1.3MB/s|DNSOK|GPT⁺-RO
+  - 🇷🇴 | @WhiteDNS | RO47|1.3MB/s|DNSOK|GPT⁺-RO
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -16,7 +16,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇧🇬 | @WhiteDNS | BG18|24.4MB/s|DNSOK|GPT⁺-BG
+  name: 🇧🇬 | @WhiteDNS | BG18|5.8MB/s|DNSOK|GPT⁺-BG
   network: tcp
   port: 52014
   reality-opts:
@@ -31,20 +31,7 @@ proxies:
   servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇧🇬 | @WhiteDNS | BG19|23.1MB/s|DNSOK|GPT⁺-BG
-  network: tcp
-  port: 11371
-  server: 82.22.99.6
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇧🇬 | @WhiteDNS | BG20|19.0MB/s|DNSOK|GPT⁺-BG
+  name: 🇧🇬 | @WhiteDNS | BG19|1.7MB/s|DNSOK|GPT⁺-BG
   network: tcp
   port: 1270
   server: 82.22.99.8
@@ -55,21 +42,12 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇧🇬 | @WhiteDNS | BG21|15.8MB/s|DNSOK|GPT⁺-BG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.22.99.9
-  type: ss
-  udp: true
 proxy-groups:
 - name: BG-Auto
   type: url-test
   proxies:
-  - 🇧🇬 | @WhiteDNS | BG18|24.4MB/s|DNSOK|GPT⁺-BG
-  - 🇧🇬 | @WhiteDNS | BG19|23.1MB/s|DNSOK|GPT⁺-BG
-  - 🇧🇬 | @WhiteDNS | BG20|19.0MB/s|DNSOK|GPT⁺-BG
-  - 🇧🇬 | @WhiteDNS | BG21|15.8MB/s|DNSOK|GPT⁺-BG
+  - 🇧🇬 | @WhiteDNS | BG18|5.8MB/s|DNSOK|GPT⁺-BG
+  - 🇧🇬 | @WhiteDNS | BG19|1.7MB/s|DNSOK|GPT⁺-BG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -1,22 +1,7 @@
 proxies:
-- name: 🇵🇱 | @WhiteDNS | PL54|6.2MB/s|DNSOK|GPT⁺-PL
-  password: ''
-  port: 443
-  server: 37.120.156.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- cipher: aes-256-gcm
-  name: 🇵🇱 | @WhiteDNS | PL55|6.0MB/s|DNSOK|GPT⁺-PL
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.95.224.18
-  type: ss
-  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇵🇱 | @WhiteDNS | PL56|6.0MB/s|DNSOK|GPT⁺-PL
+  name: 🇵🇱 | @WhiteDNS | PL56|5.8MB/s|DNSOK|GPT⁺-PL
   network: tcp
   port: 11371
   server: 178.95.224.15
@@ -27,23 +12,34 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- client-fingerprint: chrome
-  name: 🇵🇱 | @WhiteDNS | PL57|1.7MB/s|DNSOK|GPT⁺-PL
-  network: tcp
-  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+- cipher: aes-256-gcm
+  name: 🇵🇱 | @WhiteDNS | PL57|5.4MB/s|DNSOK|GPT⁺-PL
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.95.224.18
+  type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇵🇱 | @WhiteDNS | PL58|1.3MB/s|DNSOK|GPT⁺-PL
-  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
-  port: 55619
-  server: 152.175.12.244
+- name: 🇵🇱 | @WhiteDNS | PL58|4.1MB/s|DNSOK|GPT⁺-PL
+  password: ''
+  port: 443
+  server: 37.120.156.18
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
+  tls: true
+  type: http
+  username: ''
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇵🇱 | @WhiteDNS | PL59|2.4MB/s|DNSOK|GPT⁺-PL
   network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.95.224.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
