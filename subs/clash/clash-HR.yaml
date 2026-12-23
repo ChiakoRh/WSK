@@ -15,10 +15,10 @@ dns:
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇮🇪 | @WhiteDNS | IE9|4.2MB/s|DNSOK|GPT⁺-IE
+  name: 🇭🇷 | @WhiteDNS | HR10|5.8MB/s|DNSOK|GPT⁺-HR
   network: tcp
   port: 1270
-  server: 151.245.149.8
+  server: 82.47.142.17
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -26,38 +26,36 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇭🇷 | @WhiteDNS | HR11|5.8MB/s|DNSOK|GPT⁺-HR
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.142.18
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  name: 🇮🇪 | @WhiteDNS | IE10|2.7MB/s|DNSOK|GPT⁺-IE
+  name: 🇭🇷 | @WhiteDNS | HR12|2.4MB/s|DNSOK|GPT⁺-HR
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.245.149.7
+  server: 82.47.142.16
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- name: 🇮🇪 | @WhiteDNS | IE11|1.4MB/s|DNSOK|GPT⁺-IE
-  network: tcp
-  port: 80
-  server: 18.201.214.56
-  type: vless
-  udp: true
-  uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
-  xudp: true
 proxy-groups:
-- name: IE-Auto
+- name: HR-Auto
   type: url-test
   proxies:
-  - 🇮🇪 | @WhiteDNS | IE9|4.2MB/s|DNSOK|GPT⁺-IE
-  - 🇮🇪 | @WhiteDNS | IE10|2.7MB/s|DNSOK|GPT⁺-IE
-  - 🇮🇪 | @WhiteDNS | IE11|1.4MB/s|DNSOK|GPT⁺-IE
+  - 🇭🇷 | @WhiteDNS | HR10|5.8MB/s|DNSOK|GPT⁺-HR
+  - 🇭🇷 | @WhiteDNS | HR11|5.8MB/s|DNSOK|GPT⁺-HR
+  - 🇭🇷 | @WhiteDNS | HR12|2.4MB/s|DNSOK|GPT⁺-HR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,IE-Auto
+- MATCH,HR-Auto

@@ -13,15 +13,16 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT262|14.5MB/s|DNSOK|GPT⁺-NL
+  name: ❓ | @WhiteDNS | OT238|8.5MB/s|DNSOK|GPT⁺-GB
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.23.165.16
+  server: 87.82.61.16
   tls: true
   type: vless
   udp: true
@@ -32,7 +33,7 @@ proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT262|14.5MB/s|DNSOK|GPT⁺-NL
+  - ❓ | @WhiteDNS | OT238|8.5MB/s|DNSOK|GPT⁺-GB
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -14,17 +14,28 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇧🇷 | @WhiteDNS | BR9|1.8MB/s|DNSOK|GPT⁺-BR
+  name: 🇧🇷 | @WhiteDNS | BR9|2.4MB/s|DNSOK|GPT⁺-BR
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.245.115.18
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: 🇧🇷 | @WhiteDNS | BR10|1.3MB/s|DNSOK|GPT⁺-BR
+  network: tcp
+  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 proxy-groups:
 - name: BR-Auto
   type: url-test
   proxies:
-  - 🇧🇷 | @WhiteDNS | BR9|1.8MB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR9|2.4MB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR10|1.3MB/s|DNSOK|GPT⁺-BR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -14,7 +14,14 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇦🇺 | @WhiteDNS | AU23|2.0MB/s|DNSOK|GPT⁺-AU
+  name: 🇦🇺 | @WhiteDNS | AU24|2.1MB/s|DNSOK|GPT⁺-AU
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.18.209
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇦🇺 | @WhiteDNS | AU25|2.0MB/s|DNSOK|GPT⁺-AU
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.18.9
@@ -25,7 +32,7 @@ proxies:
   country: 🇩🇰DK
   h2-opts: {}
   http-opts: {}
-  name: 🇦🇺 | @WhiteDNS | AU24|1.7MB/s|DNSOK|GPT⁺-AU
+  name: 🇦🇺 | @WhiteDNS | AU26|1.7MB/s|DNSOK|GPT⁺-AU
   network: tcp
   port: 1270
   server: 158.173.18.8
@@ -33,62 +40,49 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  country: 🇩🇰DK
-  h2-opts: {}
-  http-opts: {}
-  name: 🇦🇺 | @WhiteDNS | AU25|1.7MB/s|DNSOK|GPT⁺-AU
-  network: tcp
-  port: 1270
-  server: 158.173.18.208
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: '0'
-  cipher: auto
-  name: 🇦🇺 | @WhiteDNS | AU26|1.3MB/s|DNSOK|GPT⁺-AU
-  network: tcp
-  port: 1270
-  server: 158.173.18.208
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇦🇺 | @WhiteDNS | AU27|1.3MB/s|DNSOK|GPT⁺-AU
-  network: tcp
-  port: 1270
-  server: 158.173.18.8
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇦🇺 | @WhiteDNS | AU28|623KB/s|DNSOK|GPT⁺-AU
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.18.209
+- cipher: chacha20-ietf-poly1305
+  name: 🇦🇺 | @WhiteDNS | AU27|1.7MB/s|DNSOK|GPT⁺-AU
+  password: roRRseM8LN8EA9c6z2yWji
+  port: 18173
+  server: 13.211.199.210
   type: ss
   udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇦🇺 | @WhiteDNS | AU28|1.6MB/s|DNSOK|GPT⁺-AU
+  network: tcp
+  port: 1270
+  server: 158.173.18.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇦🇺 | @WhiteDNS | AU29|1.6MB/s|DNSOK|GPT⁺-AU
+  network: tcp
+  port: 1270
+  server: 158.173.18.208
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AU-Auto
   type: url-test
   proxies:
-  - 🇦🇺 | @WhiteDNS | AU23|2.0MB/s|DNSOK|GPT⁺-AU
-  - 🇦🇺 | @WhiteDNS | AU24|1.7MB/s|DNSOK|GPT⁺-AU
-  - 🇦🇺 | @WhiteDNS | AU25|1.7MB/s|DNSOK|GPT⁺-AU
-  - 🇦🇺 | @WhiteDNS | AU26|1.3MB/s|DNSOK|GPT⁺-AU
-  - 🇦🇺 | @WhiteDNS | AU27|1.3MB/s|DNSOK|GPT⁺-AU
-  - 🇦🇺 | @WhiteDNS | AU28|623KB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU24|2.1MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU25|2.0MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU26|1.7MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU27|1.7MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU28|1.6MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU29|1.6MB/s|DNSOK|GPT⁺-AU
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

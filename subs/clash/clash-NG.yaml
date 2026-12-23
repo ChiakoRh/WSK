@@ -14,22 +14,28 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇳🇬 | @WhiteDNS | NG22|2.4MB/s|DNSOK|GPT⁺-NG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.57.98.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇳🇬 | @WhiteDNS | NG23|1.6MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG12|2.6MB/s|DNSOK|GPT⁺-NG
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 31.57.98.18
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  country: 🇮🇷IR
+  h2-opts: {}
+  http-opts: {}
+  name: 🇳🇬 | @WhiteDNS | NG13|2.6MB/s|DNSOK|GPT⁺-NG
+  network: tcp
+  port: 11371
+  server: 31.57.98.6
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: '0'
   cipher: auto
-  name: 🇳🇬 | @WhiteDNS | NG24|1.6MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG14|2.5MB/s|DNSOK|GPT⁺-NG
   network: tcp
   port: 11371
   server: 31.57.98.6
@@ -41,7 +47,8 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 - client-fingerprint: chrome
-  name: 🇳🇬 | @WhiteDNS | NG25|1.5MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG15|1.6MB/s|DNSOK|GPT⁺-NG
+  network: tcp
   password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
   port: 55619
   server: 152.175.12.244
@@ -49,10 +56,15 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-  network: tcp
+- cipher: aes-256-gcm
+  name: 🇳🇬 | @WhiteDNS | NG16|1.6MB/s|DNSOK|GPT⁺-NG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.57.98.9
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  name: 🇳🇬 | @WhiteDNS | NG26|1.4MB/s|DNSOK|GPT⁺-NG
-  network: tcp
+  name: 🇳🇬 | @WhiteDNS | NG17|1.4MB/s|DNSOK|GPT⁺-NG
   password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
   port: 55619
   server: 152.175.12.244
@@ -60,15 +72,17 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
+  network: tcp
 proxy-groups:
 - name: NG-Auto
   type: url-test
   proxies:
-  - 🇳🇬 | @WhiteDNS | NG22|2.4MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG23|1.6MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG24|1.6MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG25|1.5MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG26|1.4MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG12|2.6MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG13|2.6MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG14|2.5MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG15|1.6MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG16|1.6MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG17|1.4MB/s|DNSOK|GPT⁺-NG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
