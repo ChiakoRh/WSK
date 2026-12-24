@@ -14,25 +14,25 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇲🇾 | @WhiteDNS | MY12|2.3MB/s|DNSOK|GPT⁺-MY
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.244.14.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇲🇾 | @WhiteDNS | MY13|1.3MB/s|DNSOK|GPT⁺-MY
+  name: 🇲🇾 | @WhiteDNS | MY10|1.7MB/s|DNSOK|GPT⁺-MY
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.244.14.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇲🇾 | @WhiteDNS | MY11|1.3MB/s|DNSOK|GPT⁺-MY
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.244.14.18
   type: ss
   udp: true
 proxy-groups:
 - name: MY-Auto
   type: url-test
   proxies:
-  - 🇲🇾 | @WhiteDNS | MY12|2.3MB/s|DNSOK|GPT⁺-MY
-  - 🇲🇾 | @WhiteDNS | MY13|1.3MB/s|DNSOK|GPT⁺-MY
+  - 🇲🇾 | @WhiteDNS | MY10|1.7MB/s|DNSOK|GPT⁺-MY
+  - 🇲🇾 | @WhiteDNS | MY11|1.3MB/s|DNSOK|GPT⁺-MY
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -13,34 +13,68 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: ❓ | @WhiteDNS | OT297|1.3MB/s|DNSOK|GPT⁺
-  password: test123
-  port: 1080
-  server: 104.168.249.36
-  skip-cert-verify: true
-  type: socks5
-  username: test123
-- name: ❓ | @WhiteDNS | OT298|1.2MB/s|DNSOK|GPT⁺-KR
-  network: ws
-  port: 25555
-  server: 152.69.226.63
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT276|8.4MB/s|DNSOK|GPT⁺-FR
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.92.58.25
+  tls: true
   type: vless
   udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: ❓ | @WhiteDNS | OT277|2.2MB/s|DNSOK|GPT⁺-GB
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.201.129
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: ❓ | @WhiteDNS | OT278|2.0MB/s|DNSOK|GPT⁺
+  network: ws
+  port: 80
+  server: 152.67.8.205
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
   ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/70.0.3538.110 Safari/537.36
+    headers: {}
     path: /
   xudp: true
-  servername: 152.69.226.63
+  servername: 🇮🇳in-152.67.8.205-0282 | 3.796mb
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT279|1.3MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.148.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT297|1.3MB/s|DNSOK|GPT⁺
-  - ❓ | @WhiteDNS | OT298|1.2MB/s|DNSOK|GPT⁺-KR
+  - ❓ | @WhiteDNS | OT276|8.4MB/s|DNSOK|GPT⁺-FR
+  - ❓ | @WhiteDNS | OT277|2.2MB/s|DNSOK|GPT⁺-GB
+  - ❓ | @WhiteDNS | OT278|2.0MB/s|DNSOK|GPT⁺
+  - ❓ | @WhiteDNS | OT279|1.3MB/s|DNSOK|GPT⁺-JP
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
