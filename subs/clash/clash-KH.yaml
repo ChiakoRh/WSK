@@ -13,16 +13,9 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇰🇭 | @WhiteDNS | KH6|2.5MB/s|DNSOK|GPT⁺-SG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 164.37.216.18
-  type: ss
-  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇰🇭 | @WhiteDNS | KH7|2.5MB/s|DNSOK|GPT⁺-SG
+  name: 🇰🇭 | @WhiteDNS | KH5|2.7MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 52014
   reality-opts:
@@ -35,9 +28,24 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇭 | @WhiteDNS | KH6|2.2MB/s|DNSOK|GPT⁺-SG
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 164.37.216.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇰🇭 | @WhiteDNS | KH8|2.5MB/s|DNSOK|GPT⁺-SG
+  name: 🇰🇭 | @WhiteDNS | KH7|2.1MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 1270
   server: 164.37.216.17
@@ -48,13 +56,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇰🇭 | @WhiteDNS | KH8|1.9MB/s|DNSOK|GPT⁺-SG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 164.37.216.18
+  type: ss
+  udp: true
 proxy-groups:
 - name: KH-Auto
   type: url-test
   proxies:
-  - 🇰🇭 | @WhiteDNS | KH6|2.5MB/s|DNSOK|GPT⁺-SG
-  - 🇰🇭 | @WhiteDNS | KH7|2.5MB/s|DNSOK|GPT⁺-SG
-  - 🇰🇭 | @WhiteDNS | KH8|2.5MB/s|DNSOK|GPT⁺-SG
+  - 🇰🇭 | @WhiteDNS | KH5|2.7MB/s|DNSOK|GPT⁺-SG
+  - 🇰🇭 | @WhiteDNS | KH6|2.2MB/s|DNSOK|GPT⁺-SG
+  - 🇰🇭 | @WhiteDNS | KH7|2.1MB/s|DNSOK|GPT⁺-SG
+  - 🇰🇭 | @WhiteDNS | KH8|1.9MB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -13,20 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇻🇳 | @WhiteDNS | VN12|2.2MB/s|DNSOK|GPT⁺-VN
-  network: tcp
-  port: 2086
-  server: 150.95.109.109
-  type: vless
+- cipher: aes-256-gcm
+  name: 🇹🇲 | @WhiteDNS | TM5|27.8MB/s|DNSOK|GPT⁺-DE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 212.60.154.18
+  type: ss
   udp: true
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  xudp: true
 proxy-groups:
-- name: VN-Auto
+- name: TM-Auto
   type: url-test
   proxies:
-  - 🇻🇳 | @WhiteDNS | VN12|2.2MB/s|DNSOK|GPT⁺-VN
+  - 🇹🇲 | @WhiteDNS | TM5|27.8MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,VN-Auto
+- MATCH,TM-Auto

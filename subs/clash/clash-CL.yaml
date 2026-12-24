@@ -14,21 +14,21 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇲🇩 | @WhiteDNS | MD8|25.1MB/s|DNSOK|GPT⁺-DE
+  name: 🇨🇱 | @WhiteDNS | CL4|1.8MB/s|DNSOK|GPT⁺-CL
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.196.82
+  server: 207.210.103.18
   type: ss
   udp: true
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇲🇩 | @WhiteDNS | MD9|5.7MB/s|DNSOK|GPT⁺-DE
+  name: 🇨🇱 | @WhiteDNS | CL5|1.4MB/s|DNSOK|GPT⁺-CL
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 158.173.196.80
+  server: 207.210.103.16
   tls: true
   type: vless
   udp: true
@@ -36,12 +36,12 @@ proxies:
   xudp: true
   servername: cloudflare.com
 proxy-groups:
-- name: MD-Auto
+- name: CL-Auto
   type: url-test
   proxies:
-  - 🇲🇩 | @WhiteDNS | MD8|25.1MB/s|DNSOK|GPT⁺-DE
-  - 🇲🇩 | @WhiteDNS | MD9|5.7MB/s|DNSOK|GPT⁺-DE
+  - 🇨🇱 | @WhiteDNS | CL4|1.8MB/s|DNSOK|GPT⁺-CL
+  - 🇨🇱 | @WhiteDNS | CL5|1.4MB/s|DNSOK|GPT⁺-CL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,MD-Auto
+- MATCH,CL-Auto
