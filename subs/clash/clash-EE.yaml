@@ -15,7 +15,7 @@ dns:
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇪🇪 | @WhiteDNS | EE22|51.7MB/s|DNSOK|GPT⁺-DE
+  name: 🇪🇪 | @WhiteDNS | EE22|48.0MB/s|DNSOK|GPT⁺-DE
   network: raw
   port: 52014
   reality-opts:
@@ -31,7 +31,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇪🇪 | @WhiteDNS | EE23|48.0MB/s|DNSOK|GPT⁺-DE
+  name: 🇪🇪 | @WhiteDNS | EE23|44.0MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
@@ -47,7 +47,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇪🇪 | @WhiteDNS | EE24|47.1MB/s|DNSOK|GPT⁺-DE
+  name: 🇪🇪 | @WhiteDNS | EE24|21.9MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
@@ -60,23 +60,9 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇪🇪 | @WhiteDNS | EE25|38.2MB/s|DNSOK|GPT⁺-DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-ee6815.shopingggg.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇪🇪 | @WhiteDNS | EE26|29.8MB/s|DNSOK|GPT⁺-DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.197.9
-  type: ss
-  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇪🇪 | @WhiteDNS | EE27|6.2MB/s|DNSOK|GPT⁺-DE
+  name: 🇪🇪 | @WhiteDNS | EE25|19.7MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 1270
   server: 158.173.197.8
@@ -87,16 +73,44 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇪🇪 | @WhiteDNS | EE26|4.2MB/s|DNSOK|GPT⁺-DE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-ee6815.shopingggg.ir
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇪🇪 | @WhiteDNS | EE27|2.5MB/s|DNSOK|GPT⁺-DE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.197.9
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  country: 🇩🇰DK
+  h2-opts: {}
+  http-opts: {}
+  name: 🇪🇪 | @WhiteDNS | EE28|1.9MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 1270
+  server: 158.173.197.8
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: EE-Auto
   type: url-test
   proxies:
-  - 🇪🇪 | @WhiteDNS | EE22|51.7MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇪 | @WhiteDNS | EE23|48.0MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇪 | @WhiteDNS | EE24|47.1MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇪 | @WhiteDNS | EE25|38.2MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇪 | @WhiteDNS | EE26|29.8MB/s|DNSOK|GPT⁺-DE
-  - 🇪🇪 | @WhiteDNS | EE27|6.2MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇪 | @WhiteDNS | EE22|48.0MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇪 | @WhiteDNS | EE23|44.0MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇪 | @WhiteDNS | EE24|21.9MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇪 | @WhiteDNS | EE25|19.7MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇪 | @WhiteDNS | EE26|4.2MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇪 | @WhiteDNS | EE27|2.5MB/s|DNSOK|GPT⁺-DE
+  - 🇪🇪 | @WhiteDNS | EE28|1.9MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
