@@ -13,9 +13,49 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇮🇪 | @WhiteDNS | IE10|13.9MB/s|DNSOK|GPT⁺-IE
+  network: ws
+  port: 443
+  server: aws32-6220.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.76 Safari/537.36
+    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
+  xudp: true
+  servername: aws32-6220.ir-learn.com
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇮🇪 | @WhiteDNS | IE11|6.2MB/s|DNSOK|GPT⁺-IE
+  network: ws
+  port: 443
+  server: 99.80.253.204
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/54.0.2840.99 Safari/537.36
+    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
+  xudp: true
+  servername: aws59-8a46.ir-learn.com
 - alterId: '0'
   cipher: auto
-  name: 🇮🇪 | @WhiteDNS | IE11|5.9MB/s|DNSOK|GPT⁺-IE
+  name: 🇮🇪 | @WhiteDNS | IE12|6.0MB/s|DNSOK|GPT⁺-IE
   network: tcp
   port: 1270
   server: 151.245.149.8
@@ -27,25 +67,8 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 - client-fingerprint: chrome
-  name: 🇮🇪 | @WhiteDNS | IE12|5.2MB/s|DNSOK|GPT⁺-IE
-  network: ws
-  port: 443
-  server: 99.80.253.204
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
-  xudp: true
-  servername: aws59-8a46.ir-learn.com
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇮🇪 | @WhiteDNS | IE13|4.2MB/s|DNSOK|GPT⁺-IE
+  name: 🇮🇪 | @WhiteDNS | IE13|5.9MB/s|DNSOK|GPT⁺-IE
   network: tcp
   port: 52014
   reality-opts:
@@ -58,55 +81,14 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇮🇪 | @WhiteDNS | IE14|3.5MB/s|DNSOK|GPT⁺-IE
-  network: ws
-  port: 443
-  server: aws5-0a94.ir-learn.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 09bd1111-3003-4570-aae3-4f1f09921bd4
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.63 Safari/537.36
-    path: /Cpanel/Api/Logs/key=azlzwffsssgzk7gc2my9jaqb3vptaisnbitftlakqk5lr0kdfzsf6u8dn9p9wsoh
-  xudp: true
-  servername: aws5-0a94.ir-learn.com
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇮🇪 | @WhiteDNS | IE15|1.3MB/s|DNSOK|GPT⁺-IE
-  network: ws
-  port: 443
-  server: aws32-6220.ir-learn.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
-  xudp: true
-  servername: aws32-6220.ir-learn.com
 proxy-groups:
 - name: IE-Auto
   type: url-test
   proxies:
-  - 🇮🇪 | @WhiteDNS | IE11|5.9MB/s|DNSOK|GPT⁺-IE
-  - 🇮🇪 | @WhiteDNS | IE12|5.2MB/s|DNSOK|GPT⁺-IE
-  - 🇮🇪 | @WhiteDNS | IE13|4.2MB/s|DNSOK|GPT⁺-IE
-  - 🇮🇪 | @WhiteDNS | IE14|3.5MB/s|DNSOK|GPT⁺-IE
-  - 🇮🇪 | @WhiteDNS | IE15|1.3MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE10|13.9MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE11|6.2MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE12|6.0MB/s|DNSOK|GPT⁺-IE
+  - 🇮🇪 | @WhiteDNS | IE13|5.9MB/s|DNSOK|GPT⁺-IE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

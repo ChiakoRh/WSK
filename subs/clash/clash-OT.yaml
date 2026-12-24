@@ -13,72 +13,63 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: ❓ | @WhiteDNS | OT247|18.8MB/s|DNSOK|GPT⁺-AT
+  network: xhttp
+  port: 443
+  server: web.vladivostok.help
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb89fb81-3038-407d-b0f1-8ec3840dc489
+  xhttp-opts:
+    host: web.vladivostok.help
+    mode: auto
+    path: /xhttppath/
+  xudp: true
+  servername: web.vladivostok.help
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT248|2.4MB/s|DNSOK|GPT⁺-US
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.52
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT297|20.6MB/s|DNSOK|GPT⁺-BE
+  name: ❓ | @WhiteDNS | OT249|2.1MB/s|DNSOK|GPT⁺-CA
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.224
+  server: 178.93.212.88
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT298|7.8MB/s|DNSOK|GPT⁺-NL
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 95.155.131.160
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT299|2.0MB/s|DNSOK|GPT⁺-US
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.201.34
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- alterId: '0'
-  cipher: auto
-  name: ❓ | @WhiteDNS | OT300|985KB/s|DNSOK|GPT⁺-TW
-  network: raw
-  port: 21034
-  server: dog-tw.kunlun01dns.com
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  xudp: true
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT297|20.6MB/s|DNSOK|GPT⁺-BE
-  - ❓ | @WhiteDNS | OT298|7.8MB/s|DNSOK|GPT⁺-NL
-  - ❓ | @WhiteDNS | OT299|2.0MB/s|DNSOK|GPT⁺-US
-  - ❓ | @WhiteDNS | OT300|985KB/s|DNSOK|GPT⁺-TW
+  - ❓ | @WhiteDNS | OT247|18.8MB/s|DNSOK|GPT⁺-AT
+  - ❓ | @WhiteDNS | OT248|2.4MB/s|DNSOK|GPT⁺-US
+  - ❓ | @WhiteDNS | OT249|2.1MB/s|DNSOK|GPT⁺-CA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

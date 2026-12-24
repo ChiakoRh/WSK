@@ -16,39 +16,25 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇭🇺 | @WhiteDNS | HU6|31.5MB/s|DNSOK|GPT⁺-HU
+  name: 🇦🇷 | @WhiteDNS | AR8|1.2MB/s|DNSOK|GPT⁺-AR
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 87.229.35.16
+  server: 89.40.166.7
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- alterId: '0'
-  cipher: auto
-  name: 🇭🇺 | @WhiteDNS | HU7|6.3MB/s|DNSOK|GPT⁺-HU
-  network: tcp
-  port: 1270
-  server: 87.229.35.17
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 proxy-groups:
-- name: HU-Auto
+- name: AR-Auto
   type: url-test
   proxies:
-  - 🇭🇺 | @WhiteDNS | HU6|31.5MB/s|DNSOK|GPT⁺-HU
-  - 🇭🇺 | @WhiteDNS | HU7|6.3MB/s|DNSOK|GPT⁺-HU
+  - 🇦🇷 | @WhiteDNS | AR8|1.2MB/s|DNSOK|GPT⁺-AR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,HU-Auto
+- MATCH,AR-Auto

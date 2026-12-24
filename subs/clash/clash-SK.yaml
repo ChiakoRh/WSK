@@ -14,7 +14,7 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇸🇰 | @WhiteDNS | SK7|24.8MB/s|DNSOK|GPT⁺-SK
+  name: 🇸🇰 | @WhiteDNS | SK7|25.4MB/s|DNSOK|GPT⁺-SK
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.83.150.18
@@ -23,7 +23,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇸🇰 | @WhiteDNS | SK8|24.1MB/s|DNSOK|GPT⁺-SK
+  name: 🇸🇰 | @WhiteDNS | SK8|6.1MB/s|DNSOK|GPT⁺-SK
   network: tcp
   port: 52014
   reality-opts:
@@ -36,29 +36,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇰 | @WhiteDNS | SK9|22.8MB/s|DNSOK|GPT⁺-SK
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.150.16
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 proxy-groups:
 - name: SK-Auto
   type: url-test
   proxies:
-  - 🇸🇰 | @WhiteDNS | SK7|24.8MB/s|DNSOK|GPT⁺-SK
-  - 🇸🇰 | @WhiteDNS | SK8|24.1MB/s|DNSOK|GPT⁺-SK
-  - 🇸🇰 | @WhiteDNS | SK9|22.8MB/s|DNSOK|GPT⁺-SK
+  - 🇸🇰 | @WhiteDNS | SK7|25.4MB/s|DNSOK|GPT⁺-SK
+  - 🇸🇰 | @WhiteDNS | SK8|6.1MB/s|DNSOK|GPT⁺-SK
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
