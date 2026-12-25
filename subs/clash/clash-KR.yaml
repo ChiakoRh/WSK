@@ -13,21 +13,121 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- cipher: aes-256-gcm
+  name: 🇰🇷 | @WhiteDNS | KR54|2.1MB/s|DNSOK|GPT⁺-KR
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.34.105
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇰🇷 | @WhiteDNS | KR55|2.1MB/s|DNSOK|GPT⁺-KR
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.54.56
+  type: ss
+  udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇰🇷 | @WhiteDNS | KR56|1.9MB/s|DNSOK|GPT⁺
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers: {}
+    path: /cctv13.m3u8
+  xudp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇰🇷 | @WhiteDNS | KR62|1.8MB/s|DNSOK|GPT⁺-KR
+  name: 🇰🇷 | @WhiteDNS | KR57|1.8MB/s|DNSOK|GPT⁺-KR
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 158.247.239.153
+  server: 141.164.37.134
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇰🇷 | @WhiteDNS | KR58|1.8MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
+    short-id: ad9e6079
+  server: 8.220.198.29
+  tls: true
+  type: vless
+  udp: true
+  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
+  xudp: true
+  servername: www.cloudflare.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇰🇷 | @WhiteDNS | KR59|1.8MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 141.164.54.56
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇰🇷 | @WhiteDNS | KR60|1.8MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 1270
+  server: 158.247.225.206
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇰🇷 | @WhiteDNS | KR61|1.8MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 1270
+  server: 141.164.37.134
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇰🇷 | @WhiteDNS | KR62|1.7MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: 🇰🇷 | @WhiteDNS | KR63|1.7MB/s|DNSOK|GPT⁺-KR
@@ -43,12 +143,28 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- alterId: '0'
-  cipher: auto
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
   name: 🇰🇷 | @WhiteDNS | KR64|1.7MB/s|DNSOK|GPT⁺-KR
   network: tcp
-  port: 1270
-  server: 158.247.225.206
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 141.164.34.105
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇰🇷 | @WhiteDNS | KR65|1.7MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 11371
+  server: 141.164.54.56
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -56,41 +172,94 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇰🇷 | @WhiteDNS | KR66|1.6MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 158.247.239.153
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇰🇷 | @WhiteDNS | KR67|1.3MB/s|DNSOK|GPT⁺-KR
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  type: vless
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    headers:
+      Host: 152.69.226.63
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.76 Safari/537.36
+    path: /
+  xudp: true
 - cipher: aes-256-cfb
-  name: 🇰🇷 | @WhiteDNS | KR65|1.6MB/s|DNSOK|GPT⁺-KR
+  name: 🇰🇷 | @WhiteDNS | KR68|1.3MB/s|DNSOK|GPT⁺-KR
   password: 1234!@#$
   port: 1774
   server: 49.254.204.133
   type: ss
   udp: true
-- cipher: aes-256-cfb
-  name: 🇰🇷 | @WhiteDNS | KR66|1.6MB/s|DNSOK|GPT⁺-KR
-  password: 1234!@#$
-  port: 1774
-  server: 49.254.204.134
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: '0'
+- alterId: 0
   cipher: auto
-  http-opts:
-    headers: {}
-    path:
-    - /
-  name: 🇰🇷 | @WhiteDNS | KR67|1.4MB/s|DNSOK|GPT⁺-KR
-  network: http
+  name: 🇰🇷 | @WhiteDNS | KR69|1.3MB/s|DNSOK|GPT⁺-KR
+  network: ws
   port: 80
-  server: 217.142.138.61
+  server: 132.145.80.230
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
   xudp: true
+  servername: 132.145.80.230
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 | @WhiteDNS | KR70|1.2MB/s|DNSOK|GPT⁺-KR
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 'null'
+    path: /cctv13.m3u8
+  xudp: true
+  servername: 'null'
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇰🇷 | @WhiteDNS | KR68|1.2MB/s|DNSOK|GPT⁺-KR
+  name: 🇰🇷 | @WhiteDNS | KR71|1.1MB/s|DNSOK|GPT⁺-KR
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 141.164.34.105
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: adfstat.yandex.ru
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇰🇷 | @WhiteDNS | KR72|1.0MB/s|DNSOK|GPT⁺-KR
   network: tcp
   port: 52014
   reality-opts:
@@ -103,9 +272,31 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- name: 🇰🇷 | @WhiteDNS | KR73|1.0MB/s|DNSOK|GPT⁺-KR
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  type: vless
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
+        (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /
+  xudp: true
+  servername: 152.69.226.63
+- cipher: aes-256-gcm
+  name: 🇰🇷 | @WhiteDNS | KR74|983KB/s|DNSOK|GPT⁺-KR
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.37.134
+  type: ss
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇰🇷 | @WhiteDNS | KR69|1.1MB/s|DNSOK|GPT⁺-KR
+  name: 🇰🇷 | @WhiteDNS | KR75|815KB/s|DNSOK|GPT⁺-KR
   network: tcp
   port: 52014
   reality-opts:
@@ -118,65 +309,32 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇰🇷 | @WhiteDNS | KR70|1.0MB/s|DNSOK|GPT⁺-KR
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
-    short-id: ad9e6079
-  server: 8.220.198.29
-  tls: true
-  type: vless
-  udp: true
-  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
-  xudp: true
-  servername: www.cloudflare.com
-- name: 🇰🇷 | @WhiteDNS | KR71|1.0MB/s|DNSOK|GPT⁺-KR
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  type: vless
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /
-  xudp: true
-  servername: 152.69.226.63
-- name: 🇰🇷 | @WhiteDNS | KR72|605KB/s|DNSOK|GPT⁺-KR
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  type: vless
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    headers:
-      Host: 152.69.226.63
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /
-  xudp: true
 proxy-groups:
 - name: KR-Auto
   type: url-test
   proxies:
-  - 🇰🇷 | @WhiteDNS | KR62|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR54|2.1MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR55|2.1MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR56|1.9MB/s|DNSOK|GPT⁺
+  - 🇰🇷 | @WhiteDNS | KR57|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR58|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR59|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR60|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR61|1.8MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR62|1.7MB/s|DNSOK|GPT⁺-KR
   - 🇰🇷 | @WhiteDNS | KR63|1.7MB/s|DNSOK|GPT⁺-KR
   - 🇰🇷 | @WhiteDNS | KR64|1.7MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR65|1.6MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR65|1.7MB/s|DNSOK|GPT⁺-KR
   - 🇰🇷 | @WhiteDNS | KR66|1.6MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR67|1.4MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR68|1.2MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR69|1.1MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR70|1.0MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR71|1.0MB/s|DNSOK|GPT⁺-KR
-  - 🇰🇷 | @WhiteDNS | KR72|605KB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR67|1.3MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR68|1.3MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR69|1.3MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR70|1.2MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR71|1.1MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR72|1.0MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR73|1.0MB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR74|983KB/s|DNSOK|GPT⁺-KR
+  - 🇰🇷 | @WhiteDNS | KR75|815KB/s|DNSOK|GPT⁺-KR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

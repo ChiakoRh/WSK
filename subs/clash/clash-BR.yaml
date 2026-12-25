@@ -15,7 +15,7 @@ dns:
 proxies:
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇧🇷 | @WhiteDNS | BR24|2.2MB/s|DNSOK|GPT⁺-BR
+  name: 🇧🇷 | @WhiteDNS | BR32|2.2MB/s|DNSOK|GPT⁺-BR
   network: tcp
   port: 52014
   reality-opts:
@@ -28,61 +28,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇧🇷 | @WhiteDNS | BR25|2.1MB/s|DNSOK|GPT⁺-BR
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.244.213.52
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇧🇷 | @WhiteDNS | BR26|1.9MB/s|DNSOK|GPT⁺-BR
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.245.115.18
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇧🇷 | @WhiteDNS | BR27|1.6MB/s|DNSOK|GPT⁺-BR
-  port: 1270
-  server: 151.244.213.62
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇧🇷 | @WhiteDNS | BR28|1.5MB/s|DNSOK|GPT⁺-BR
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.244.213.61
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇧🇷 | @WhiteDNS | BR29|987KB/s|DNSOK|GPT⁺-BR
+  name: 🇧🇷 | @WhiteDNS | BR33|2.0MB/s|DNSOK|GPT⁺-BR
   network: tcp
   port: 11371
-  server: 151.244.213.51
+  server: 151.244.213.33
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -90,16 +41,46 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 | @WhiteDNS | BR34|1.9MB/s|DNSOK|GPT⁺-BR
+  port: 1270
+  server: 151.244.213.35
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇧🇷 | @WhiteDNS | BR35|1.8MB/s|DNSOK|GPT⁺-BR
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.245.115.18
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 | @WhiteDNS | BR36|1.6MB/s|DNSOK|GPT⁺-BR
+  port: 11371
+  server: 151.244.213.33
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
 proxy-groups:
 - name: BR-Auto
   type: url-test
   proxies:
-  - 🇧🇷 | @WhiteDNS | BR24|2.2MB/s|DNSOK|GPT⁺-BR
-  - 🇧🇷 | @WhiteDNS | BR25|2.1MB/s|DNSOK|GPT⁺-BR
-  - 🇧🇷 | @WhiteDNS | BR26|1.9MB/s|DNSOK|GPT⁺-BR
-  - 🇧🇷 | @WhiteDNS | BR27|1.6MB/s|DNSOK|GPT⁺-BR
-  - 🇧🇷 | @WhiteDNS | BR28|1.5MB/s|DNSOK|GPT⁺-BR
-  - 🇧🇷 | @WhiteDNS | BR29|987KB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR32|2.2MB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR33|2.0MB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR34|1.9MB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR35|1.8MB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR36|1.6MB/s|DNSOK|GPT⁺-BR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
