@@ -15,7 +15,7 @@ dns:
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇰🇭 | @WhiteDNS | KH6|2.2MB/s|DNSOK|GPT⁺-SG
+  name: 🇰🇭 | @WhiteDNS | KH6|1.9MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 1270
   server: 164.37.216.17
@@ -26,16 +26,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇰🇭 | @WhiteDNS | KH7|1.8MB/s|DNSOK|GPT⁺-SG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 164.37.216.18
-  type: ss
-  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇰🇭 | @WhiteDNS | KH8|1.7MB/s|DNSOK|GPT⁺-SG
+  name: 🇰🇭 | @WhiteDNS | KH7|1.8MB/s|DNSOK|GPT⁺-SG
   network: tcp
   port: 52014
   reality-opts:
@@ -48,13 +41,20 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇰🇭 | @WhiteDNS | KH8|1.2MB/s|DNSOK|GPT⁺-SG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 164.37.216.18
+  type: ss
+  udp: true
 proxy-groups:
 - name: KH-Auto
   type: url-test
   proxies:
-  - 🇰🇭 | @WhiteDNS | KH6|2.2MB/s|DNSOK|GPT⁺-SG
+  - 🇰🇭 | @WhiteDNS | KH6|1.9MB/s|DNSOK|GPT⁺-SG
   - 🇰🇭 | @WhiteDNS | KH7|1.8MB/s|DNSOK|GPT⁺-SG
-  - 🇰🇭 | @WhiteDNS | KH8|1.7MB/s|DNSOK|GPT⁺-SG
+  - 🇰🇭 | @WhiteDNS | KH8|1.2MB/s|DNSOK|GPT⁺-SG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
