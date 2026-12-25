@@ -16,7 +16,7 @@ proxies:
 - client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇳🇬 | @WhiteDNS | NG23|2.5MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG18|1.6MB/s|DNSOK|GPT⁺-NG
   network: tcp
   port: 52014
   reality-opts:
@@ -29,9 +29,16 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇳🇬 | @WhiteDNS | NG19|1.6MB/s|DNSOK|GPT⁺-NG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.57.98.9
+  type: ss
+  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇳🇬 | @WhiteDNS | NG24|2.3MB/s|DNSOK|GPT⁺-NG
+  name: 🇳🇬 | @WhiteDNS | NG20|1.5MB/s|DNSOK|GPT⁺-NG
   network: tcp
   port: 11371
   server: 31.57.98.6
@@ -42,28 +49,13 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇳🇬 | @WhiteDNS | NG25|2.2MB/s|DNSOK|GPT⁺-NG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.57.98.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇳🇬 | @WhiteDNS | NG26|1.7MB/s|DNSOK|GPT⁺-NG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 31.57.98.9
-  type: ss
-  udp: true
 proxy-groups:
 - name: NG-Auto
   type: url-test
   proxies:
-  - 🇳🇬 | @WhiteDNS | NG23|2.5MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG24|2.3MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG25|2.2MB/s|DNSOK|GPT⁺-NG
-  - 🇳🇬 | @WhiteDNS | NG26|1.7MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG18|1.6MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG19|1.6MB/s|DNSOK|GPT⁺-NG
+  - 🇳🇬 | @WhiteDNS | NG20|1.5MB/s|DNSOK|GPT⁺-NG
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
