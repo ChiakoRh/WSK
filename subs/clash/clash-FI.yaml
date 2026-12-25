@@ -13,30 +13,143 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇮 | @WhiteDNS | FI27|13.7MB/s|DNSOK|GPT⁺-FI
-  password: vUNL2dTsuF-cox1pFoklHZ7_99DfEFei
-  port: 3036
-  server: 65.109.214.14
-  type: ss
+- encryption: mlkem768x25519plus.native.0rtt.yukP-qgfnbvuSmnHuY369WnfHb0JqmQTxTYLqfntP34
+  name: 🇫🇮 | @WhiteDNS | FI36|5.7MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 2086
+  server: s.vnexjet.ir
+  type: vless
   udp: true
+  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
+  xudp: true
 - cipher: aes-256-gcm
-  name: 🇫🇮 | @WhiteDNS | FI28|5.3MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI37|5.4MB/s|DNSOK|GPT⁺-FI
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 107.149.35.9
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇮 | @WhiteDNS | FI29|4.4MB/s|DNSOK|GPT⁺-FI
-  password: FNXIdpZkDvUa7V2aSuYD-u2F_kCCTjbu
-  port: 3036
-  server: 65.109.214.14
+- cipher: aes-256-gcm
+  name: 🇫🇮 | @WhiteDNS | FI38|4.9MB/s|DNSOK|GPT⁺-FI
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 107.149.35.18
   type: ss
   udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI39|4.7MB/s|DNSOK|GPT⁺-FI
+  network: xhttp
+  port: 443
+  server: uk-tunned.nexavps.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: bffdfc65-ad55-4c4e-96aa-b6598cce6a18
+  xhttp-opts:
+    host: uk-tunned.nexavps.ir
+    mode: packet-up
+    path: /xh
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-max-request-times: 600-900
+      max-concurrency: 16-32
+      max-connections: '0'
+  xudp: true
+  servername: uk-tunned.nexavps.ir
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.7fT1C4bZ60a7c0NiPGIortkDQDpQJI8YjS6VGuyyMhY
+  name: 🇫🇮 | @WhiteDNS | FI40|4.3MB/s|DNSOK|GPT⁺-FI
+  network: ws
+  port: 2087
+  server: s.vnexshop.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
+  ws-opts:
+    headers:
+      Host: s.vnexshop.ir
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/47.0.2526.106 Safari/537.36
+    path: /
+  xudp: true
+  servername: s.vnexshop.ir
+- cipher: chacha20-ietf-poly1305
+  name: 🇫🇮 | @WhiteDNS | FI41|3.7MB/s|DNSOK|GPT⁺-FI
+  password: paoobOsUI2-rafvdoq97-_ba2uJKLtpJ
+  port: 53731
+  server: fnq1.sublinkplas.ir
+  type: ss
+  udp: true
+- encryption: mlkem768x25519plus.native.0rtt.W9JgQVcuFw8whsaB1md5n00qIb-zZcte1MIMvqamyQc
+  name: 🇫🇮 | @WhiteDNS | FI42|2.9MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 24109
+  server: s.vnexjet.ir
+  type: vless
+  udp: true
+  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers: {}
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI43|2.5MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 52080
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  http-opts:
+    headers: {}
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI44|2.4MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 2053
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI45|2.3MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: s_L52Wkdpv-5Tig23qCF0_BMrpE5BGUA2k4MKljfBg8
+    short-id: fba8
+  server: 65.109.185.243
+  tls: true
+  type: vless
+  udp: true
+  uuid: 27fb8d25-a21d-4e15-98b9-63d2ca718255
+  xudp: true
+  servername: yahoo.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇫🇮 | @WhiteDNS | FI30|4.1MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI46|1.8MB/s|DNSOK|GPT⁺-FI
   network: tcp
   port: 52014
   reality-opts:
@@ -49,58 +162,21 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇮 | @WhiteDNS | FI31|3.1MB/s|DNSOK|GPT⁺-FI
-  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
-  port: 3036
-  server: 65.109.214.14
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  http-opts:
-    headers: {}
-    path:
-    - /3x
-  name: 🇫🇮 | @WhiteDNS | FI32|2.5MB/s|DNSOK|GPT⁺-FI
-  network: http
-  port: 2053
-  server: 185.212.149.7
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
-  xudp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers: {}
-    path:
-    - /3x
-  name: 🇫🇮 | @WhiteDNS | FI33|1.7MB/s|DNSOK|GPT⁺-FI
-  network: http
-  port: 52080
-  server: 185.212.149.7
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
-  xudp: true
 proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI27|13.7MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI28|5.3MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI29|4.4MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI30|4.1MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI31|3.1MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI32|2.5MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI33|1.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI36|5.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI37|5.4MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI38|4.9MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI39|4.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI40|4.3MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI41|3.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI42|2.9MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI43|2.5MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI44|2.4MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI45|2.3MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI46|1.8MB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

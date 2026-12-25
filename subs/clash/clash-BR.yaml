@@ -15,7 +15,7 @@ dns:
 proxies:
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇧🇷 | @WhiteDNS | BR34|1.6MB/s|DNSOK|GPT⁺-BR
+  name: 🇧🇷 | @WhiteDNS | BR36|1.6MB/s|DNSOK|GPT⁺-BR
   network: tcp
   port: 52014
   reality-opts:
@@ -29,42 +29,32 @@ proxies:
   xudp: true
   servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇧🇷 | @WhiteDNS | BR35|1.6MB/s|DNSOK|GPT⁺-BR
+  name: 🇧🇷 | @WhiteDNS | BR37|1.6MB/s|DNSOK|GPT⁺-BR
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.245.115.18
   type: ss
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇧🇷 | @WhiteDNS | BR36|1.6MB/s|DNSOK|GPT⁺-BR
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇷 | @WhiteDNS | BR38|1.2MB/s|DNSOK|GPT⁺-BR
   network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.244.213.43
+  port: 11371
+  server: 151.244.213.33
+  skip-cert-verify: false
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-  servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇧🇷 | @WhiteDNS | BR37|1.0MB/s|DNSOK|GPT⁺-BR
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.244.213.45
-  type: ss
-  udp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: BR-Auto
   type: url-test
   proxies:
-  - 🇧🇷 | @WhiteDNS | BR34|1.6MB/s|DNSOK|GPT⁺-BR
-  - 🇧🇷 | @WhiteDNS | BR35|1.6MB/s|DNSOK|GPT⁺-BR
   - 🇧🇷 | @WhiteDNS | BR36|1.6MB/s|DNSOK|GPT⁺-BR
-  - 🇧🇷 | @WhiteDNS | BR37|1.0MB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR37|1.6MB/s|DNSOK|GPT⁺-BR
+  - 🇧🇷 | @WhiteDNS | BR38|1.2MB/s|DNSOK|GPT⁺-BR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
