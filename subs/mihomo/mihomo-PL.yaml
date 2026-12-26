@@ -1,5 +1,49 @@
 proxies:
-- name: 🇵🇱 | @WhiteDNS | PL75|4.7MB/s|DNSOK|GPT⁺-PL
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇵🇱 | @WhiteDNS | PL64|6.0MB/s|DNSOK|GPT⁺-PL
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho
+    short-id: 2f49bccf11150ef2
+  server: captions.cdnvideostatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9a0a299-74fe-4c48-ac70-5e8395ada0b2
+  xudp: true
+  servername: captions.cdnvideostatic.com
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇱 | @WhiteDNS | PL65|6.0MB/s|DNSOK|GPT⁺-PL
+  network: tcp
+  port: 11371
+  server: 178.95.224.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇵🇱 | @WhiteDNS | PL66|5.9MB/s|DNSOK|GPT⁺-PL
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.95.224.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- name: 🇵🇱 | @WhiteDNS | PL67|5.9MB/s|DNSOK|GPT⁺-PL
   password: ''
   port: 443
   server: 37.120.156.18
@@ -7,3 +51,10 @@ proxies:
   tls: true
   type: http
   username: ''
+- cipher: aes-256-gcm
+  name: 🇵🇱 | @WhiteDNS | PL68|1.7MB/s|DNSOK|GPT⁺-PL
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.95.224.18
+  type: ss
+  udp: true

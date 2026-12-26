@@ -13,50 +13,9 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇩🇰 | @WhiteDNS | DK7|6.0MB/s|DNSOK|GPT⁺-DK
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 31.77.118.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- alterId: '0'
-  cipher: auto
-  name: 🇩🇰 | @WhiteDNS | DK8|5.8MB/s|DNSOK|GPT⁺-DK
-  network: tcp
-  port: 11371
-  server: 31.77.118.6
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇩🇰 | @WhiteDNS | DK9|5.3MB/s|DNSOK|GPT⁺-DK
-  network: tcp
-  port: 1270
-  server: 31.77.118.17
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇩🇰 | @WhiteDNS | DK10|4.4MB/s|DNSOK|GPT⁺-DK
+  name: 🇩🇰 | @WhiteDNS | DK7|6.0MB/s|DNSOK|GPT⁺-DK
   network: tcp
   port: 52014
   reality-opts:
@@ -69,14 +28,55 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇰 | @WhiteDNS | DK8|5.6MB/s|DNSOK|GPT⁺-DK
+  network: tcp
+  port: 1270
+  server: 31.77.118.17
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇰 | @WhiteDNS | DK9|5.4MB/s|DNSOK|GPT⁺-DK
+  network: tcp
+  port: 11371
+  server: 31.77.118.6
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇩🇰 | @WhiteDNS | DK10|4.0MB/s|DNSOK|GPT⁺-DK
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 31.77.118.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 proxy-groups:
 - name: DK-Auto
   type: url-test
   proxies:
   - 🇩🇰 | @WhiteDNS | DK7|6.0MB/s|DNSOK|GPT⁺-DK
-  - 🇩🇰 | @WhiteDNS | DK8|5.8MB/s|DNSOK|GPT⁺-DK
-  - 🇩🇰 | @WhiteDNS | DK9|5.3MB/s|DNSOK|GPT⁺-DK
-  - 🇩🇰 | @WhiteDNS | DK10|4.4MB/s|DNSOK|GPT⁺-DK
+  - 🇩🇰 | @WhiteDNS | DK8|5.6MB/s|DNSOK|GPT⁺-DK
+  - 🇩🇰 | @WhiteDNS | DK9|5.4MB/s|DNSOK|GPT⁺-DK
+  - 🇩🇰 | @WhiteDNS | DK10|4.0MB/s|DNSOK|GPT⁺-DK
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

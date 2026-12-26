@@ -14,7 +14,7 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: chacha20-ietf-poly1305
-  name: 🇿🇦 | @WhiteDNS | ZA13|2.5MB/s|DNSOK|GPT⁺-ZA
+  name: 🇿🇦 | @WhiteDNS | ZA15|2.7MB/s|DNSOK|GPT⁺-ZA
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
@@ -22,7 +22,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇿🇦 | @WhiteDNS | ZA14|1.7MB/s|DNSOK|GPT⁺-ZA
+  name: 🇿🇦 | @WhiteDNS | ZA16|1.7MB/s|DNSOK|GPT⁺-ZA
   network: tcp
   port: 8443
   reality-opts:
@@ -37,7 +37,7 @@ proxies:
   servername: adfstat.yandex.ru
 - alterId: '0'
   cipher: auto
-  name: 🇿🇦 | @WhiteDNS | ZA15|1.7MB/s|DNSOK|GPT⁺-ZA
+  name: 🇿🇦 | @WhiteDNS | ZA17|1.7MB/s|DNSOK|GPT⁺-ZA
   network: tcp
   port: 1270
   server: 217.217.207.17
@@ -48,9 +48,30 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇿🇦 | @WhiteDNS | ZA18|1.7MB/s|DNSOK|GPT⁺-ZA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.217.207.18
+  type: ss
+  udp: true
+- name: 🇿🇦 | @WhiteDNS | ZA19|1.5MB/s|DNSOK|GPT⁺-ZA
+  network: ws
+  port: 80
+  server: platform115.golnamakcert.top
+  type: vless
+  udp: true
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  ws-opts:
+    headers:
+      Host: platform115.halalkhor.info
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.181 Safari/537.36
+    path: /platform115
+  xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇿🇦 | @WhiteDNS | ZA16|1.7MB/s|DNSOK|GPT⁺-ZA
+  name: 🇿🇦 | @WhiteDNS | ZA20|1.3MB/s|DNSOK|GPT⁺-ZA
   network: tcp
   port: 11371
   server: 217.217.207.15
@@ -61,16 +82,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇿🇦 | @WhiteDNS | ZA17|1.6MB/s|DNSOK|GPT⁺-ZA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.217.207.18
-  type: ss
-  udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇿🇦 | @WhiteDNS | ZA18|1.2MB/s|DNSOK|GPT⁺-ZA
+  name: 🇿🇦 | @WhiteDNS | ZA21|1.0MB/s|DNSOK|GPT⁺-ZA
   network: tcp
   port: 52014
   reality-opts:
@@ -87,12 +101,13 @@ proxy-groups:
 - name: ZA-Auto
   type: url-test
   proxies:
-  - 🇿🇦 | @WhiteDNS | ZA13|2.5MB/s|DNSOK|GPT⁺-ZA
-  - 🇿🇦 | @WhiteDNS | ZA14|1.7MB/s|DNSOK|GPT⁺-ZA
-  - 🇿🇦 | @WhiteDNS | ZA15|1.7MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA15|2.7MB/s|DNSOK|GPT⁺-ZA
   - 🇿🇦 | @WhiteDNS | ZA16|1.7MB/s|DNSOK|GPT⁺-ZA
-  - 🇿🇦 | @WhiteDNS | ZA17|1.6MB/s|DNSOK|GPT⁺-ZA
-  - 🇿🇦 | @WhiteDNS | ZA18|1.2MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA17|1.7MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA18|1.7MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA19|1.5MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA20|1.3MB/s|DNSOK|GPT⁺-ZA
+  - 🇿🇦 | @WhiteDNS | ZA21|1.0MB/s|DNSOK|GPT⁺-ZA
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

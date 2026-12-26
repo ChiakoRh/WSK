@@ -17,8 +17,8 @@ proxies:
   cipher: auto
   name: 🇹🇼 | @WhiteDNS | TW20|1.7MB/s|DNSOK|GPT⁺-JP
   network: tcp
-  port: 11371
-  server: 136.176.200.15
+  port: 1270
+  server: 136.176.200.8
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -28,20 +28,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇹🇼 | @WhiteDNS | TW21|1.7MB/s|DNSOK|GPT⁺-JP
-  network: raw
-  port: 11371
-  server: 136.176.200.15
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼 | @WhiteDNS | TW22|1.7MB/s|DNSOK|GPT⁺-JP
+  name: 🇹🇼 | @WhiteDNS | TW21|1.6MB/s|DNSOK|GPT⁺-JP
   network: raw
   port: 1270
   server: 136.176.200.17
@@ -53,20 +40,63 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: 🇹🇼 | @WhiteDNS | TW23|1.2MB/s|DNSOK|GPT⁺-JP
+  name: 🇹🇼 | @WhiteDNS | TW22|1.4MB/s|DNSOK|GPT⁺-JP
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.18
   type: ss
   udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇹🇼 | @WhiteDNS | TW23|1.3MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 136.176.200.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: 0
+  cipher: auto
+  name: 🇹🇼 | @WhiteDNS | TW24|1.3MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 11371
+  server: 136.176.200.6
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇹🇼 | @WhiteDNS | TW25|1.3MB/s|DNSOK|GPT⁺-JP
+  network: raw
+  port: 1270
+  server: 136.176.200.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: TW-Auto
   type: url-test
   proxies:
   - 🇹🇼 | @WhiteDNS | TW20|1.7MB/s|DNSOK|GPT⁺-JP
-  - 🇹🇼 | @WhiteDNS | TW21|1.7MB/s|DNSOK|GPT⁺-JP
-  - 🇹🇼 | @WhiteDNS | TW22|1.7MB/s|DNSOK|GPT⁺-JP
-  - 🇹🇼 | @WhiteDNS | TW23|1.2MB/s|DNSOK|GPT⁺-JP
+  - 🇹🇼 | @WhiteDNS | TW21|1.6MB/s|DNSOK|GPT⁺-JP
+  - 🇹🇼 | @WhiteDNS | TW22|1.4MB/s|DNSOK|GPT⁺-JP
+  - 🇹🇼 | @WhiteDNS | TW23|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇹🇼 | @WhiteDNS | TW24|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇹🇼 | @WhiteDNS | TW25|1.3MB/s|DNSOK|GPT⁺-JP
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
