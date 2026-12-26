@@ -12,51 +12,11 @@ dns:
   nameserver:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
-proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT287|8.3MB/s|DNSOK|GPT⁺-NL
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 95.155.131.16
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT288|2.3MB/s|DNSOK|GPT⁺-US
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.96.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- name: ❓ | @WhiteDNS | OT289|1.4MB/s|DNSOK|GPT⁺-NL
-  password: ''
-  port: 1005
-  server: 57.128.231.218
-  skip-cert-verify: true
-  type: socks5
-  username: ''
+proxies: []
 proxy-groups:
 - name: OT-Auto
   type: url-test
-  proxies:
-  - ❓ | @WhiteDNS | OT287|8.3MB/s|DNSOK|GPT⁺-NL
-  - ❓ | @WhiteDNS | OT288|2.3MB/s|DNSOK|GPT⁺-US
-  - ❓ | @WhiteDNS | OT289|1.4MB/s|DNSOK|GPT⁺-NL
+  proxies: []
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

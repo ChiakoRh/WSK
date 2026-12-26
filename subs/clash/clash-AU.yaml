@@ -13,46 +13,19 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇦🇺 | @WhiteDNS | AU12|2.0MB/s|DNSOK|GPT⁺-AU
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.18.9
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  country: 🇩🇰DK
-  h2-opts: {}
-  http-opts: {}
-  name: 🇦🇺 | @WhiteDNS | AU13|1.5MB/s|DNSOK|GPT⁺-AU
-  network: tcp
-  port: 1270
-  server: 158.173.18.8
+- name: 🇦🇺 | @WhiteDNS | AU13|1.7MB/s|DNSOK|GPT⁺-AU
+  password: ''
+  port: 443
+  server: 103.62.50.130
   skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: '0'
-  cipher: auto
-  name: 🇦🇺 | @WhiteDNS | AU14|1.2MB/s|DNSOK|GPT⁺-AU
-  network: tcp
-  port: 1270
-  server: 158.173.18.8
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
+  type: http
+  username: ''
 proxy-groups:
 - name: AU-Auto
   type: url-test
   proxies:
-  - 🇦🇺 | @WhiteDNS | AU12|2.0MB/s|DNSOK|GPT⁺-AU
-  - 🇦🇺 | @WhiteDNS | AU13|1.5MB/s|DNSOK|GPT⁺-AU
-  - 🇦🇺 | @WhiteDNS | AU14|1.2MB/s|DNSOK|GPT⁺-AU
+  - 🇦🇺 | @WhiteDNS | AU13|1.7MB/s|DNSOK|GPT⁺-AU
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

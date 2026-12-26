@@ -13,17 +13,10 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇹🇷 | @WhiteDNS | TR23|17.9MB/s|DNSOK|GPT⁺-TR
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 168.222.66.9
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇷 | @WhiteDNS | TR24|5.5MB/s|DNSOK|GPT⁺-TR
+  name: 🇹🇷 | @WhiteDNS | TR19|4.7MB/s|DNSOK|GPT⁺-TR
   network: tcp
   port: 52014
   reality-opts:
@@ -36,12 +29,19 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇹🇷 | @WhiteDNS | TR20|4.1MB/s|DNSOK|GPT⁺-TR
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 168.222.66.9
+  type: ss
+  udp: true
 proxy-groups:
 - name: TR-Auto
   type: url-test
   proxies:
-  - 🇹🇷 | @WhiteDNS | TR23|17.9MB/s|DNSOK|GPT⁺-TR
-  - 🇹🇷 | @WhiteDNS | TR24|5.5MB/s|DNSOK|GPT⁺-TR
+  - 🇹🇷 | @WhiteDNS | TR19|4.7MB/s|DNSOK|GPT⁺-TR
+  - 🇹🇷 | @WhiteDNS | TR20|4.1MB/s|DNSOK|GPT⁺-TR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
