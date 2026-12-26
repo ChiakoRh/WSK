@@ -13,6 +13,21 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇫🇮 | @WhiteDNS | FI28|4.4MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: s_L52Wkdpv-5Tig23qCF0_BMrpE5BGUA2k4MKljfBg8
+    short-id: fba8
+  server: 65.109.185.243
+  tls: true
+  type: vless
+  udp: true
+  uuid: 27fb8d25-a21d-4e15-98b9-63d2ca718255
+  xudp: true
+  servername: yahoo.com
 - alpn:
   - ''
   alterId: '0'
@@ -21,7 +36,7 @@ proxies:
     headers: {}
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI24|2.3MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI29|2.8MB/s|DNSOK|GPT⁺-FI
   network: http
   port: 52080
   server: 185.212.149.7
@@ -37,7 +52,7 @@ proxies:
     headers: {}
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI25|1.7MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI30|2.7MB/s|DNSOK|GPT⁺-FI
   network: http
   port: 2053
   server: 185.212.149.7
@@ -47,12 +62,25 @@ proxies:
   udp: true
   uuid: aeb3c019-ae83-4677-af97-846baa787ad5
   xudp: true
+- client-fingerprint: chrome
+  name: 🇫🇮 | @WhiteDNS | FI31|1.8MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 9443
+  server: s.vnexjet.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: VnexVpn
+  xudp: true
+  servername: s.vnexjet.ir
 proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI24|2.3MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI25|1.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI28|4.4MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI29|2.8MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI30|2.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI31|1.8MB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
