@@ -14,9 +14,24 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺 | @WhiteDNS | RU10|48.8MB/s|DNSOK|GPT⁺-DE
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 136.176.124.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇷🇺 | @WhiteDNS | RU10|37.5MB/s|DNSOK|GPT⁺-DE
+  name: 🇷🇺 | @WhiteDNS | RU11|42.5MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
@@ -30,34 +45,19 @@ proxies:
   xudp: true
   servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇷🇺 | @WhiteDNS | RU11|36.8MB/s|DNSOK|GPT⁺-DE
+  name: 🇷🇺 | @WhiteDNS | RU12|35.7MB/s|DNSOK|GPT⁺-DE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.124.9
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 | @WhiteDNS | RU12|5.6MB/s|DNSOK|GPT⁺-DE
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 136.176.124.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 proxy-groups:
 - name: RU-Auto
   type: url-test
   proxies:
-  - 🇷🇺 | @WhiteDNS | RU10|37.5MB/s|DNSOK|GPT⁺-DE
-  - 🇷🇺 | @WhiteDNS | RU11|36.8MB/s|DNSOK|GPT⁺-DE
-  - 🇷🇺 | @WhiteDNS | RU12|5.6MB/s|DNSOK|GPT⁺-DE
+  - 🇷🇺 | @WhiteDNS | RU10|48.8MB/s|DNSOK|GPT⁺-DE
+  - 🇷🇺 | @WhiteDNS | RU11|42.5MB/s|DNSOK|GPT⁺-DE
+  - 🇷🇺 | @WhiteDNS | RU12|35.7MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
