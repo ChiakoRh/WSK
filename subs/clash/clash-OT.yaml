@@ -13,38 +13,42 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: chrome
-  name: ❓ | @WhiteDNS | OT347|1.7MB/s|DNSOK|GPT⁺-JP
-  network: tcp
-  password: F3NzMNuYnG7akU2mSlBY
-  port: 8443
-  server: 193.123.160.109
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT348|1.0MB/s|DNSOK|GPT⁺
+  name: ❓ | @WhiteDNS | OT279|3.1MB/s|DNSOK|GPT⁺-CH
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.43
+  server: 178.83.209.124
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- encryption: none
+  name: ❓ | @WhiteDNS | OT280|3.1MB/s|DNSOK|GPT⁺
+  network: ws
+  port: 80
+  server: ov-germany1.09vpn.com
+  type: vless
+  udp: true
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+  ws-opts:
+    headers:
+      Host: OV-Germany1.09vpn.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/39.0.2171.95 Safari/537.36
+    path: /vless/
+  xudp: true
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT347|1.7MB/s|DNSOK|GPT⁺-JP
-  - ❓ | @WhiteDNS | OT348|1.0MB/s|DNSOK|GPT⁺
+  - ❓ | @WhiteDNS | OT279|3.1MB/s|DNSOK|GPT⁺-CH
+  - ❓ | @WhiteDNS | OT280|3.1MB/s|DNSOK|GPT⁺
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -15,7 +15,7 @@ dns:
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇺 | @WhiteDNS | HU6|5.1MB/s|DNSOK|GPT⁺-HU
+  name: 🇭🇺 | @WhiteDNS | HU6|5.7MB/s|DNSOK|GPT⁺-HU
   network: tcp
   port: 52014
   reality-opts:
@@ -30,7 +30,7 @@ proxies:
   servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇭🇺 | @WhiteDNS | HU7|5.0MB/s|DNSOK|GPT⁺-HU
+  name: 🇭🇺 | @WhiteDNS | HU7|5.4MB/s|DNSOK|GPT⁺-HU
   network: tcp
   port: 1270
   server: 87.229.35.17
@@ -41,12 +41,26 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  country: 🇭🇺HU
+  h2-opts: {}
+  http-opts: {}
+  name: 🇭🇺 | @WhiteDNS | HU8|5.3MB/s|DNSOK|GPT⁺-HU
+  network: tcp
+  port: 1270
+  server: 87.229.35.8
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: HU-Auto
   type: url-test
   proxies:
-  - 🇭🇺 | @WhiteDNS | HU6|5.1MB/s|DNSOK|GPT⁺-HU
-  - 🇭🇺 | @WhiteDNS | HU7|5.0MB/s|DNSOK|GPT⁺-HU
+  - 🇭🇺 | @WhiteDNS | HU6|5.7MB/s|DNSOK|GPT⁺-HU
+  - 🇭🇺 | @WhiteDNS | HU7|5.4MB/s|DNSOK|GPT⁺-HU
+  - 🇭🇺 | @WhiteDNS | HU8|5.3MB/s|DNSOK|GPT⁺-HU
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
