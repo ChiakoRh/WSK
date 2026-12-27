@@ -1,13 +1,29 @@
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT303|1.6MB/s|DNSOK|GPT⁺-US
+  name: ❓ | @WhiteDNS | OT354|3.3MB/s|DNSOK|GPT⁺-FR
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+  server: 161.97.160.224
+  tls: true
+  type: vless
+  udp: true
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  xudp: true
+  servername: passport.yandex.ru
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT355|2.2MB/s|DNSOK|GPT⁺-JP
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.86.49.7
+  server: 82.47.148.34
   tls: true
   type: vless
   udp: true

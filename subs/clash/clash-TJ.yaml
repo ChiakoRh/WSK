@@ -14,51 +14,49 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 | @WhiteDNS | RU10|48.8MB/s|DNSOK|GPT⁺-DE
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 136.176.124.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇷🇺 | @WhiteDNS | RU11|42.5MB/s|DNSOK|GPT⁺-DE
+  name: 🇹🇯 | @WhiteDNS | TJ7|42.7MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 136.176.124.7
+  server: 186.241.190.16
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇹🇯 | @WhiteDNS | TJ8|35.0MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 1270
+  server: 186.241.190.17
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: 🇷🇺 | @WhiteDNS | RU12|35.7MB/s|DNSOK|GPT⁺-DE
+  name: 🇹🇯 | @WhiteDNS | TJ9|31.0MB/s|DNSOK|GPT⁺-DE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 136.176.124.9
+  server: 186.241.190.18
   type: ss
   udp: true
 proxy-groups:
-- name: RU-Auto
+- name: TJ-Auto
   type: url-test
   proxies:
-  - 🇷🇺 | @WhiteDNS | RU10|48.8MB/s|DNSOK|GPT⁺-DE
-  - 🇷🇺 | @WhiteDNS | RU11|42.5MB/s|DNSOK|GPT⁺-DE
-  - 🇷🇺 | @WhiteDNS | RU12|35.7MB/s|DNSOK|GPT⁺-DE
+  - 🇹🇯 | @WhiteDNS | TJ7|42.7MB/s|DNSOK|GPT⁺-DE
+  - 🇹🇯 | @WhiteDNS | TJ8|35.0MB/s|DNSOK|GPT⁺-DE
+  - 🇹🇯 | @WhiteDNS | TJ9|31.0MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,RU-Auto
+- MATCH,TJ-Auto

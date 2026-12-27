@@ -13,19 +13,22 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇰🇿 | @WhiteDNS | KZ10|37.5MB/s|DNSOK|GPT⁺-DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.125.9
-  type: ss
+- client-fingerprint: chrome
+  name: 🇦🇪 | @WhiteDNS | AE6|618KB/s|DNSOK|GPT⁺-AE
+  network: tcp
+  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
+  port: 20123
+  server: sclass-01.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
   udp: true
 proxy-groups:
-- name: KZ-Auto
+- name: AE-Auto
   type: url-test
   proxies:
-  - 🇰🇿 | @WhiteDNS | KZ10|37.5MB/s|DNSOK|GPT⁺-DE
+  - 🇦🇪 | @WhiteDNS | AE6|618KB/s|DNSOK|GPT⁺-AE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,KZ-Auto
+- MATCH,AE-Auto
