@@ -13,12 +13,28 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇭🇷 | @WhiteDNS | HR9|5.5MB/s|DNSOK|GPT⁺-HR
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.142.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇮🇩 | @WhiteDNS | ID23|1.8MB/s|DNSOK|GPT⁺-SG
-  network: raw
+  name: 🇭🇷 | @WhiteDNS | HR10|5.2MB/s|DNSOK|GPT⁺-HR
+  network: tcp
   port: 1270
-  server: 87.229.48.8
+  server: 82.47.142.17
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -26,36 +42,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇮🇩 | @WhiteDNS | ID24|1.8MB/s|DNSOK|GPT⁺-SG
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.229.48.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇮🇩 | @WhiteDNS | ID25|1.6MB/s|DNSOK|GPT⁺-SG
+  name: 🇭🇷 | @WhiteDNS | HR11|4.2MB/s|DNSOK|GPT⁺-HR
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 87.229.48.9
+  server: 82.47.142.18
   type: ss
   udp: true
 proxy-groups:
-- name: ID-Auto
+- name: HR-Auto
   type: url-test
   proxies:
-  - 🇮🇩 | @WhiteDNS | ID23|1.8MB/s|DNSOK|GPT⁺-SG
-  - 🇮🇩 | @WhiteDNS | ID24|1.8MB/s|DNSOK|GPT⁺-SG
-  - 🇮🇩 | @WhiteDNS | ID25|1.6MB/s|DNSOK|GPT⁺-SG
+  - 🇭🇷 | @WhiteDNS | HR9|5.5MB/s|DNSOK|GPT⁺-HR
+  - 🇭🇷 | @WhiteDNS | HR10|5.2MB/s|DNSOK|GPT⁺-HR
+  - 🇭🇷 | @WhiteDNS | HR11|4.2MB/s|DNSOK|GPT⁺-HR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,ID-Auto
+- MATCH,HR-Auto
