@@ -14,18 +14,18 @@ dns:
     - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇹🇯 | @WhiteDNS | TJ7|34.3MB/s|DNSOK|GPT⁺-DE
+  name: 🇰🇿 | @WhiteDNS | KZ10|36.5MB/s|DNSOK|GPT⁺-DE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.241.190.9
+  server: 136.176.125.9
   type: ss
   udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇹🇯 | @WhiteDNS | TJ8|31.0MB/s|DNSOK|GPT⁺-DE
+  name: 🇰🇿 | @WhiteDNS | KZ11|23.9MB/s|DNSOK|GPT⁺-DE
   network: tcp
-  port: 11371
-  server: 186.241.190.6
+  port: 1270
+  server: 136.176.125.8
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -34,15 +34,14 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 - client-fingerprint: random
-  encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇯 | @WhiteDNS | TJ9|1.6MB/s|DNSOK|GPT⁺-DE
+  name: 🇰🇿 | @WhiteDNS | KZ12|4.4MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 186.241.190.7
+  server: 136.176.125.7
   tls: true
   type: vless
   udp: true
@@ -50,13 +49,13 @@ proxies:
   xudp: true
   servername: cloudflare.com
 proxy-groups:
-- name: TJ-Auto
+- name: KZ-Auto
   type: url-test
   proxies:
-  - 🇹🇯 | @WhiteDNS | TJ7|34.3MB/s|DNSOK|GPT⁺-DE
-  - 🇹🇯 | @WhiteDNS | TJ8|31.0MB/s|DNSOK|GPT⁺-DE
-  - 🇹🇯 | @WhiteDNS | TJ9|1.6MB/s|DNSOK|GPT⁺-DE
+  - 🇰🇿 | @WhiteDNS | KZ10|36.5MB/s|DNSOK|GPT⁺-DE
+  - 🇰🇿 | @WhiteDNS | KZ11|23.9MB/s|DNSOK|GPT⁺-DE
+  - 🇰🇿 | @WhiteDNS | KZ12|4.4MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,TJ-Auto
+- MATCH,KZ-Auto
