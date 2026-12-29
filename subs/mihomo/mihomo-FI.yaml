@@ -1,6 +1,6 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 🇫🇮 | @WhiteDNS | FI27|15.4MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI28|6.0MB/s|DNSOK|GPT⁺-FI
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 107.149.35.9
@@ -8,7 +8,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇫🇮 | @WhiteDNS | FI28|4.4MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI29|5.8MB/s|DNSOK|GPT⁺-FI
   network: tcp
   port: 443
   reality-opts:
@@ -21,27 +21,29 @@ proxies:
   uuid: fc27b8cf-e2d4-4e72-a6bb-b87c73476257
   xudp: true
   servername: www.ubuntu.com
-- alpn:
-  - ''
-  alterId: '0'
+- alterId: '0'
   cipher: auto
-  http-opts:
-    headers: {}
-    path:
-    - /3x
-  name: 🇫🇮 | @WhiteDNS | FI29|2.5MB/s|DNSOK|GPT⁺-FI
-  network: http
-  port: 52080
-  server: 185.212.149.7
+  name: 🇫🇮 | @WhiteDNS | FI30|5.1MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 1270
+  server: 107.149.35.17
   skip-cert-verify: false
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇫🇮 | @WhiteDNS | FI31|4.3MB/s|DNSOK|GPT⁺-FI
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 107.149.35.18
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇫🇮 | @WhiteDNS | FI30|2.4MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI32|2.9MB/s|DNSOK|GPT⁺-FI
   network: tcp
   port: 52014
   reality-opts:
@@ -60,7 +62,7 @@ proxies:
     headers: {}
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI31|2.4MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI33|2.9MB/s|DNSOK|GPT⁺-FI
   network: http
   port: 2053
   server: 185.212.149.7
@@ -69,4 +71,37 @@ proxies:
   type: vmess
   udp: true
   uuid: aeb3c019-ae83-4677-af97-846baa787ad5
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI34|2.8MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 107.149.35.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers: {}
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI35|2.5MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 52080
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
   xudp: true

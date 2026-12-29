@@ -1,7 +1,26 @@
 proxies:
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP173|2.4MB/s|DNSOK|GPT⁺-JP
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.148.18
+  type: ss
+  udp: true
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵 | @WhiteDNS | JP174|2.4MB/s|DNSOK|GPT⁺-JP
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%2cjp%2cjp
+  type: hysteria2
+  up: ''
 - alterId: '0'
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP159|2.3MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP175|2.4MB/s|DNSOK|GPT⁺-JP
   network: tcp
   port: 1270
   server: 163.8.44.17
@@ -12,26 +31,49 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP160|2.2MB/s|DNSOK|GPT⁺-JP
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP161|2.0MB/s|DNSOK|GPT⁺-JP
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.47.148.27
-  type: ss
-  udp: true
-- alterId: '0'
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵 | @WhiteDNS | JP176|2.4MB/s|DNSOK|GPT⁺-JP
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off,jp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵 | @WhiteDNS | JP177|2.4MB/s|DNSOK|GPT⁺-JP
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria2
+  up: ''
+  disable-sni: true
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵 | @WhiteDNS | JP178|2.2MB/s|DNSOK|GPT⁺-JP
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46%252cjp
+  type: hysteria2
+  up: ''
+- alterId: 0
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP162|2.0MB/s|DNSOK|GPT⁺-JP
-  network: raw
+  name: 🇯🇵 | @WhiteDNS | JP179|2.0MB/s|DNSOK|GPT⁺-JP
+  network: tcp
   port: 11371
-  server: 136.176.200.15
+  server: 82.47.148.6
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -39,15 +81,8 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 🇯🇵 | @WhiteDNS | JP163|2.0MB/s|DNSOK|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.216.5.230
-  type: ss
 - encryption: none
-  name: 🇯🇵 | @WhiteDNS | JP164|2.0MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP180|1.8MB/s|DNSOK|GPT⁺-JP
   network: ws
   port: 52923
   server: 140.245.91.236
@@ -57,23 +92,77 @@ proxies:
   ws-opts:
     headers:
       Host: 140.245.91.236:52923
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610M Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
     path: /
   xudp: true
+- client-fingerprint: chrome
+  name: 🇯🇵 | @WhiteDNS | JP181|1.8MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵 | @WhiteDNS | JP182|1.8MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  xudp: true
+  servername: www.microsoft.com
+- country: 🇯🇵JP
+  name: 🇯🇵 | @WhiteDNS | JP183|1.7MB/s|DNSOK|GPT⁺-JP
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: trojan
+  udp: true
+  network: tcp
+- client-fingerprint: chrome
+  name: 🇯🇵 | @WhiteDNS | JP184|1.7MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  sni: 193.123.160.109
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇯🇵 | @WhiteDNS | JP185|1.7MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: trojan
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP165|1.9MB/s|DNSOK|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.211.131.30
+  name: 🇯🇵 | @WhiteDNS | JP186|1.6MB/s|DNSOK|GPT⁺-JP
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.18
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP166|1.9MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP187|1.6MB/s|DNSOK|GPT⁺-JP
   network: tcp
-  port: 1270
-  server: 82.47.148.26
+  port: 11371
+  server: 82.47.148.33
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -81,30 +170,26 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP167|1.8MB/s|DNSOK|GPT⁺-JP
-  network: tcp
-  port: 1270
-  server: 82.47.148.17
+  name: 🇯🇵 | @WhiteDNS | JP188|1.5MB/s|DNSOK|GPT⁺-JP
+  network: ws
+  port: 80
+  server: 168.138.43.75
   skip-cert-verify: false
-  tls: true
+  tls: false
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  ws-opts:
+    headers:
+      Host: jp01.a0a.xyz
+    path: /cctv13.m3u8
   xudp: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 | @WhiteDNS | JP168|1.8MB/s|DNSOK|GPT⁺
-  password: ''
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
+  servername: jp01.a0a.xyz
 - alterId: '0'
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP169|1.7MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP189|1.3MB/s|DNSOK|GPT⁺-JP
   network: ws
   port: 2082
   server: 126.25.69.241
@@ -117,36 +202,25 @@ proxies:
     headers: {}
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP170|1.7MB/s|DNSOK|GPT⁺-JP
-  network: tcp
-  port: 1270
-  server: 163.8.44.8
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP171|1.4MB/s|DNSOK|GPT⁺-JP
-  network: tcp
-  port: 11371
-  server: 136.176.200.15
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP172|1.3MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP190|1.0MB/s|DNSOK|GPT⁺-JP
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 163.8.44.9
   type: ss
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵 | @WhiteDNS | JP191|984KB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.148.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
