@@ -12,73 +12,11 @@ dns:
   nameserver:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
-proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT272|7.6MB/s|DNSOK|GPT⁺-CH
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.209.142
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- down: ''
-  fingerprint: ''
-  name: ❓ | @WhiteDNS | OT273|4.2MB/s|DNSOK|GPT⁺-NL
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-  password: HowdyHysteria2023w0W
-  port: 8443
-  server: hysteria.udpgw.com
-  skip-cert-verify: true
-  sni: sni-here.com
-  type: hysteria2
-  up: ''
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT274|1.6MB/s|DNSOK|GPT⁺-CA
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.16
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT275|1.4MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.85
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
+proxies: []
 proxy-groups:
 - name: OT-Auto
   type: url-test
-  proxies:
-  - ❓ | @WhiteDNS | OT272|7.6MB/s|DNSOK|GPT⁺-CH
-  - ❓ | @WhiteDNS | OT273|4.2MB/s|DNSOK|GPT⁺-NL
-  - ❓ | @WhiteDNS | OT274|1.6MB/s|DNSOK|GPT⁺-CA
-  - ❓ | @WhiteDNS | OT275|1.4MB/s|DNSOK|GPT⁺-BE
+  proxies: []
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
