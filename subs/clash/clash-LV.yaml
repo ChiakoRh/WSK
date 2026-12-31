@@ -13,12 +13,28 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇱🇻 | @WhiteDNS | LV23|4.1MB/s|DNSOK|GPT⁺-DE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.206.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇱🇹 | @WhiteDNS | LT20|2.2MB/s|DNSOK|GPT⁺-DE
+  name: 🇱🇻 | @WhiteDNS | LV24|2.5MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 11371
-  server: 87.86.208.6
+  server: 87.82.206.6
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -28,10 +44,10 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇱🇹 | @WhiteDNS | LT21|1.7MB/s|DNSOK|GPT⁺-DE
+  name: 🇱🇻 | @WhiteDNS | LV25|1.7MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 1270
-  server: 87.86.208.8
+  server: 87.82.206.8
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -40,12 +56,13 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 proxy-groups:
-- name: LT-Auto
+- name: LV-Auto
   type: url-test
   proxies:
-  - 🇱🇹 | @WhiteDNS | LT20|2.2MB/s|DNSOK|GPT⁺-DE
-  - 🇱🇹 | @WhiteDNS | LT21|1.7MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV23|4.1MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV24|2.5MB/s|DNSOK|GPT⁺-DE
+  - 🇱🇻 | @WhiteDNS | LV25|1.7MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,LT-Auto
+- MATCH,LV-Auto

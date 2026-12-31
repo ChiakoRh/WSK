@@ -12,11 +12,72 @@ dns:
   nameserver:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
-proxies: []
+proxies:
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT280|1.9MB/s|DNSOK|GPT⁺-CA
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.93.212.34
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT281|1.1MB/s|DNSOK|GPT⁺-ES
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.78.52
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- down: ''
+  fingerprint: ''
+  name: ❓ | @WhiteDNS | OT282|1.0MB/s|DNSOK|GPT⁺
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+  password: HowdyHysteria2023w0W
+  port: 8443
+  server: 51.15.19.206
+  skip-cert-verify: true
+  sni: vk.com
+  type: hysteria2
+  up: ''
+- name: ❓ | @WhiteDNS | OT283|798KB/s|DNSOK|GPT⁺-GB
+  network: ws
+  port: 80
+  server: 57.129.132.223
+  type: vless
+  udp: true
+  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/69.0.3497.100 Safari/537.36
+    path: /vless/
+  xudp: true
+  servername: '---@External_Net---@External_Net---@External_Net---@External_Net---@External_Net'
 proxy-groups:
 - name: OT-Auto
   type: url-test
-  proxies: []
+  proxies:
+  - ❓ | @WhiteDNS | OT280|1.9MB/s|DNSOK|GPT⁺-CA
+  - ❓ | @WhiteDNS | OT281|1.1MB/s|DNSOK|GPT⁺-ES
+  - ❓ | @WhiteDNS | OT282|1.0MB/s|DNSOK|GPT⁺
+  - ❓ | @WhiteDNS | OT283|798KB/s|DNSOK|GPT⁺-GB
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
