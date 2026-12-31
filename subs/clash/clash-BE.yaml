@@ -15,10 +15,10 @@ dns:
 proxies:
 - alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE111|22.4MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE109|22.1MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 11371
-  server: 82.152.192.92
+  server: 82.152.192.191
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -26,31 +26,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇧🇪 | @WhiteDNS | BE112|21.7MB/s|DNSOK|GPT⁺-BE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.103
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE113|21.7MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.44
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE114|21.4MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE110|20.7MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
@@ -63,16 +41,102 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- client-fingerprint: chrome
+- client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE115|21.0MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE111|19.5MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.93
+  server: 82.152.192.240
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇪 | @WhiteDNS | BE112|19.3MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 1270
+  server: 82.152.192.217
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇪 | @WhiteDNS | BE113|19.0MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 11371
+  server: 82.152.192.64
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇪 | @WhiteDNS | BE114|18.1MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 11371
+  server: 82.152.192.21
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- client-fingerprint: unsafe
+  name: 🇧🇪 | @WhiteDNS | BE115|14.6MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 443
+  server: 92.53.189.245
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-548f3d923efa
+  ws-opts:
+    headers:
+      Host: j8zyajexutxs.gdzliieyu01s.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /stream/PANEL_ZEUS/548f3d923efa/loc-1
+  xudp: true
+  servername: j8zyajexutxs.gdzliieyu01s.workers.dev
+- cipher: aes-256-gcm
+  name: 🇧🇪 | @WhiteDNS | BE116|5.8MB/s|DNSOK|GPT⁺-BE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.152.192.194
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇧🇪 | @WhiteDNS | BE117|5.7MB/s|DNSOK|GPT⁺-BE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.152.192.218
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇧🇪 | @WhiteDNS | BE118|5.6MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.152.192.109
   tls: true
   type: vless
   udp: true
@@ -81,7 +145,7 @@ proxies:
   servername: cloudflare.com
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE116|21.0MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE119|5.4MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
@@ -96,10 +160,10 @@ proxies:
   servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE117|20.2MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE120|5.1MB/s|DNSOK|GPT⁺-BE
   network: tcp
-  port: 1270
-  server: 82.152.192.94
+  port: 11371
+  server: 82.152.192.183
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -107,38 +171,89 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  country: 🇺🇦UA
-  h2-opts: {}
-  http-opts: {}
-  name: 🇧🇪 | @WhiteDNS | BE118|20.1MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 11371
-  server: 188.191.111.46
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
+- cipher: aes-256-gcm
+  name: 🇧🇪 | @WhiteDNS | BE121|5.0MB/s|DNSOK|GPT⁺-BE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.152.192.111
+  type: ss
+  udp: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE119|20.0MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE122|4.2MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.160
+  server: 82.152.192.65
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇪 | @WhiteDNS | BE123|4.1MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 1270
+  server: 82.152.192.177
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇧🇪 | @WhiteDNS | BE124|3.9MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.152.192.20
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇧🇪 | @WhiteDNS | BE125|3.0MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.152.192.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇪 | @WhiteDNS | BE126|2.7MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 11371
+  server: 82.152.192.108
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE120|19.5MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE127|2.5MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
@@ -152,234 +267,40 @@ proxies:
   xudp: true
   servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇧🇪 | @WhiteDNS | BE121|19.5MB/s|DNSOK|GPT⁺-BE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.53
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE122|19.1MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 11371
-  server: 82.152.192.167
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE123|19.0MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 11371
-  server: 82.152.192.21
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE124|18.6MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 1270
-  server: 82.152.192.217
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE125|17.2MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 11371
-  server: 82.152.192.64
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE126|16.9MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 188.191.111.47
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇧🇪 | @WhiteDNS | BE127|16.6MB/s|DNSOK|GPT⁺-BE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.87
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇧🇪 | @WhiteDNS | BE128|16.1MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE128|2.4MB/s|DNSOK|GPT⁺-BE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.152.192.60
   type: ss
   udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE129|6.0MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 11371
-  server: 82.152.192.50
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE130|6.0MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 11371
-  server: 82.152.192.6
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE131|6.0MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 1270
-  server: 82.152.192.45
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE132|6.0MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 11371
-  server: 82.152.192.207
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: 🇧🇪 | @WhiteDNS | BE133|5.9MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE129|2.4MB/s|DNSOK|GPT⁺-BE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.152.192.218
+  server: 82.152.192.242
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇧🇪 | @WhiteDNS | BE134|5.8MB/s|DNSOK|GPT⁺-BE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.95
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE135|5.8MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 11371
-  server: 82.152.192.77
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE136|5.8MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE130|2.4MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.200
+  server: 82.152.192.184
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE137|5.8MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.65
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- alterId: 0
-  cipher: auto
-  country: 🇺🇦UA
-  h2-opts: {}
-  http-opts: {}
-  name: 🇧🇪 | @WhiteDNS | BE138|5.8MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 1270
-  server: 188.191.111.48
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE139|5.8MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE131|2.4MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 1270
-  server: 82.152.192.177
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE140|5.7MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 1270
-  server: 82.152.192.52
+  server: 82.152.192.110
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -389,65 +310,13 @@ proxies:
   servername: xmfhlpy.com
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE141|5.6MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE132|2.4MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.51
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- alterId: 0
-  cipher: auto
-  country: 🇬🇧GB
-  h2-opts: {}
-  http-opts: {}
-  name: 🇧🇪 | @WhiteDNS | BE142|5.6MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 1270
-  server: 82.152.192.45
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE143|5.5MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.117
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: 🇧🇪 | @WhiteDNS | BE144|5.5MB/s|DNSOK|GPT⁺-BE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.162
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE145|5.3MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.85
+  server: 82.152.192.192
   tls: true
   type: vless
   udp: true
@@ -456,61 +325,7 @@ proxies:
   servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE146|5.3MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 1270
-  server: 82.152.192.79
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  country: 🇬🇧GB
-  h2-opts: {}
-  http-opts: {}
-  name: 🇧🇪 | @WhiteDNS | BE147|5.3MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 1270
-  server: 82.152.192.177
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE148|5.1MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.168
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE149|5.0MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 1270
-  server: 82.152.192.161
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE150|5.0MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE133|2.4MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 1270
   server: 82.152.192.118
@@ -521,25 +336,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE151|4.7MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.20
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE152|3.0MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE134|2.3MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
@@ -552,27 +352,41 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
-- client-fingerprint: random
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE153|2.9MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE135|1.7MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.78
+  server: 82.152.192.117
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- alterId: 0
+  cipher: auto
+  country: 🇬🇧GB
+  h2-opts: {}
+  http-opts: {}
+  name: 🇧🇪 | @WhiteDNS | BE136|1.7MB/s|DNSOK|GPT⁺-BE
+  network: tcp
+  port: 1270
+  server: 82.152.192.177
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: '0'
   cipher: auto
-  name: 🇧🇪 | @WhiteDNS | BE154|2.6MB/s|DNSOK|GPT⁺-BE
+  name: 🇧🇪 | @WhiteDNS | BE137|1.6MB/s|DNSOK|GPT⁺-BE
   network: tcp
   port: 11371
-  server: 82.152.192.43
+  server: 82.152.192.207
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -580,70 +394,58 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇧🇪 | @WhiteDNS | BE155|2.5MB/s|DNSOK|GPT⁺-BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.101
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇧🇪 | @WhiteDNS | BE138|1.0MB/s|DNSOK|GPT⁺-DE
+  network: ws
+  port: 443
+  server: konkorium.ir
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 50414e45-4c5f-5a45-5553-63dff14fe4a4
+  ws-opts:
+    headers:
+      Host: 6xzqi1e3ubks.ali-a-6f5.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/61.0.3163.100 Safari/537.36
+    path: /stream/PANEL_ZEUS/63dff14fe4a4/loc-4
   xudp: true
-  servername: cloudflare.com
+  servername: 6xzqi1e3ubks.ali-a-6f5.workers.dev
 proxy-groups:
 - name: BE-Auto
   type: url-test
   proxies:
-  - 🇧🇪 | @WhiteDNS | BE111|22.4MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE112|21.7MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE113|21.7MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE114|21.4MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE115|21.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE116|21.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE117|20.2MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE118|20.1MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE119|20.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE120|19.5MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE121|19.5MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE122|19.1MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE123|19.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE124|18.6MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE125|17.2MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE126|16.9MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE127|16.6MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE128|16.1MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE129|6.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE130|6.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE131|6.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE132|6.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE133|5.9MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE134|5.8MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE135|5.8MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE136|5.8MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE137|5.8MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE138|5.8MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE139|5.8MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE140|5.7MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE141|5.6MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE142|5.6MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE143|5.5MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE144|5.5MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE145|5.3MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE146|5.3MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE147|5.3MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE148|5.1MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE149|5.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE150|5.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE151|4.7MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE152|3.0MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE153|2.9MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE154|2.6MB/s|DNSOK|GPT⁺-BE
-  - 🇧🇪 | @WhiteDNS | BE155|2.5MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE109|22.1MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE110|20.7MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE111|19.5MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE112|19.3MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE113|19.0MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE114|18.1MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE115|14.6MB/s|DNSOK|GPT⁺-DE
+  - 🇧🇪 | @WhiteDNS | BE116|5.8MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE117|5.7MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE118|5.6MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE119|5.4MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE120|5.1MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE121|5.0MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE122|4.2MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE123|4.1MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE124|3.9MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE125|3.0MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE126|2.7MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE127|2.5MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE128|2.4MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE129|2.4MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE130|2.4MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE131|2.4MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE132|2.4MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE133|2.4MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE134|2.3MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE135|1.7MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE136|1.7MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE137|1.6MB/s|DNSOK|GPT⁺-BE
+  - 🇧🇪 | @WhiteDNS | BE138|1.0MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -1,0 +1,73 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+proxies:
+- client-fingerprint: ios
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇹🇼 | @WhiteDNS | TW24|1.3MB/s|DNSOK|GPT⁺-TW
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
+    short-id: 586d97f1697041
+  server: ercefigyhlynzpzaax.ffssslsonline.buzz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  xudp: true
+  servername: fastcdn.hoyoverse.com
+- client-fingerprint: ios
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇹🇼 | @WhiteDNS | TW25|1.3MB/s|DNSOK|GPT⁺-TW
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
+    short-id: 586d97f1697041
+  server: 1.165.0.22
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  xudp: true
+  servername: fastcdn.hoyoverse.com
+- client-fingerprint: chrome
+  name: 🇹🇼 | @WhiteDNS | TW26|1.1MB/s|DNSOK|GPT⁺-TW
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /images
+proxy-groups:
+- name: TW-Auto
+  type: url-test
+  proxies:
+  - 🇹🇼 | @WhiteDNS | TW24|1.3MB/s|DNSOK|GPT⁺-TW
+  - 🇹🇼 | @WhiteDNS | TW25|1.3MB/s|DNSOK|GPT⁺-TW
+  - 🇹🇼 | @WhiteDNS | TW26|1.1MB/s|DNSOK|GPT⁺-TW
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- MATCH,TW-Auto
