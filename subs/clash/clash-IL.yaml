@@ -13,23 +13,51 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇮🇱 | @WhiteDNS | IL15|1.8MB/s|DNSOK|GPT⁺-IL
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 79.176.255.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇮🇱 | @WhiteDNS | IL15|5.1MB/s|DNSOK|GPT⁺-IL
+  name: 🇮🇱 | @WhiteDNS | IL16|1.7MB/s|DNSOK|GPT⁺-IL
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.176.255.18
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇮🇱 | @WhiteDNS | IL17|1.6MB/s|DNSOK|GPT⁺-IL
+  network: tcp
+  port: 11371
+  server: 79.176.255.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇮🇱 | @WhiteDNS | IL18|1.5MB/s|DNSOK|GPT⁺-IL
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-il7549.shopingggg.ir
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇱 | @WhiteDNS | IL16|4.7MB/s|DNSOK|GPT⁺-IL
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.176.255.9
-  type: ss
-  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇮🇱 | @WhiteDNS | IL17|4.3MB/s|DNSOK|GPT⁺-IL
+  name: 🇮🇱 | @WhiteDNS | IL19|1.3MB/s|DNSOK|GPT⁺-IL
   network: tcp
   port: 52014
   reality-opts:
@@ -44,7 +72,7 @@ proxies:
   servername: cloudflare.com
 - alterId: '0'
   cipher: auto
-  name: 🇮🇱 | @WhiteDNS | IL18|3.8MB/s|DNSOK|GPT⁺-IL
+  name: 🇮🇱 | @WhiteDNS | IL20|1.0MB/s|DNSOK|GPT⁺-IL
   network: tcp
   port: 11371
   server: 79.176.255.6
@@ -55,52 +83,24 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇱 | @WhiteDNS | IL19|2.2MB/s|DNSOK|GPT⁺-IL
-  network: tcp
-  port: 11371
-  server: 79.176.255.15
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇮🇱 | @WhiteDNS | IL20|1.3MB/s|DNSOK|GPT⁺-IL
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 79.176.255.7
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇮🇱 | @WhiteDNS | IL21|648KB/s|DNSOK|GPT⁺-IL
+  name: 🇮🇱 | @WhiteDNS | IL21|972KB/s|DNSOK|GPT⁺-IL
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.176.255.18
+  server: 79.176.255.9
   type: ss
   udp: true
 proxy-groups:
 - name: IL-Auto
   type: url-test
   proxies:
-  - 🇮🇱 | @WhiteDNS | IL15|5.1MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL16|4.7MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL17|4.3MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL18|3.8MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL19|2.2MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL20|1.3MB/s|DNSOK|GPT⁺-IL
-  - 🇮🇱 | @WhiteDNS | IL21|648KB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL15|1.8MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL16|1.7MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL17|1.6MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL18|1.5MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL19|1.3MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL20|1.0MB/s|DNSOK|GPT⁺-IL
+  - 🇮🇱 | @WhiteDNS | IL21|972KB/s|DNSOK|GPT⁺-IL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

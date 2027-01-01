@@ -13,24 +13,23 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
-  http-opts:
-    headers:
-      Host:
-      - ajax.googleapis.com
-    path:
-    - /
-  name: 🇫🇮 | @WhiteDNS | FI31|5.9MB/s|DNSOK|GPT⁺-FI
-  network: http
-  port: 8880
-  server: swe4.mlbaz.ir
-  type: vless
+- cipher: chacha20-ietf-poly1305
+  name: 🇫🇮 | @WhiteDNS | FI71|1.8MB/s|DNSOK|GPT⁺-FI
+  password: XxtYLJ0_5M6EtcsrSHP37lGYhyrIPh9L
+  port: 53731
+  server: fnq1.sublinkplas.ir
+  type: ss
   udp: true
-  uuid: 3925387f-a3d3-4509-984e-f7afe3adea59
-  xudp: true
+- cipher: aes-256-gcm
+  name: 🇫🇮 | @WhiteDNS | FI72|1.7MB/s|DNSOK|GPT⁺-FI
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 107.149.35.18
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇫🇮 | @WhiteDNS | FI32|5.0MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI73|1.7MB/s|DNSOK|GPT⁺-FI
   network: tcp
   port: 52014
   reality-opts:
@@ -43,10 +42,61 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
+  http-opts:
+    headers:
+      Host:
+      - ajax.googleapis.com
+    path:
+    - /
+  name: 🇫🇮 | @WhiteDNS | FI74|1.6MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 8880
+  server: swe4.mlbaz.ir
+  type: vless
+  udp: true
+  uuid: 3925387f-a3d3-4509-984e-f7afe3adea59
+  xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇫🇮 | @WhiteDNS | FI75|1.6MB/s|DNSOK|GPT⁺-FI
+  password: Lm3JPNs3QEjPnWqC2UIQLfE5pxDKkeLj
+  port: 53731
+  server: fnq1.sublinkplas.ir
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  http-opts:
+    headers: {}
+    path:
+    - /3x
+  name: 🇫🇮 | @WhiteDNS | FI76|1.6MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 2053
+  server: 185.212.149.7
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇫🇮 | @WhiteDNS | FI77|1.5MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 1270
+  server: 107.149.35.17
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇫🇮 | @WhiteDNS | FI33|4.6MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI78|1.3MB/s|DNSOK|GPT⁺-FI
   network: tcp
   port: 443
   reality-opts:
@@ -59,6 +109,29 @@ proxies:
   uuid: fc27b8cf-e2d4-4e72-a6bb-b87c73476257
   xudp: true
   servername: www.ubuntu.com
+- client-fingerprint: qq
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI79|1.3MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: _p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4
+    short-id: abcd1234
+  server: 85.192.34.9
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1a1d0c59-47d3-45d8-8a25-f1d5db926019
+  xudp: true
+  servername: cur-hetz1.lunarcheck.com
+- cipher: aes-256-gcm
+  name: 🇫🇮 | @WhiteDNS | FI80|1.3MB/s|DNSOK|GPT⁺-FI
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 107.149.35.9
+  type: ss
+  udp: true
 - alpn:
   - ''
   alterId: '0'
@@ -67,7 +140,7 @@ proxies:
     headers: {}
     path:
     - /3x
-  name: 🇫🇮 | @WhiteDNS | FI34|2.6MB/s|DNSOK|GPT⁺-FI
+  name: 🇫🇮 | @WhiteDNS | FI81|1.3MB/s|DNSOK|GPT⁺-FI
   network: http
   port: 52080
   server: 185.212.149.7
@@ -77,39 +150,53 @@ proxies:
   udp: true
   uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
   xudp: true
-- alterId: '0'
-  cipher: auto
-  http-opts:
-    headers: {}
-    path:
-    - /3x
-  name: 🇫🇮 | @WhiteDNS | FI35|2.4MB/s|DNSOK|GPT⁺-FI
-  network: http
-  port: 2053
-  server: 185.212.149.7
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇮 | @WhiteDNS | FI82|1.2MB/s|DNSOK|GPT⁺-FI
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 107.149.35.16
+  tls: true
+  type: vless
   udp: true
-  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-- cipher: aes-256-gcm
-  name: 🇫🇮 | @WhiteDNS | FI36|1.8MB/s|DNSOK|GPT⁺-FI
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 107.149.35.9
-  type: ss
+  servername: cloudflare.com
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    path:
+    - /@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---
+  name: 🇫🇮 | @WhiteDNS | FI83|1.2MB/s|DNSOK|GPT⁺-FI
+  network: http
+  port: 6070
+  server: 49.13.185.107
+  type: vless
   udp: true
+  uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
+  xudp: true
 proxy-groups:
 - name: FI-Auto
   type: url-test
   proxies:
-  - 🇫🇮 | @WhiteDNS | FI31|5.9MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI32|5.0MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI33|4.6MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI34|2.6MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI35|2.4MB/s|DNSOK|GPT⁺-FI
-  - 🇫🇮 | @WhiteDNS | FI36|1.8MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI71|1.8MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI72|1.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI73|1.7MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI74|1.6MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI75|1.6MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI76|1.6MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI77|1.5MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI78|1.3MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI79|1.3MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI80|1.3MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI81|1.3MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI82|1.2MB/s|DNSOK|GPT⁺-FI
+  - 🇫🇮 | @WhiteDNS | FI83|1.2MB/s|DNSOK|GPT⁺-FI
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

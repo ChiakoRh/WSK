@@ -13,115 +13,48 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- name: 🇯🇵 | @WhiteDNS | JP144|1.8MB/s|DNSOK|GPT⁺-JP
-  network: ws
-  port: 52923
-  server: 140.245.91.236
-  type: vless
-  udp: true
-  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/52.0.2743.116 Safari/537.36
-    path: /
-  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP145|1.8MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP352|1.8MB/s|DNSOK|GPT⁺-JP
   network: tcp
-  port: 443
+  port: 22
   reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: 814461672b42cf54
+  server: node2.565651.xyz
   tls: true
   type: vless
   udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
   xudp: true
-  servername: www.microsoft.com
+  servername: www.cloudflare.com
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP146|1.8MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP353|1.7MB/s|DNSOK|GPT⁺-JP
   password: '123456'
   port: 5555
-  server: 8.216.9.151
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP147|1.8MB/s|DNSOK|GPT⁺-JP
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  xudp: true
-  servername: www.microsoft.com
-- cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP148|1.7MB/s|DNSOK|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.211.174.60
+  server: 8.216.14.14
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP149|1.6MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP354|1.6MB/s|DNSOK|GPT⁺-JP
   password: '123456'
   port: 5555
-  server: 8.209.245.25
+  server: 47.91.15.111
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵 | @WhiteDNS | JP150|1.6MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP355|1.6MB/s|DNSOK|GPT⁺-JP
   password: '123456'
   port: 5555
-  server: 8.216.9.190
+  server: 8.216.18.139
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP151|1.4MB/s|DNSOK|GPT⁺-JP
-  network: tcp
-  port: 56697
-  reality-opts:
-    public-key: jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8
-    short-id: ''
-  server: 8.211.150.75
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1c6a4944-f1a2-4a16-93c8-1a92f9d18d44
-  xudp: true
-  servername: aws.amazon.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP152|1.3MB/s|DNSOK|GPT⁺-JP
-  network: raw
-  port: 56697
-  reality-opts:
-    public-key: jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8
-    short-id: ''
-  server: 8.211.150.75
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1c6a4944-f1a2-4a16-93c8-1a92f9d18d44
-  xudp: true
-  servername: aws.amazon.com
 - alterId: '0'
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP153|1.3MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP356|1.6MB/s|DNSOK|GPT⁺-JP
   network: tcp
-  port: 11371
-  server: 82.47.148.15
+  port: 1270
+  server: 82.47.148.26
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -131,7 +64,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP154|1.3MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP357|1.4MB/s|DNSOK|GPT⁺-JP
   network: tcp
   port: 1270
   server: 82.47.148.35
@@ -142,19 +75,77 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇯🇵 | @WhiteDNS | JP358|1.3MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.148.16
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵 | @WhiteDNS | JP359|1.3MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 56697
+  reality-opts:
+    public-key: jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8
+    short-id: ''
+  server: 8.211.150.75
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1c6a4944-f1a2-4a16-93c8-1a92f9d18d44
+  xudp: true
+  servername: aws.amazon.com
+- name: 🇯🇵 | @WhiteDNS | JP360|1.3MB/s|DNSOK|GPT⁺-JP
+  network: ws
+  port: 52923
+  server: 140.245.91.236
+  type: vless
+  udp: true
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.113 Safari/537.36
+    path: /
+  xudp: true
 - cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 🇯🇵 | @WhiteDNS | JP155|1.3MB/s|DNSOK|GPT⁺
+  name: 🇯🇵 | @WhiteDNS | JP361|1.3MB/s|DNSOK|GPT⁺-JP
   password: '123456'
   port: 5555
-  server: 8.216.7.248
+  server: 8.209.249.205
   type: ss
-- alterId: 0
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP362|1.3MB/s|DNSOK|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP363|1.3MB/s|DNSOK|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 8.216.1.127
+  type: ss
+  udp: true
+- alterId: '0'
   cipher: auto
-  name: 🇯🇵 | @WhiteDNS | JP156|1.0MB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP364|1.3MB/s|DNSOK|GPT⁺-JP
   network: tcp
-  port: 1270
-  server: 163.8.44.8
+  port: 11371
+  server: 82.47.148.33
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -162,9 +153,79 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP365|1.2MB/s|DNSOK|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 47.74.0.207
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP366|1.2MB/s|DNSOK|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 8.209.198.176
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP367|1.2MB/s|DNSOK|GPT⁺-JP
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.148.27
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇯🇵 | @WhiteDNS | JP368|1.2MB/s|DNSOK|GPT⁺-JP
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM
+    short-id: 36e01cd1ef834218
+  server: 129.203.128.199
+  tls: true
+  type: vless
+  udp: true
+  uuid: acafe29e-348d-479a-a9d5-9d711ea48f9a
+  xudp: true
+  servername: www.apple.com
+- alterId: '0'
+  cipher: auto
+  name: 🇯🇵 | @WhiteDNS | JP369|1.2MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 1270
+  server: 82.47.148.17
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵 | @WhiteDNS | JP370|1.2MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 11371
+  server: 82.47.148.6
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP371|1.2MB/s|DNSOK|GPT⁺-JP|(AzadNet.t.me)
+  password: '123456'
+  port: 5555
+  server: 47.91.16.50
+  sub_tag: (AzadNet.t.me)
+  type: ss
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇯🇵 | @WhiteDNS | JP157|1000KB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP372|1.1MB/s|DNSOK|GPT⁺-JP
   network: tcp
   port: 52014
   reality-opts:
@@ -177,32 +238,145 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP373|1.1MB/s|DNSOK|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇯🇵 | @WhiteDNS | JP158|822KB/s|DNSOK|GPT⁺-JP
+  name: 🇯🇵 | @WhiteDNS | JP374|1.0MB/s|DNSOK|GPT⁺-JP
   password: zfIzZ8ra2qDXGu9LthR1uA
   port: 1081
   server: jp.sth-outline.giize.com
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP375|1.0MB/s|DNSOK|GPT⁺-JP
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.148.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP376|1.0MB/s|DNSOK|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP377|1.0MB/s|DNSOK|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 8.216.8.0
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 🇯🇵 | @WhiteDNS | JP378|1.0MB/s|DNSOK|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 8.216.5.230
+  type: ss
+- alterId: '0'
+  cipher: auto
+  name: 🇯🇵 | @WhiteDNS | JP379|1022KB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 11371
+  server: 82.47.148.24
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇯🇵 | @WhiteDNS | JP380|1001KB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 11371
+  server: 82.47.148.15
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- alterId: '0'
+  cipher: auto
+  name: 🇯🇵 | @WhiteDNS | JP381|987KB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 1270
+  server: 82.47.148.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵 | @WhiteDNS | JP382|933KB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 136.176.200.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇯🇵 | @WhiteDNS | JP383|682KB/s|DNSOK|GPT⁺-JP
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.148.18
   type: ss
   udp: true
 proxy-groups:
 - name: JP-Auto
   type: url-test
   proxies:
-  - 🇯🇵 | @WhiteDNS | JP144|1.8MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP145|1.8MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP146|1.8MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP147|1.8MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP148|1.7MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP149|1.6MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP150|1.6MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP151|1.4MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP152|1.3MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP153|1.3MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP154|1.3MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP155|1.3MB/s|DNSOK|GPT⁺
-  - 🇯🇵 | @WhiteDNS | JP156|1.0MB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP157|1000KB/s|DNSOK|GPT⁺-JP
-  - 🇯🇵 | @WhiteDNS | JP158|822KB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP352|1.8MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP353|1.7MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP354|1.6MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP355|1.6MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP356|1.6MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP357|1.4MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP358|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP359|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP360|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP361|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP362|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP363|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP364|1.3MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP365|1.2MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP366|1.2MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP367|1.2MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP368|1.2MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP369|1.2MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP370|1.2MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP371|1.2MB/s|DNSOK|GPT⁺-JP|(AzadNet.t.me)
+  - 🇯🇵 | @WhiteDNS | JP372|1.1MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP373|1.1MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP374|1.0MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP375|1.0MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP376|1.0MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP377|1.0MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP378|1.0MB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP379|1022KB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP380|1001KB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP381|987KB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP382|933KB/s|DNSOK|GPT⁺-JP
+  - 🇯🇵 | @WhiteDNS | JP383|682KB/s|DNSOK|GPT⁺-JP
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
