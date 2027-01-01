@@ -13,15 +13,22 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
+- cipher: aes-256-gcm
+  name: 🇰🇿 | @WhiteDNS | KZ9|29.8MB/s|DNSOK|GPT⁺-DE
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.125.9
+  type: ss
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇲🇩 | @WhiteDNS | MD6|38.8MB/s|DNSOK|GPT⁺-DE
+  name: 🇰🇿 | @WhiteDNS | KZ10|7.4MB/s|DNSOK|GPT⁺-DE
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 158.173.196.80
+  server: 136.176.125.7
   tls: true
   type: vless
   udp: true
@@ -29,11 +36,12 @@ proxies:
   xudp: true
   servername: cloudflare.com
 proxy-groups:
-- name: MD-Auto
+- name: KZ-Auto
   type: url-test
   proxies:
-  - 🇲🇩 | @WhiteDNS | MD6|38.8MB/s|DNSOK|GPT⁺-DE
+  - 🇰🇿 | @WhiteDNS | KZ9|29.8MB/s|DNSOK|GPT⁺-DE
+  - 🇰🇿 | @WhiteDNS | KZ10|7.4MB/s|DNSOK|GPT⁺-DE
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,MD-Auto
+- MATCH,KZ-Auto

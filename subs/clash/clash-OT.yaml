@@ -13,26 +13,48 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT309|2.0MB/s|DNSOK|GPT⁺
-  network: tcp
+  name: ❓ | @WhiteDNS | OT324|3.4MB/s|DNSOK|GPT⁺-US
+  network: raw
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.52
+  server: 68.67.199.196
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- cipher: chacha20-ietf-poly1305
+  name: ❓ | @WhiteDNS | OT325|986KB/s|DNSOK|GPT⁺-DE|(AzadNet.t.me)
+  password: IqNFqkfpV4fjjKtsLCIGzFGINaeUOKrb
+  port: 1202
+  server: mojigr.fusetea.ir
+  sub_tag: (AzadNet.t.me)
+  type: ss
+  udp: true
+- down: ''
+  fingerprint: ''
+  name: ❓ | @WhiteDNS | OT326|758KB/s|DNSOK|GPT⁺-FR
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+  password: HowdyHysteria2023w0W
+  port: 8443
+  server: 51.15.19.206
+  skip-cert-verify: true
+  sni: vkvd127.mycdn.me
+  type: hysteria2
+  up: ''
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT309|2.0MB/s|DNSOK|GPT⁺
+  - ❓ | @WhiteDNS | OT324|3.4MB/s|DNSOK|GPT⁺-US
+  - ❓ | @WhiteDNS | OT325|986KB/s|DNSOK|GPT⁺-DE|(AzadNet.t.me)
+  - ❓ | @WhiteDNS | OT326|758KB/s|DNSOK|GPT⁺-FR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
