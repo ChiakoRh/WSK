@@ -13,23 +13,15 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇸🇰 | @WhiteDNS | SK7|26.8MB/s|DNSOK|GPT⁺-SK
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.83.150.18
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇸🇰 | @WhiteDNS | SK8|25.6MB/s|DNSOK|GPT⁺-SK
+  name: 🇨🇱 | @WhiteDNS | CL5|1.1MB/s|DNSOK|GPT⁺-CL
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.150.16
+  server: 207.210.103.16
   tls: true
   type: vless
   udp: true
@@ -37,12 +29,11 @@ proxies:
   xudp: true
   servername: cloudflare.com
 proxy-groups:
-- name: SK-Auto
+- name: CL-Auto
   type: url-test
   proxies:
-  - 🇸🇰 | @WhiteDNS | SK7|26.8MB/s|DNSOK|GPT⁺-SK
-  - 🇸🇰 | @WhiteDNS | SK8|25.6MB/s|DNSOK|GPT⁺-SK
+  - 🇨🇱 | @WhiteDNS | CL5|1.1MB/s|DNSOK|GPT⁺-CL
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
-- MATCH,SK-Auto
+- MATCH,CL-Auto
