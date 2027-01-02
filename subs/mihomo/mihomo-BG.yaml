@@ -1,10 +1,32 @@
 proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇧🇬 | @WhiteDNS | BG26|6.2MB/s|DNSOK|GPT⁺-BG
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.22.99.7
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: 🇧🇬 | @WhiteDNS | BG27|5.7MB/s|DNSOK|GPT⁺-BG
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.22.99.9
+  type: ss
+  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇧🇬 | @WhiteDNS | BG26|22.8MB/s|DNSOK|GPT⁺-BG
+  name: 🇧🇬 | @WhiteDNS | BG28|5.4MB/s|DNSOK|GPT⁺-BG
   network: tcp
-  port: 11371
-  server: 82.22.99.15
+  port: 1270
+  server: 82.22.99.8
   skip-cert-verify: false
   tls: true
   type: vmess
@@ -12,47 +34,12 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇧🇬 | @WhiteDNS | BG27|22.6MB/s|DNSOK|GPT⁺-BG
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.22.99.16
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  servername: cloudflare.com
 - alterId: 0
   cipher: auto
-  country: 🇬🇧GB
-  h2-opts: {}
-  http-opts: {}
-  name: 🇧🇬 | @WhiteDNS | BG28|21.8MB/s|DNSOK|GPT⁺-BG
+  name: 🇧🇬 | @WhiteDNS | BG29|5.1MB/s|DNSOK|GPT⁺-BG
   network: tcp
-  port: 1270
-  server: 82.22.99.17
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇧🇬 | @WhiteDNS | BG29|5.9MB/s|DNSOK|GPT⁺-BG
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.22.99.18
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇬 | @WhiteDNS | BG30|5.8MB/s|DNSOK|GPT⁺-BG
-  network: tcp
-  port: 1270
-  server: 82.22.99.17
+  port: 11371
+  server: 82.22.99.6
   skip-cert-verify: false
   tls: true
   type: vmess

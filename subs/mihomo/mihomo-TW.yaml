@@ -1,24 +1,41 @@
 proxies:
-- client-fingerprint: ios
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇹🇼 | @WhiteDNS | TW15|1.4MB/s|DNSOK|GPT⁺-TW
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
-    short-id: 586d97f1697041
-  server: 1.165.0.22
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: 🇹🇼 | @WhiteDNS | TW20|2.0MB/s|DNSOK|GPT⁺-JP
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.9
+  type: ss
   udp: true
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+- alterId: '0'
+  cipher: auto
+  name: 🇹🇼 | @WhiteDNS | TW21|1.7MB/s|DNSOK|GPT⁺-JP
+  network: tcp
+  port: 1270
+  server: 136.176.200.8
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-  servername: fastcdn.hoyoverse.com
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇹🇼 | @WhiteDNS | TW22|1.6MB/s|DNSOK|GPT⁺-JP
+  network: raw
+  port: 11371
+  server: 136.176.200.6
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 - client-fingerprint: ios
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇼 | @WhiteDNS | TW16|1.3MB/s|DNSOK|GPT⁺-TW
+  name: 🇹🇼 | @WhiteDNS | TW23|1.0MB/s|DNSOK|GPT⁺-TW
   network: tcp
   port: 443
   reality-opts:
