@@ -15,24 +15,42 @@ dns:
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: ❓ | @WhiteDNS | OT231|2.7MB/s|DNSOK|GPT⁺-MX
-  network: raw
+  name: ❓ | @WhiteDNS | OT227|2.0MB/s|DNSOK|GPT⁺-US
+  network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.20.16
+  server: 172.252.128.25
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   servername: cloudflare.com
+- alpn:
+  - http%2f1.1
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: ❓ | @WhiteDNS | OT228|791KB/s|DNSOK|GPT⁺-FR
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+  server: 161.97.160.224
+  tls: true
+  type: vless
+  udp: true
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  xudp: true
+  servername: passport.yandex.ru
 proxy-groups:
 - name: OT-Auto
   type: url-test
   proxies:
-  - ❓ | @WhiteDNS | OT231|2.7MB/s|DNSOK|GPT⁺-MX
+  - ❓ | @WhiteDNS | OT227|2.0MB/s|DNSOK|GPT⁺-US
+  - ❓ | @WhiteDNS | OT228|791KB/s|DNSOK|GPT⁺-FR
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
